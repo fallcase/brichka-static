@@ -1,0 +1,98 @@
+{
+ "id": "isuzu-piazza",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 3020,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 793,
+   "start": 3.218521,
+   "length": 0.794646
+  },
+  {
+   "kind": "off",
+   "rpm": 1152,
+   "start": 5.652333,
+   "length": 0.794521
+  },
+  {
+   "kind": "off",
+   "rpm": 1500,
+   "start": 8.091375,
+   "length": 0.8
+  },
+  {
+   "kind": "off",
+   "rpm": 2815,
+   "start": 10.540771,
+   "length": 0.799396
+  },
+  {
+   "kind": "on",
+   "rpm": 747,
+   "start": 12.993083,
+   "length": 0.803521
+  },
+  {
+   "kind": "on",
+   "rpm": 887,
+   "start": 15.445208,
+   "length": 0.795083
+  },
+  {
+   "kind": "on",
+   "rpm": 1097,
+   "start": 17.878729,
+   "length": 0.793354
+  },
+  {
+   "kind": "on",
+   "rpm": 1263,
+   "start": 20.310854,
+   "length": 0.795417
+  },
+  {
+   "kind": "on",
+   "rpm": 1456,
+   "start": 22.755396,
+   "length": 0.803708
+  },
+  {
+   "kind": "on",
+   "rpm": 1612,
+   "start": 25.212937,
+   "length": 0.800125
+  },
+  {
+   "kind": "on",
+   "rpm": 1831,
+   "start": 27.666062,
+   "length": 0.802875
+  },
+  {
+   "kind": "on",
+   "rpm": 2079,
+   "start": 30.122604,
+   "length": 0.800792
+  },
+  {
+   "kind": "on",
+   "rpm": 2361,
+   "start": 32.574646,
+   "length": 0.800458
+  },
+  {
+   "kind": "on",
+   "rpm": 3020,
+   "start": 35.025125,
+   "length": 0.799562
+  }
+ ]
+}

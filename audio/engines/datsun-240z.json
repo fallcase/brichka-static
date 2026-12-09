@@ -1,0 +1,80 @@
+{
+ "id": "datsun-240z",
+ "cylinders": 6,
+ "idleRpm": 815,
+ "redlineRpm": 1983,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 815,
+   "start": 0.809375,
+   "length": 0.809375
+  },
+  {
+   "kind": "off",
+   "rpm": 986,
+   "start": 3.279083,
+   "length": 0.800958
+  },
+  {
+   "kind": "off",
+   "rpm": 1639,
+   "start": 5.736438,
+   "length": 0.805438
+  },
+  {
+   "kind": "on",
+   "rpm": 1198,
+   "start": 8.198479,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 1340,
+   "start": 10.656583,
+   "length": 0.805771
+  },
+  {
+   "kind": "on",
+   "rpm": 1412,
+   "start": 13.111354,
+   "length": 0.793229
+  },
+  {
+   "kind": "on",
+   "rpm": 1529,
+   "start": 15.545542,
+   "length": 0.797729
+  },
+  {
+   "kind": "on",
+   "rpm": 1651,
+   "start": 17.990729,
+   "length": 0.799729
+  },
+  {
+   "kind": "on",
+   "rpm": 1707,
+   "start": 20.437,
+   "length": 0.796813
+  },
+  {
+   "kind": "on",
+   "rpm": 1776,
+   "start": 22.880021,
+   "length": 0.799396
+  },
+  {
+   "kind": "on",
+   "rpm": 1963,
+   "start": 25.333771,
+   "length": 0.804958
+  },
+  {
+   "kind": "on",
+   "rpm": 1983,
+   "start": 27.790667,
+   "length": 0.796979
+  }
+ ]
+}

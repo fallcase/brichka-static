@@ -1,0 +1,17 @@
+{
+ "name": "Aston Martin V12 Speedster",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.47618,
+    -2.15949
+   ],
+   "normal": [
+    0.0,
+    0.06146,
+    -0.99811
+   ]
+  }
+ }
+}

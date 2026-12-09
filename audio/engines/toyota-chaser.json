@@ -1,0 +1,62 @@
+{
+ "id": "toyota-chaser",
+ "cylinders": 6,
+ "idleRpm": 598,
+ "redlineRpm": 2851,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 598,
+   "start": 0.802125,
+   "length": 0.802125
+  },
+  {
+   "kind": "off",
+   "rpm": 1344,
+   "start": 3.260042,
+   "length": 0.803667
+  },
+  {
+   "kind": "off",
+   "rpm": 1523,
+   "start": 5.718271,
+   "length": 0.800896
+  },
+  {
+   "kind": "off",
+   "rpm": 1973,
+   "start": 8.171021,
+   "length": 0.800958
+  },
+  {
+   "kind": "off",
+   "rpm": 2851,
+   "start": 10.622667,
+   "length": 0.799729
+  },
+  {
+   "kind": "on",
+   "rpm": 1204,
+   "start": 13.069771,
+   "length": 0.797646
+  },
+  {
+   "kind": "on",
+   "rpm": 1785,
+   "start": 15.510458,
+   "length": 0.795396
+  },
+  {
+   "kind": "on",
+   "rpm": 2191,
+   "start": 17.954687,
+   "length": 0.803438
+  },
+  {
+   "kind": "on",
+   "rpm": 2775,
+   "start": 20.411562,
+   "length": 0.8
+  }
+ ]
+}

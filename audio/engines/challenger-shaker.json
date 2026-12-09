@@ -1,0 +1,98 @@
+{
+ "id": "challenger-shaker",
+ "cylinders": 8,
+ "idleRpm": 588,
+ "redlineRpm": 3207,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 592,
+   "start": 3.234146,
+   "length": 0.810271
+  },
+  {
+   "kind": "off",
+   "rpm": 781,
+   "start": 5.710833,
+   "length": 0.806146
+  },
+  {
+   "kind": "off",
+   "rpm": 1031,
+   "start": 8.173333,
+   "length": 0.800208
+  },
+  {
+   "kind": "off",
+   "rpm": 1581,
+   "start": 10.620646,
+   "length": 0.796896
+  },
+  {
+   "kind": "on",
+   "rpm": 941,
+   "start": 13.061083,
+   "length": 0.796646
+  },
+  {
+   "kind": "on",
+   "rpm": 1130,
+   "start": 15.500854,
+   "length": 0.796479
+  },
+  {
+   "kind": "on",
+   "rpm": 1255,
+   "start": 17.944729,
+   "length": 0.800917
+  },
+  {
+   "kind": "on",
+   "rpm": 1429,
+   "start": 20.3945,
+   "length": 0.797937
+  },
+  {
+   "kind": "on",
+   "rpm": 1668,
+   "start": 22.840854,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 1871,
+   "start": 25.293688,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 1918,
+   "start": 27.745188,
+   "length": 0.79775
+  },
+  {
+   "kind": "on",
+   "rpm": 2307,
+   "start": 30.190479,
+   "length": 0.799792
+  },
+  {
+   "kind": "on",
+   "rpm": 2533,
+   "start": 32.639604,
+   "length": 0.799542
+  },
+  {
+   "kind": "on",
+   "rpm": 3207,
+   "start": 35.088542,
+   "length": 0.799854
+  }
+ ]
+}

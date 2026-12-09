@@ -1,0 +1,74 @@
+{
+ "id": "ferrari-f40",
+ "cylinders": 8,
+ "idleRpm": 921,
+ "redlineRpm": 3879,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 921,
+   "start": 0.798167,
+   "length": 0.798167
+  },
+  {
+   "kind": "on",
+   "rpm": 1194,
+   "start": 3.248708,
+   "length": 0.804208
+  },
+  {
+   "kind": "on",
+   "rpm": 1453,
+   "start": 5.712167,
+   "length": 0.805042
+  },
+  {
+   "kind": "on",
+   "rpm": 1617,
+   "start": 8.170167,
+   "length": 0.797917
+  },
+  {
+   "kind": "on",
+   "rpm": 1908,
+   "start": 10.61775,
+   "length": 0.80175
+  },
+  {
+   "kind": "on",
+   "rpm": 1992,
+   "start": 13.069542,
+   "length": 0.798292
+  },
+  {
+   "kind": "on",
+   "rpm": 2184,
+   "start": 15.512958,
+   "length": 0.796833
+  },
+  {
+   "kind": "on",
+   "rpm": 2506,
+   "start": 17.958771,
+   "length": 0.802146
+  },
+  {
+   "kind": "on",
+   "rpm": 2990,
+   "start": 20.410604,
+   "length": 0.797542
+  },
+  {
+   "kind": "on",
+   "rpm": 3067,
+   "start": 22.857667,
+   "length": 0.801979
+  },
+  {
+   "kind": "on",
+   "rpm": 3879,
+   "start": 25.312146,
+   "length": 0.800521
+  }
+ ]
+}

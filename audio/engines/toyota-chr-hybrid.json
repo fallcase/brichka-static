@@ -1,0 +1,38 @@
+{
+ "id": "toyota-chr-hybrid",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 6075,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 777,
+   "start": 3.215813,
+   "length": 0.791937
+  },
+  {
+   "kind": "on",
+   "rpm": 1319,
+   "start": 5.645729,
+   "length": 0.796042
+  },
+  {
+   "kind": "on",
+   "rpm": 1908,
+   "start": 8.089562,
+   "length": 0.80175
+  },
+  {
+   "kind": "on",
+   "rpm": 6075,
+   "start": 10.543104,
+   "length": 0.800042
+  }
+ ]
+}

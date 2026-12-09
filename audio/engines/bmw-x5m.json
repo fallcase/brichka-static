@@ -1,0 +1,74 @@
+{
+ "id": "bmw-x5m",
+ "cylinders": 8,
+ "idleRpm": 717,
+ "redlineRpm": 2345,
+ "loops": [
+  {
+   "kind": "off",
+   "rpm": 717,
+   "start": 0.794771,
+   "length": 0.794771
+  },
+  {
+   "kind": "off",
+   "rpm": 893,
+   "start": 3.240542,
+   "length": 0.806229
+  },
+  {
+   "kind": "off",
+   "rpm": 1048,
+   "start": 5.70475,
+   "length": 0.80175
+  },
+  {
+   "kind": "off",
+   "rpm": 1272,
+   "start": 8.159958,
+   "length": 0.801708
+  },
+  {
+   "kind": "on",
+   "rpm": 802,
+   "start": 10.617146,
+   "length": 0.803771
+  },
+  {
+   "kind": "on",
+   "rpm": 1189,
+   "start": 13.069167,
+   "length": 0.794479
+  },
+  {
+   "kind": "on",
+   "rpm": 1356,
+   "start": 15.504458,
+   "length": 0.796333
+  },
+  {
+   "kind": "on",
+   "rpm": 1472,
+   "start": 17.942083,
+   "length": 0.794958
+  },
+  {
+   "kind": "on",
+   "rpm": 1693,
+   "start": 20.37925,
+   "length": 0.79725
+  },
+  {
+   "kind": "on",
+   "rpm": 1828,
+   "start": 22.819708,
+   "length": 0.795958
+  },
+  {
+   "kind": "on",
+   "rpm": 2345,
+   "start": 25.261208,
+   "length": 0.799583
+  }
+ ]
+}

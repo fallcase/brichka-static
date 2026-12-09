@@ -1,0 +1,20 @@
+{
+ "id": "ferrari-812",
+ "cylinders": 12,
+ "idleRpm": 943,
+ "redlineRpm": 1229,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 943,
+   "start": 0.795333,
+   "length": 0.795333
+  },
+  {
+   "kind": "off",
+   "rpm": 1229,
+   "start": 3.233687,
+   "length": 0.797687
+  }
+ ]
+}

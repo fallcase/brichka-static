@@ -1,0 +1,62 @@
+{
+ "id": "renault-r4",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 2217,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 623,
+   "start": 3.217812,
+   "length": 0.793937
+  },
+  {
+   "kind": "off",
+   "rpm": 747,
+   "start": 5.658646,
+   "length": 0.802958
+  },
+  {
+   "kind": "on",
+   "rpm": 739,
+   "start": 8.105854,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 848,
+   "start": 10.534854,
+   "length": 0.796417
+  },
+  {
+   "kind": "on",
+   "rpm": 1059,
+   "start": 12.970917,
+   "length": 0.793229
+  },
+  {
+   "kind": "on",
+   "rpm": 1594,
+   "start": 15.407,
+   "length": 0.799625
+  },
+  {
+   "kind": "on",
+   "rpm": 1817,
+   "start": 17.857146,
+   "length": 0.800896
+  },
+  {
+   "kind": "on",
+   "rpm": 2217,
+   "start": 20.307479,
+   "length": 0.798542
+  }
+ ]
+}

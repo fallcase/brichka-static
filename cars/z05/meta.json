@@ -1,0 +1,162 @@
+{
+ "id": "z05",
+ "pack": "zerogrid",
+ "source": "Car05",
+ "wheels": {
+  "FL": {
+   "center": [
+    0.73386,
+    0.3137,
+    1.23302
+   ],
+   "radius": 0.3137,
+   "width": 0.2217
+  },
+  "FR": {
+   "center": [
+    -0.73386,
+    0.3137,
+    1.23302
+   ],
+   "radius": 0.3137,
+   "width": 0.2217
+  },
+  "RL": {
+   "center": [
+    0.73386,
+    0.3137,
+    -1.23302
+   ],
+   "radius": 0.3137,
+   "width": 0.2217
+  },
+  "RR": {
+   "center": [
+    -0.73386,
+    0.3137,
+    -1.23302
+   ],
+   "radius": 0.3137,
+   "width": 0.2217
+  }
+ },
+ "size": [
+  1.89139,
+  1.43244,
+  3.74167
+ ],
+ "bodyMin": [
+  -0.9457,
+  0.12023,
+  -1.82819
+ ],
+ "bodyMax": [
+  0.9457,
+  1.55267,
+  1.91348
+ ],
+ "skins": [
+  {
+   "id": "BW1",
+   "overrides": {
+    "Car05_Rims": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car05_Body_Wrap.webp"
+    },
+    "Car05_Body": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car05_Body_Wrap.webp"
+    },
+    "Car05_Body_Roof": {
+     "color": [
+      0.0036765078834699013,
+      0.4507858052578251,
+      1.0
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    }
+   }
+  },
+  {
+   "id": "BW2",
+   "overrides": {
+    "Car05_Body": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car02_Body_Wrap.webp"
+    },
+    "Car05_Body2": {
+     "color": [
+      0.16826942952593915,
+      0.03071344887910996,
+      0.9386859047133614
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    },
+    "Car05_Body_Roof": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car02_Body_Wrap.webp"
+    }
+   }
+  },
+  {
+   "id": "BW3",
+   "overrides": {
+    "Car05_Body": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car05_Body_Wrap2.webp"
+    },
+    "Car05_Body2": {
+     "color": [
+      0.18116427109002506,
+      0.04373503694691259,
+      0.05126946152807598
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    },
+    "Car05_Body_Roof": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car05_Body_Wrap2.webp"
+    }
+   }
+  }
+ ]
+}

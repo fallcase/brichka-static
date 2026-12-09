@@ -1,0 +1,26 @@
+{
+ "id": "amc-javelin",
+ "cylinders": 8,
+ "idleRpm": 805,
+ "redlineRpm": 1076,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 805,
+   "start": 0.801,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 1033,
+   "start": 3.251271,
+   "length": 0.798271
+  },
+  {
+   "kind": "on",
+   "rpm": 1076,
+   "start": 5.699708,
+   "length": 0.801896
+  }
+ ]
+}

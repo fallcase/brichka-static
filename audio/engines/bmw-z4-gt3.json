@@ -1,0 +1,80 @@
+{
+ "id": "bmw-z4-gt3",
+ "cylinders": 8,
+ "idleRpm": 594,
+ "redlineRpm": 7875,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 594,
+   "start": 0.808708,
+   "length": 0.808708
+  },
+  {
+   "kind": "off",
+   "rpm": 636,
+   "start": 3.277958,
+   "length": 0.801833
+  },
+  {
+   "kind": "off",
+   "rpm": 1169,
+   "start": 5.726979,
+   "length": 0.795354
+  },
+  {
+   "kind": "on",
+   "rpm": 765,
+   "start": 8.171292,
+   "length": 0.803604
+  },
+  {
+   "kind": "on",
+   "rpm": 1159,
+   "start": 10.63125,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1369,
+   "start": 13.086354,
+   "length": 0.799604
+  },
+  {
+   "kind": "on",
+   "rpm": 1744,
+   "start": 15.535271,
+   "length": 0.799708
+  },
+  {
+   "kind": "on",
+   "rpm": 2377,
+   "start": 17.986125,
+   "length": 0.801438
+  },
+  {
+   "kind": "on",
+   "rpm": 2626,
+   "start": 20.438542,
+   "length": 0.799542
+  },
+  {
+   "kind": "on",
+   "rpm": 3239,
+   "start": 22.888792,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 3955,
+   "start": 25.341438,
+   "length": 0.800312
+  },
+  {
+   "kind": "on",
+   "rpm": 7875,
+   "start": 27.792083,
+   "length": 0.800021
+  }
+ ]
+}

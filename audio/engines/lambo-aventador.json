@@ -1,0 +1,98 @@
+{
+ "id": "lambo-aventador",
+ "cylinders": 12,
+ "idleRpm": 404,
+ "redlineRpm": 1610,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 404,
+   "start": 0.792729,
+   "length": 0.792729
+  },
+  {
+   "kind": "off",
+   "rpm": 742,
+   "start": 3.223792,
+   "length": 0.795604
+  },
+  {
+   "kind": "off",
+   "rpm": 1041,
+   "start": 5.662125,
+   "length": 0.797125
+  },
+  {
+   "kind": "off",
+   "rpm": 1174,
+   "start": 8.107229,
+   "length": 0.800854
+  },
+  {
+   "kind": "off",
+   "rpm": 1575,
+   "start": 10.559188,
+   "length": 0.80025
+  },
+  {
+   "kind": "on",
+   "rpm": 549,
+   "start": 13.010687,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 628,
+   "start": 15.458417,
+   "length": 0.795729
+  },
+  {
+   "kind": "on",
+   "rpm": 719,
+   "start": 17.906813,
+   "length": 0.806937
+  },
+  {
+   "kind": "on",
+   "rpm": 822,
+   "start": 20.373417,
+   "length": 0.802729
+  },
+  {
+   "kind": "on",
+   "rpm": 940,
+   "start": 22.826333,
+   "length": 0.797458
+  },
+  {
+   "kind": "on",
+   "rpm": 1042,
+   "start": 25.267813,
+   "length": 0.796562
+  },
+  {
+   "kind": "on",
+   "rpm": 1151,
+   "start": 27.71,
+   "length": 0.799063
+  },
+  {
+   "kind": "on",
+   "rpm": 1311,
+   "start": 30.159104,
+   "length": 0.800979
+  },
+  {
+   "kind": "on",
+   "rpm": 1478,
+   "start": 32.609604,
+   "length": 0.798542
+  },
+  {
+   "kind": "on",
+   "rpm": 1610,
+   "start": 35.057812,
+   "length": 0.801125
+  }
+ ]
+}

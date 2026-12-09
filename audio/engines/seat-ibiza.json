@@ -1,0 +1,20 @@
+{
+ "id": "seat-ibiza",
+ "cylinders": 3,
+ "idleRpm": 3000,
+ "redlineRpm": 3030,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 3000,
+   "start": 0.795042,
+   "length": 0.795042
+  },
+  {
+   "kind": "on",
+   "rpm": 3030,
+   "start": 3.235604,
+   "length": 0.800479
+  }
+ ]
+}

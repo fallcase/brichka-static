@@ -1,0 +1,17 @@
+{
+ "name": "Volkswagen Golf GTI (Mk2)",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.83544,
+    -1.82849
+   ],
+   "normal": [
+    0,
+    0.08852,
+    -0.99607
+   ]
+  }
+ }
+}

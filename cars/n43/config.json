@@ -1,0 +1,17 @@
+{
+ "name": "Nissan Tiida Hatchback (C11)",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.40165,
+    -2.04234
+   ],
+   "normal": [
+    0,
+    0.02446,
+    -0.9997
+   ]
+  }
+ }
+}

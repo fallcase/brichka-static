@@ -1,0 +1,17 @@
+{
+ "name": "Ford F-150 Lariat SuperCab",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.58853,
+    -2.96479
+   ],
+   "normal": [
+    0.0,
+    0.00463,
+    -0.99999
+   ]
+  }
+ }
+}

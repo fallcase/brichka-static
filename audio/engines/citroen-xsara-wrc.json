@@ -1,0 +1,98 @@
+{
+ "id": "citroen-xsara-wrc",
+ "cylinders": 4,
+ "idleRpm": 624,
+ "redlineRpm": 3175,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 624,
+   "start": 0.793375,
+   "length": 0.793375
+  },
+  {
+   "kind": "off",
+   "rpm": 682,
+   "start": 3.221833,
+   "length": 0.791708
+  },
+  {
+   "kind": "off",
+   "rpm": 795,
+   "start": 5.647458,
+   "length": 0.792208
+  },
+  {
+   "kind": "off",
+   "rpm": 927,
+   "start": 8.074563,
+   "length": 0.792687
+  },
+  {
+   "kind": "off",
+   "rpm": 1097,
+   "start": 10.503292,
+   "length": 0.793354
+  },
+  {
+   "kind": "on",
+   "rpm": 905,
+   "start": 12.935187,
+   "length": 0.795188
+  },
+  {
+   "kind": "on",
+   "rpm": 1056,
+   "start": 15.37125,
+   "length": 0.795687
+  },
+  {
+   "kind": "on",
+   "rpm": 1113,
+   "start": 17.807667,
+   "length": 0.795042
+  },
+  {
+   "kind": "on",
+   "rpm": 1341,
+   "start": 20.252833,
+   "length": 0.805083
+  },
+  {
+   "kind": "on",
+   "rpm": 1532,
+   "start": 22.715833,
+   "length": 0.802833
+  },
+  {
+   "kind": "on",
+   "rpm": 1927,
+   "start": 25.173063,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 2088,
+   "start": 27.623708,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 2353,
+   "start": 30.071854,
+   "length": 0.803104
+  },
+  {
+   "kind": "on",
+   "rpm": 2789,
+   "start": 32.529542,
+   "length": 0.801479
+  },
+  {
+   "kind": "on",
+   "rpm": 3175,
+   "start": 34.980917,
+   "length": 0.798417
+  }
+ ]
+}

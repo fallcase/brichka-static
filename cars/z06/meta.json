@@ -1,0 +1,153 @@
+{
+ "id": "z06",
+ "pack": "zerogrid",
+ "source": "Car06",
+ "wheels": {
+  "FL": {
+   "center": [
+    0.78137,
+    0.32,
+    1.26036
+   ],
+   "radius": 0.32,
+   "width": 0.2546
+  },
+  "FR": {
+   "center": [
+    -0.78137,
+    0.32,
+    1.26036
+   ],
+   "radius": 0.32,
+   "width": 0.2546
+  },
+  "RL": {
+   "center": [
+    0.78137,
+    0.32,
+    -1.26036
+   ],
+   "radius": 0.32,
+   "width": 0.2546
+  },
+  "RR": {
+   "center": [
+    -0.78137,
+    0.32,
+    -1.26036
+   ],
+   "radius": 0.32,
+   "width": 0.2546
+  }
+ },
+ "size": [
+  1.89181,
+  1.13359,
+  4.51894
+ ],
+ "bodyMin": [
+  -0.9459,
+  0.10777,
+  -2.29425
+ ],
+ "bodyMax": [
+  0.9459,
+  1.24136,
+  2.22469
+ ],
+ "skins": [
+  {
+   "id": "BW1",
+   "overrides": {
+    "Car06_Body": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car06_Body_Wrap.webp"
+    },
+    "Car06_Trims": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car06_Body_Wrap.webp"
+    }
+   }
+  },
+  {
+   "id": "BW2",
+   "overrides": {
+    "Car06_Rims": {
+     "color": [
+      0.18447502279053724,
+      0.009721218740121025,
+      0.679542551525345
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    },
+    "Car06_Body": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car02_Body_Wrap.webp"
+    },
+    "Car06_Trims": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car06_Body_Wrap.webp"
+    }
+   }
+  },
+  {
+   "id": "BW3",
+   "overrides": {
+    "Car06_Rims": {
+     "color": [
+      0.9911022524213199,
+      0.9046612921960776,
+      0.012286490070313504
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    },
+    "Car06_Body": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car06_Body_Wrap2.webp"
+    },
+    "Car06_Trims": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car06_Body_Wrap.webp"
+    }
+   }
+  }
+ ]
+}

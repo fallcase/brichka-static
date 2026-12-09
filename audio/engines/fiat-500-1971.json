@@ -1,0 +1,44 @@
+{
+ "id": "fiat-500-1971",
+ "cylinders": 2,
+ "idleRpm": 588,
+ "redlineRpm": 1017,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 732,
+   "start": 3.223104,
+   "length": 0.799229
+  },
+  {
+   "kind": "off",
+   "rpm": 1017,
+   "start": 5.668188,
+   "length": 0.796625
+  },
+  {
+   "kind": "on",
+   "rpm": 741,
+   "start": 8.121292,
+   "length": 0.809854
+  },
+  {
+   "kind": "on",
+   "rpm": 846,
+   "start": 10.588917,
+   "length": 0.797917
+  },
+  {
+   "kind": "on",
+   "rpm": 966,
+   "start": 13.042271,
+   "length": 0.807521
+  }
+ ]
+}

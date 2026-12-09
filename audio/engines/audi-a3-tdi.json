@@ -1,0 +1,14 @@
+{
+ "id": "audi-a3-tdi",
+ "cylinders": 4,
+ "idleRpm": 1038,
+ "redlineRpm": 1038,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1038,
+   "start": 0.794771,
+   "length": 0.794771
+  }
+ ]
+}

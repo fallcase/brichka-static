@@ -1,0 +1,50 @@
+{
+ "id": "polonez",
+ "cylinders": 4,
+ "idleRpm": 606,
+ "redlineRpm": 1890,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 606,
+   "start": 0.792729,
+   "length": 0.792729
+  },
+  {
+   "kind": "off",
+   "rpm": 936,
+   "start": 3.229583,
+   "length": 0.801396
+  },
+  {
+   "kind": "off",
+   "rpm": 1151,
+   "start": 5.677646,
+   "length": 0.795271
+  },
+  {
+   "kind": "off",
+   "rpm": 1566,
+   "start": 8.122854,
+   "length": 0.804667
+  },
+  {
+   "kind": "off",
+   "rpm": 1794,
+   "start": 10.584833,
+   "length": 0.802646
+  },
+  {
+   "kind": "on",
+   "rpm": 1159,
+   "start": 13.042875,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1890,
+   "start": 15.500104,
+   "length": 0.801729
+  }
+ ]
+}

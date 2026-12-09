@@ -1,0 +1,92 @@
+{
+ "id": "focus-rs",
+ "cylinders": 4,
+ "idleRpm": 1069,
+ "redlineRpm": 3239,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1502,
+   "start": 0.799042,
+   "length": 0.799042
+  },
+  {
+   "kind": "off",
+   "rpm": 1069,
+   "start": 3.247063,
+   "length": 0.799937
+  },
+  {
+   "kind": "off",
+   "rpm": 1419,
+   "start": 5.700583,
+   "length": 0.803646
+  },
+  {
+   "kind": "off",
+   "rpm": 2237,
+   "start": 8.15575,
+   "length": 0.797875
+  },
+  {
+   "kind": "off",
+   "rpm": 2613,
+   "start": 10.599312,
+   "length": 0.797813
+  },
+  {
+   "kind": "on",
+   "rpm": 1946,
+   "start": 13.046625,
+   "length": 0.801687
+  },
+  {
+   "kind": "on",
+   "rpm": 2121,
+   "start": 15.499,
+   "length": 0.799
+  },
+  {
+   "kind": "on",
+   "rpm": 2206,
+   "start": 17.949437,
+   "length": 0.802438
+  },
+  {
+   "kind": "on",
+   "rpm": 2449,
+   "start": 20.406604,
+   "length": 0.802292
+  },
+  {
+   "kind": "on",
+   "rpm": 2562,
+   "start": 22.863354,
+   "length": 0.802167
+  },
+  {
+   "kind": "on",
+   "rpm": 2789,
+   "start": 25.319167,
+   "length": 0.801479
+  },
+  {
+   "kind": "on",
+   "rpm": 2931,
+   "start": 27.770396,
+   "length": 0.798271
+  },
+  {
+   "kind": "on",
+   "rpm": 3112,
+   "start": 30.217,
+   "length": 0.800063
+  },
+  {
+   "kind": "on",
+   "rpm": 3239,
+   "start": 32.668292,
+   "length": 0.801167
+  }
+ ]
+}

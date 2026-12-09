@@ -1,0 +1,92 @@
+{
+ "id": "audi-quattro",
+ "cylinders": 5,
+ "idleRpm": 619,
+ "redlineRpm": 3880,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 619,
+   "start": 0.795312,
+   "length": 0.795312
+  },
+  {
+   "kind": "off",
+   "rpm": 1423,
+   "start": 3.237271,
+   "length": 0.801333
+  },
+  {
+   "kind": "off",
+   "rpm": 1790,
+   "start": 5.687812,
+   "length": 0.797875
+  },
+  {
+   "kind": "off",
+   "rpm": 2845,
+   "start": 8.134896,
+   "length": 0.801333
+  },
+  {
+   "kind": "on",
+   "rpm": 955,
+   "start": 10.591771,
+   "length": 0.804208
+  },
+  {
+   "kind": "on",
+   "rpm": 1226,
+   "start": 13.053021,
+   "length": 0.802833
+  },
+  {
+   "kind": "on",
+   "rpm": 1395,
+   "start": 15.508396,
+   "length": 0.799708
+  },
+  {
+   "kind": "on",
+   "rpm": 1621,
+   "start": 17.957375,
+   "length": 0.799562
+  },
+  {
+   "kind": "on",
+   "rpm": 1854,
+   "start": 20.40925,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1948,
+   "start": 22.865375,
+   "length": 0.800625
+  },
+  {
+   "kind": "on",
+   "rpm": 2263,
+   "start": 25.311958,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 2847,
+   "start": 27.753396,
+   "length": 0.800771
+  },
+  {
+   "kind": "on",
+   "rpm": 3178,
+   "start": 30.205521,
+   "length": 0.800583
+  },
+  {
+   "kind": "on",
+   "rpm": 3880,
+   "start": 32.654646,
+   "length": 0.797958
+  }
+ ]
+}

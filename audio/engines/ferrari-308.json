@@ -1,0 +1,68 @@
+{
+ "id": "ferrari-308",
+ "cylinders": 8,
+ "idleRpm": 987,
+ "redlineRpm": 2239,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 987,
+   "start": 0.805063,
+   "length": 0.805063
+  },
+  {
+   "kind": "off",
+   "rpm": 1007,
+   "start": 3.269792,
+   "length": 0.804604
+  },
+  {
+   "kind": "on",
+   "rpm": 1314,
+   "start": 5.727875,
+   "length": 0.798875
+  },
+  {
+   "kind": "on",
+   "rpm": 1370,
+   "start": 8.174771,
+   "length": 0.799146
+  },
+  {
+   "kind": "on",
+   "rpm": 1507,
+   "start": 10.619271,
+   "length": 0.796208
+  },
+  {
+   "kind": "on",
+   "rpm": 1571,
+   "start": 13.063833,
+   "length": 0.802146
+  },
+  {
+   "kind": "on",
+   "rpm": 1628,
+   "start": 15.519833,
+   "length": 0.801708
+  },
+  {
+   "kind": "on",
+   "rpm": 1825,
+   "start": 17.970729,
+   "length": 0.797479
+  },
+  {
+   "kind": "on",
+   "rpm": 1986,
+   "start": 20.416271,
+   "length": 0.800583
+  },
+  {
+   "kind": "on",
+   "rpm": 2239,
+   "start": 22.86475,
+   "length": 0.797312
+  }
+ ]
+}

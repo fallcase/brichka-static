@@ -1,0 +1,17 @@
+{
+ "name": "Bentley Bentayga V8",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.90149,
+    -2.50653
+   ],
+   "normal": [
+    0.0,
+    0.07777,
+    -0.99697
+   ]
+  }
+ }
+}

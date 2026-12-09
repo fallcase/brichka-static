@@ -1,0 +1,26 @@
+{
+ "id": "lotus-exige",
+ "cylinders": 6,
+ "idleRpm": 1994,
+ "redlineRpm": 2675,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1994,
+   "start": 0.797542,
+   "length": 0.797542
+  },
+  {
+   "kind": "on",
+   "rpm": 2663,
+   "start": 3.2425,
+   "length": 0.799875
+  },
+  {
+   "kind": "on",
+   "rpm": 2675,
+   "start": 5.692312,
+   "length": 0.800063
+  }
+ ]
+}

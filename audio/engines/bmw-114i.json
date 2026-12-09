@@ -1,0 +1,74 @@
+{
+ "id": "bmw-114i",
+ "cylinders": 4,
+ "idleRpm": 710,
+ "redlineRpm": 1947,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 710,
+   "start": 0.802417,
+   "length": 0.802417
+  },
+  {
+   "kind": "on",
+   "rpm": 921,
+   "start": 3.255417,
+   "length": 0.798167
+  },
+  {
+   "kind": "on",
+   "rpm": 1028,
+   "start": 5.7045,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1136,
+   "start": 8.165729,
+   "length": 0.805729
+  },
+  {
+   "kind": "on",
+   "rpm": 1182,
+   "start": 10.626771,
+   "length": 0.799583
+  },
+  {
+   "kind": "on",
+   "rpm": 1255,
+   "start": 13.076854,
+   "length": 0.800917
+  },
+  {
+   "kind": "on",
+   "rpm": 1373,
+   "start": 15.526354,
+   "length": 0.797667
+  },
+  {
+   "kind": "on",
+   "rpm": 1547,
+   "start": 17.976229,
+   "length": 0.804542
+  },
+  {
+   "kind": "on",
+   "rpm": 1594,
+   "start": 20.434938,
+   "length": 0.799625
+  },
+  {
+   "kind": "on",
+   "rpm": 1797,
+   "start": 22.885354,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 1947,
+   "start": 25.339,
+   "length": 0.801312
+  }
+ ]
+}

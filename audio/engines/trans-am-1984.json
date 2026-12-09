@@ -1,0 +1,20 @@
+{
+ "id": "trans-am-1984",
+ "cylinders": 8,
+ "idleRpm": 599,
+ "redlineRpm": 842,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 599,
+   "start": 0.800687,
+   "length": 0.800687
+  },
+  {
+   "kind": "on",
+   "rpm": 842,
+   "start": 3.253979,
+   "length": 0.801917
+  }
+ ]
+}

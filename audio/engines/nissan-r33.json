@@ -1,0 +1,98 @@
+{
+ "id": "nissan-r33",
+ "cylinders": 6,
+ "idleRpm": 799,
+ "redlineRpm": 3365,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 799,
+   "start": 0.800687,
+   "length": 0.800687
+  },
+  {
+   "kind": "off",
+   "rpm": 1013,
+   "start": 3.261625,
+   "length": 0.809562
+  },
+  {
+   "kind": "off",
+   "rpm": 1308,
+   "start": 5.726083,
+   "length": 0.795333
+  },
+  {
+   "kind": "off",
+   "rpm": 1866,
+   "start": 8.170646,
+   "length": 0.803896
+  },
+  {
+   "kind": "off",
+   "rpm": 2544,
+   "start": 10.630187,
+   "length": 0.80175
+  },
+  {
+   "kind": "on",
+   "rpm": 1041,
+   "start": 13.090333,
+   "length": 0.806646
+  },
+  {
+   "kind": "on",
+   "rpm": 1265,
+   "start": 15.560104,
+   "length": 0.806479
+  },
+  {
+   "kind": "on",
+   "rpm": 1398,
+   "start": 18.02425,
+   "length": 0.801188
+  },
+  {
+   "kind": "on",
+   "rpm": 1487,
+   "start": 20.470417,
+   "length": 0.793792
+  },
+  {
+   "kind": "on",
+   "rpm": 1713,
+   "start": 22.913417,
+   "length": 0.805417
+  },
+  {
+   "kind": "on",
+   "rpm": 1975,
+   "start": 25.374292,
+   "length": 0.800042
+  },
+  {
+   "kind": "on",
+   "rpm": 2276,
+   "start": 27.823937,
+   "length": 0.799562
+  },
+  {
+   "kind": "on",
+   "rpm": 2519,
+   "start": 30.274917,
+   "length": 0.801854
+  },
+  {
+   "kind": "on",
+   "rpm": 2926,
+   "start": 32.728333,
+   "length": 0.799708
+  },
+  {
+   "kind": "on",
+   "rpm": 3365,
+   "start": 35.180146,
+   "length": 0.802396
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "abarth-595",
+ "cylinders": 4,
+ "idleRpm": 710,
+ "redlineRpm": 1512,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 710,
+   "start": 0.802417,
+   "length": 0.802417
+  },
+  {
+   "kind": "off",
+   "rpm": 762,
+   "start": 3.264,
+   "length": 0.80675
+  },
+  {
+   "kind": "off",
+   "rpm": 1028,
+   "start": 5.730354,
+   "length": 0.802854
+  },
+  {
+   "kind": "off",
+   "rpm": 1194,
+   "start": 8.190146,
+   "length": 0.804083
+  },
+  {
+   "kind": "off",
+   "rpm": 1387,
+   "start": 10.648542,
+   "length": 0.800229
+  },
+  {
+   "kind": "on",
+   "rpm": 958,
+   "start": 13.097417,
+   "length": 0.798417
+  },
+  {
+   "kind": "on",
+   "rpm": 1018,
+   "start": 15.540313,
+   "length": 0.796063
+  },
+  {
+   "kind": "on",
+   "rpm": 1064,
+   "start": 17.972188,
+   "length": 0.78975
+  },
+  {
+   "kind": "on",
+   "rpm": 1136,
+   "start": 20.407229,
+   "length": 0.805542
+  },
+  {
+   "kind": "on",
+   "rpm": 1271,
+   "start": 22.870625,
+   "length": 0.802312
+  },
+  {
+   "kind": "on",
+   "rpm": 1512,
+   "start": 25.328729,
+   "length": 0.803479
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "kia-niro-ev",
+ "cylinders": 4,
+ "idleRpm": 487,
+ "redlineRpm": 2906,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 487,
+   "start": 0.801312,
+   "length": 0.801312
+  },
+  {
+   "kind": "off",
+   "rpm": 1053,
+   "start": 3.255458,
+   "length": 0.801521
+  },
+  {
+   "kind": "off",
+   "rpm": 1624,
+   "start": 5.707562,
+   "length": 0.799063
+  },
+  {
+   "kind": "off",
+   "rpm": 1860,
+   "start": 8.156208,
+   "length": 0.800521
+  },
+  {
+   "kind": "off",
+   "rpm": 2846,
+   "start": 10.607,
+   "length": 0.79975
+  },
+  {
+   "kind": "on",
+   "rpm": 625,
+   "start": 13.054937,
+   "length": 0.798438
+  },
+  {
+   "kind": "on",
+   "rpm": 855,
+   "start": 15.499625,
+   "length": 0.797813
+  },
+  {
+   "kind": "on",
+   "rpm": 1003,
+   "start": 17.945167,
+   "length": 0.799917
+  },
+  {
+   "kind": "on",
+   "rpm": 1039,
+   "start": 20.396042,
+   "length": 0.801042
+  },
+  {
+   "kind": "on",
+   "rpm": 1430,
+   "start": 22.847729,
+   "length": 0.799604
+  },
+  {
+   "kind": "on",
+   "rpm": 1712,
+   "start": 25.296479,
+   "length": 0.799542
+  },
+  {
+   "kind": "on",
+   "rpm": 1746,
+   "start": 27.746479,
+   "length": 0.800917
+  },
+  {
+   "kind": "on",
+   "rpm": 2219,
+   "start": 30.197583,
+   "length": 0.799271
+  },
+  {
+   "kind": "on",
+   "rpm": 2502,
+   "start": 32.646604,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 2906,
+   "start": 35.097729,
+   "length": 0.800167
+  }
+ ]
+}

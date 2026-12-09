@@ -1,0 +1,38 @@
+{
+ "id": "opel-astra-cdti",
+ "cylinders": 4,
+ "idleRpm": 882,
+ "redlineRpm": 1170,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1170,
+   "start": 0.794792,
+   "length": 0.794792
+  },
+  {
+   "kind": "off",
+   "rpm": 882,
+   "start": 3.233625,
+   "length": 0.79925
+  },
+  {
+   "kind": "off",
+   "rpm": 949,
+   "start": 5.688375,
+   "length": 0.80625
+  },
+  {
+   "kind": "off",
+   "rpm": 963,
+   "start": 8.145125,
+   "length": 0.79425
+  },
+  {
+   "kind": "off",
+   "rpm": 1095,
+   "start": 10.578104,
+   "length": 0.794479
+  }
+ ]
+}

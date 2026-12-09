@@ -1,0 +1,80 @@
+{
+ "id": "peugeot-208-jwrc",
+ "cylinders": 3,
+ "idleRpm": 723,
+ "redlineRpm": 2202,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 723,
+   "start": 0.801792,
+   "length": 0.801792
+  },
+  {
+   "kind": "off",
+   "rpm": 883,
+   "start": 3.248167,
+   "length": 0.792792
+  },
+  {
+   "kind": "on",
+   "rpm": 966,
+   "start": 5.691,
+   "length": 0.80725
+  },
+  {
+   "kind": "on",
+   "rpm": 1089,
+   "start": 8.163438,
+   "length": 0.807937
+  },
+  {
+   "kind": "on",
+   "rpm": 1176,
+   "start": 10.628312,
+   "length": 0.799
+  },
+  {
+   "kind": "on",
+   "rpm": 1271,
+   "start": 13.078542,
+   "length": 0.802229
+  },
+  {
+   "kind": "on",
+   "rpm": 1370,
+   "start": 15.53575,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1469,
+   "start": 17.99425,
+   "length": 0.803
+  },
+  {
+   "kind": "on",
+   "rpm": 1632,
+   "start": 20.446667,
+   "length": 0.796417
+  },
+  {
+   "kind": "on",
+   "rpm": 1714,
+   "start": 22.894833,
+   "length": 0.805333
+  },
+  {
+   "kind": "on",
+   "rpm": 1942,
+   "start": 25.358625,
+   "length": 0.803125
+  },
+  {
+   "kind": "on",
+   "rpm": 2202,
+   "start": 27.814208,
+   "length": 0.799333
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Mercedes-AMG CLA 45 Shooting Brake",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.79773,
+    -2.21571
+   ],
+   "normal": [
+    0,
+    0.08628,
+    -0.99627
+   ]
+  }
+ }
+}

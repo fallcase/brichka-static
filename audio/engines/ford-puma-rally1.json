@@ -1,0 +1,98 @@
+{
+ "id": "ford-puma-rally1",
+ "cylinders": 3,
+ "idleRpm": 633,
+ "redlineRpm": 2779,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 633,
+   "start": 0.80625,
+   "length": 0.80625
+  },
+  {
+   "kind": "off",
+   "rpm": 800,
+   "start": 3.269042,
+   "length": 0.800292
+  },
+  {
+   "kind": "off",
+   "rpm": 1331,
+   "start": 5.716208,
+   "length": 0.796583
+  },
+  {
+   "kind": "off",
+   "rpm": 1992,
+   "start": 8.157479,
+   "length": 0.798104
+  },
+  {
+   "kind": "off",
+   "rpm": 2779,
+   "start": 10.604229,
+   "length": 0.800542
+  },
+  {
+   "kind": "on",
+   "rpm": 972,
+   "start": 13.058063,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1080,
+   "start": 15.514729,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 1289,
+   "start": 17.966146,
+   "length": 0.799083
+  },
+  {
+   "kind": "on",
+   "rpm": 1400,
+   "start": 20.414542,
+   "length": 0.800229
+  },
+  {
+   "kind": "on",
+   "rpm": 1533,
+   "start": 22.867271,
+   "length": 0.802271
+  },
+  {
+   "kind": "on",
+   "rpm": 1743,
+   "start": 25.322,
+   "length": 0.800188
+  },
+  {
+   "kind": "on",
+   "rpm": 1907,
+   "start": 27.771979,
+   "length": 0.799604
+  },
+  {
+   "kind": "on",
+   "rpm": 2159,
+   "start": 30.222354,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 2386,
+   "start": 32.675187,
+   "length": 0.8005
+  },
+  {
+   "kind": "on",
+   "rpm": 2483,
+   "start": 35.127563,
+   "length": 0.801375
+  }
+ ]
+}

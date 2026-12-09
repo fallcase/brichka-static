@@ -1,0 +1,26 @@
+{
+ "id": "land-cruiser-td",
+ "cylinders": 6,
+ "idleRpm": 957,
+ "redlineRpm": 1592,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 957,
+   "start": 0.794438,
+   "length": 0.794438
+  },
+  {
+   "kind": "on",
+   "rpm": 1576,
+   "start": 3.232896,
+   "length": 0.799583
+  },
+  {
+   "kind": "on",
+   "rpm": 1592,
+   "start": 5.686271,
+   "length": 0.804208
+  }
+ ]
+}

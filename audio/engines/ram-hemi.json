@@ -1,0 +1,92 @@
+{
+ "id": "ram-hemi",
+ "cylinders": 8,
+ "idleRpm": 646,
+ "redlineRpm": 2274,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 653,
+   "start": 0.804021,
+   "length": 0.804021
+  },
+  {
+   "kind": "off",
+   "rpm": 646,
+   "start": 3.263125,
+   "length": 0.801063
+  },
+  {
+   "kind": "off",
+   "rpm": 658,
+   "start": 5.713,
+   "length": 0.79775
+  },
+  {
+   "kind": "off",
+   "rpm": 935,
+   "start": 8.1605,
+   "length": 0.802
+  },
+  {
+   "kind": "off",
+   "rpm": 1467,
+   "start": 10.612208,
+   "length": 0.797708
+  },
+  {
+   "kind": "on",
+   "rpm": 830,
+   "start": 13.062104,
+   "length": 0.804479
+  },
+  {
+   "kind": "on",
+   "rpm": 935,
+   "start": 15.522937,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 1054,
+   "start": 17.973396,
+   "length": 0.796708
+  },
+  {
+   "kind": "on",
+   "rpm": 1287,
+   "start": 20.415,
+   "length": 0.798188
+  },
+  {
+   "kind": "on",
+   "rpm": 1541,
+   "start": 22.859729,
+   "length": 0.798354
+  },
+  {
+   "kind": "on",
+   "rpm": 1620,
+   "start": 25.307604,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 1834,
+   "start": 27.761625,
+   "length": 0.801687
+  },
+  {
+   "kind": "on",
+   "rpm": 2142,
+   "start": 30.213417,
+   "length": 0.798417
+  },
+  {
+   "kind": "on",
+   "rpm": 2274,
+   "start": 32.661729,
+   "length": 0.801479
+  }
+ ]
+}

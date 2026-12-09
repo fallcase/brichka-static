@@ -1,0 +1,17 @@
+{
+ "name": "Chery Arrizo 8",
+ "plates": {
+  "front": {
+   "position": [
+    0,
+    0.52812,
+    2.32262
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  }
+ }
+}

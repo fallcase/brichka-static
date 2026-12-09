@@ -1,0 +1,20 @@
+{
+ "id": "mazda-rx8",
+ "cylinders": 4,
+ "idleRpm": 4040,
+ "redlineRpm": 4950,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 4040,
+   "start": 0.801896,
+   "length": 0.801896
+  },
+  {
+   "kind": "on",
+   "rpm": 4950,
+   "start": 3.254125,
+   "length": 0.798438
+  }
+ ]
+}

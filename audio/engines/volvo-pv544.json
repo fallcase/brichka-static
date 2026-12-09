@@ -1,0 +1,68 @@
+{
+ "id": "volvo-pv544",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 1780,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 611,
+   "start": 3.233833,
+   "length": 0.809958
+  },
+  {
+   "kind": "off",
+   "rpm": 743,
+   "start": 5.711583,
+   "length": 0.807833
+  },
+  {
+   "kind": "off",
+   "rpm": 1044,
+   "start": 8.182167,
+   "length": 0.804917
+  },
+  {
+   "kind": "on",
+   "rpm": 868,
+   "start": 10.637,
+   "length": 0.795
+  },
+  {
+   "kind": "on",
+   "rpm": 997,
+   "start": 13.074063,
+   "length": 0.797063
+  },
+  {
+   "kind": "on",
+   "rpm": 1091,
+   "start": 15.515313,
+   "length": 0.797125
+  },
+  {
+   "kind": "on",
+   "rpm": 1230,
+   "start": 17.964437,
+   "length": 0.804875
+  },
+  {
+   "kind": "on",
+   "rpm": 1262,
+   "start": 20.42075,
+   "length": 0.796562
+  },
+  {
+   "kind": "on",
+   "rpm": 1780,
+   "start": 22.864313,
+   "length": 0.800438
+  }
+ ]
+}

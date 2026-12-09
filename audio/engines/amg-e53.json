@@ -1,0 +1,26 @@
+{
+ "id": "amg-e53",
+ "cylinders": 6,
+ "idleRpm": 784,
+ "redlineRpm": 2250,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 784,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 1911,
+   "start": 3.219354,
+   "length": 0.795479
+  },
+  {
+   "kind": "off",
+   "rpm": 2250,
+   "start": 5.660229,
+   "length": 0.799917
+  }
+ ]
+}

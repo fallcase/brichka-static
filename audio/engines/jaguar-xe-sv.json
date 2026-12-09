@@ -1,0 +1,38 @@
+{
+ "id": "jaguar-xe-sv",
+ "cylinders": 8,
+ "idleRpm": 618,
+ "redlineRpm": 1313,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 618,
+   "start": 0.801333,
+   "length": 0.801333
+  },
+  {
+   "kind": "off",
+   "rpm": 765,
+   "start": 3.257729,
+   "length": 0.803729
+  },
+  {
+   "kind": "off",
+   "rpm": 1002,
+   "start": 5.708437,
+   "length": 0.79325
+  },
+  {
+   "kind": "off",
+   "rpm": 1147,
+   "start": 8.142667,
+   "length": 0.797729
+  },
+  {
+   "kind": "off",
+   "rpm": 1313,
+   "start": 10.588,
+   "length": 0.799875
+  }
+ ]
+}

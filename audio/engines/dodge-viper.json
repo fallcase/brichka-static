@@ -1,0 +1,98 @@
+{
+ "id": "dodge-viper",
+ "cylinders": 10,
+ "idleRpm": 576,
+ "redlineRpm": 2835,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 984,
+   "start": 0.804875,
+   "length": 0.804875
+  },
+  {
+   "kind": "off",
+   "rpm": 576,
+   "start": 3.256604,
+   "length": 0.791979
+  },
+  {
+   "kind": "off",
+   "rpm": 1116,
+   "start": 5.686,
+   "length": 0.795438
+  },
+  {
+   "kind": "off",
+   "rpm": 1491,
+   "start": 8.123563,
+   "length": 0.796687
+  },
+  {
+   "kind": "off",
+   "rpm": 2320,
+   "start": 10.568625,
+   "length": 0.801687
+  },
+  {
+   "kind": "on",
+   "rpm": 1326,
+   "start": 13.018271,
+   "length": 0.796271
+  },
+  {
+   "kind": "on",
+   "rpm": 1522,
+   "start": 15.457167,
+   "length": 0.796354
+  },
+  {
+   "kind": "on",
+   "rpm": 1564,
+   "start": 17.897917,
+   "length": 0.798042
+  },
+  {
+   "kind": "on",
+   "rpm": 1747,
+   "start": 20.340979,
+   "length": 0.796979
+  },
+  {
+   "kind": "on",
+   "rpm": 1901,
+   "start": 22.786729,
+   "length": 0.801792
+  },
+  {
+   "kind": "on",
+   "rpm": 2019,
+   "start": 25.242708,
+   "length": 0.802396
+  },
+  {
+   "kind": "on",
+   "rpm": 2300,
+   "start": 27.695646,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 2490,
+   "start": 30.142,
+   "length": 0.800063
+  },
+  {
+   "kind": "on",
+   "rpm": 2737,
+   "start": 32.589937,
+   "length": 0.797813
+  },
+  {
+   "kind": "on",
+   "rpm": 2835,
+   "start": 35.035625,
+   "length": 0.800063
+  }
+ ]
+}

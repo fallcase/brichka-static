@@ -1,0 +1,56 @@
+{
+ "id": "corvette-c6",
+ "cylinders": 8,
+ "idleRpm": 677,
+ "redlineRpm": 1900,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1230,
+   "start": 0.804875,
+   "length": 0.804875
+  },
+  {
+   "kind": "off",
+   "rpm": 677,
+   "start": 3.261708,
+   "length": 0.797083
+  },
+  {
+   "kind": "off",
+   "rpm": 792,
+   "start": 5.701562,
+   "length": 0.795687
+  },
+  {
+   "kind": "on",
+   "rpm": 1826,
+   "start": 8.144042,
+   "length": 0.801104
+  },
+  {
+   "kind": "on",
+   "rpm": 1844,
+   "start": 10.597542,
+   "length": 0.801292
+  },
+  {
+   "kind": "on",
+   "rpm": 1862,
+   "start": 13.0515,
+   "length": 0.801375
+  },
+  {
+   "kind": "on",
+   "rpm": 1881,
+   "start": 15.505646,
+   "length": 0.801396
+  },
+  {
+   "kind": "on",
+   "rpm": 1900,
+   "start": 17.959771,
+   "length": 0.801333
+  }
+ ]
+}

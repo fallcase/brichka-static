@@ -1,0 +1,92 @@
+{
+ "id": "mclaren-570s",
+ "cylinders": 8,
+ "idleRpm": 511,
+ "redlineRpm": 4898,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 511,
+   "start": 0.792562,
+   "length": 0.792562
+  },
+  {
+   "kind": "off",
+   "rpm": 754,
+   "start": 3.223646,
+   "length": 0.795958
+  },
+  {
+   "kind": "off",
+   "rpm": 946,
+   "start": 5.658396,
+   "length": 0.792833
+  },
+  {
+   "kind": "off",
+   "rpm": 1796,
+   "start": 8.095792,
+   "length": 0.801729
+  },
+  {
+   "kind": "off",
+   "rpm": 2032,
+   "start": 10.546396,
+   "length": 0.797146
+  },
+  {
+   "kind": "on",
+   "rpm": 722,
+   "start": 13.000646,
+   "length": 0.809958
+  },
+  {
+   "kind": "on",
+   "rpm": 931,
+   "start": 15.475875,
+   "length": 0.805312
+  },
+  {
+   "kind": "on",
+   "rpm": 1201,
+   "start": 17.935896,
+   "length": 0.799396
+  },
+  {
+   "kind": "on",
+   "rpm": 1526,
+   "start": 20.38075,
+   "length": 0.796063
+  },
+  {
+   "kind": "on",
+   "rpm": 1871,
+   "start": 22.82475,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 2330,
+   "start": 25.276792,
+   "length": 0.798292
+  },
+  {
+   "kind": "on",
+   "rpm": 2744,
+   "start": 27.721521,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 3112,
+   "start": 30.167875,
+   "length": 0.800063
+  },
+  {
+   "kind": "on",
+   "rpm": 4898,
+   "start": 32.620292,
+   "length": 0.802292
+  }
+ ]
+}

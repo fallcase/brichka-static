@@ -1,0 +1,68 @@
+{
+ "id": "volvo-142-drag",
+ "cylinders": 4,
+ "idleRpm": 554,
+ "redlineRpm": 1676,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 554,
+   "start": 0.799,
+   "length": 0.799
+  },
+  {
+   "kind": "off",
+   "rpm": 1061,
+   "start": 3.253083,
+   "length": 0.806083
+  },
+  {
+   "kind": "off",
+   "rpm": 1202,
+   "start": 5.713687,
+   "length": 0.798438
+  },
+  {
+   "kind": "on",
+   "rpm": 717,
+   "start": 8.155,
+   "length": 0.794438
+  },
+  {
+   "kind": "on",
+   "rpm": 766,
+   "start": 10.596708,
+   "length": 0.802833
+  },
+  {
+   "kind": "on",
+   "rpm": 890,
+   "start": 13.053146,
+   "length": 0.800771
+  },
+  {
+   "kind": "on",
+   "rpm": 954,
+   "start": 15.506438,
+   "length": 0.80175
+  },
+  {
+   "kind": "on",
+   "rpm": 1013,
+   "start": 17.9595,
+   "length": 0.799562
+  },
+  {
+   "kind": "on",
+   "rpm": 1108,
+   "start": 20.407167,
+   "length": 0.798542
+  },
+  {
+   "kind": "on",
+   "rpm": 1676,
+   "start": 22.85075,
+   "length": 0.7965
+  }
+ ]
+}

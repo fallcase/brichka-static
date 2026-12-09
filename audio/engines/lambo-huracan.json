@@ -1,0 +1,14 @@
+{
+ "id": "lambo-huracan",
+ "cylinders": 10,
+ "idleRpm": 798,
+ "redlineRpm": 798,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 798,
+   "start": 0.797063,
+   "length": 0.797063
+  }
+ ]
+}

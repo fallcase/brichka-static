@@ -1,0 +1,74 @@
+{
+ "id": "jeep-srt8",
+ "cylinders": 8,
+ "idleRpm": 825,
+ "redlineRpm": 1517,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 825,
+   "start": 0.799917,
+   "length": 0.799917
+  },
+  {
+   "kind": "off",
+   "rpm": 958,
+   "start": 3.248542,
+   "length": 0.798792
+  },
+  {
+   "kind": "off",
+   "rpm": 1070,
+   "start": 5.6955,
+   "length": 0.799375
+  },
+  {
+   "kind": "off",
+   "rpm": 1254,
+   "start": 8.145729,
+   "length": 0.801479
+  },
+  {
+   "kind": "on",
+   "rpm": 1124,
+   "start": 10.599167,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 1159,
+   "start": 13.052875,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1218,
+   "start": 15.509,
+   "length": 0.800625
+  },
+  {
+   "kind": "on",
+   "rpm": 1298,
+   "start": 17.957896,
+   "length": 0.797646
+  },
+  {
+   "kind": "on",
+   "rpm": 1303,
+   "start": 20.408938,
+   "length": 0.80575
+  },
+  {
+   "kind": "on",
+   "rpm": 1400,
+   "start": 22.87375,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 1517,
+   "start": 25.331375,
+   "length": 0.801
+  }
+ ]
+}

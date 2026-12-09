@@ -1,0 +1,74 @@
+{
+ "id": "challenger-srt8",
+ "cylinders": 8,
+ "idleRpm": 717,
+ "redlineRpm": 4503,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 717,
+   "start": 0.794438,
+   "length": 0.794438
+  },
+  {
+   "kind": "off",
+   "rpm": 722,
+   "start": 3.243438,
+   "length": 0.810125
+  },
+  {
+   "kind": "off",
+   "rpm": 1129,
+   "start": 5.711,
+   "length": 0.797312
+  },
+  {
+   "kind": "off",
+   "rpm": 1485,
+   "start": 8.153646,
+   "length": 0.798021
+  },
+  {
+   "kind": "on",
+   "rpm": 1080,
+   "start": 10.605,
+   "length": 0.805312
+  },
+  {
+   "kind": "on",
+   "rpm": 1218,
+   "start": 13.06625,
+   "length": 0.800625
+  },
+  {
+   "kind": "on",
+   "rpm": 1359,
+   "start": 15.512125,
+   "length": 0.794625
+  },
+  {
+   "kind": "on",
+   "rpm": 1579,
+   "start": 17.949521,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 1967,
+   "start": 20.3965,
+   "length": 0.800687
+  },
+  {
+   "kind": "on",
+   "rpm": 2284,
+   "start": 22.849125,
+   "length": 0.80125
+  },
+  {
+   "kind": "on",
+   "rpm": 4503,
+   "start": 25.301146,
+   "length": 0.799521
+  }
+ ]
+}

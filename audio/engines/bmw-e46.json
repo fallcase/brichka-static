@@ -1,0 +1,86 @@
+{
+ "id": "bmw-e46",
+ "cylinders": 6,
+ "idleRpm": 784,
+ "redlineRpm": 2923,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 784,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 1371,
+   "start": 3.226437,
+   "length": 0.802562
+  },
+  {
+   "kind": "off",
+   "rpm": 2507,
+   "start": 5.679458,
+   "length": 0.797896
+  },
+  {
+   "kind": "on",
+   "rpm": 1147,
+   "start": 8.127062,
+   "length": 0.801813
+  },
+  {
+   "kind": "on",
+   "rpm": 1323,
+   "start": 10.58175,
+   "length": 0.801063
+  },
+  {
+   "kind": "on",
+   "rpm": 1526,
+   "start": 13.033312,
+   "length": 0.799438
+  },
+  {
+   "kind": "on",
+   "rpm": 1658,
+   "start": 15.478125,
+   "length": 0.795937
+  },
+  {
+   "kind": "on",
+   "rpm": 1771,
+   "start": 17.921875,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 1911,
+   "start": 20.371104,
+   "length": 0.795479
+  },
+  {
+   "kind": "on",
+   "rpm": 2140,
+   "start": 22.815917,
+   "length": 0.803854
+  },
+  {
+   "kind": "on",
+   "rpm": 2454,
+   "start": 25.272458,
+   "length": 0.798833
+  },
+  {
+   "kind": "on",
+   "rpm": 2675,
+   "start": 27.720229,
+   "length": 0.800104
+  },
+  {
+   "kind": "on",
+   "rpm": 2923,
+   "start": 30.171104,
+   "length": 0.800667
+  }
+ ]
+}

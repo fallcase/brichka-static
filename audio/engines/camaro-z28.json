@@ -1,0 +1,98 @@
+{
+ "id": "camaro-z28",
+ "cylinders": 8,
+ "idleRpm": 529,
+ "redlineRpm": 2600,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 529,
+   "start": 0.793229,
+   "length": 0.793229
+  },
+  {
+   "kind": "off",
+   "rpm": 637,
+   "start": 3.230479,
+   "length": 0.800792
+  },
+  {
+   "kind": "off",
+   "rpm": 993,
+   "start": 5.682833,
+   "length": 0.800771
+  },
+  {
+   "kind": "off",
+   "rpm": 1165,
+   "start": 8.132479,
+   "length": 0.798104
+  },
+  {
+   "kind": "off",
+   "rpm": 2045,
+   "start": 10.578208,
+   "length": 0.799521
+  },
+  {
+   "kind": "on",
+   "rpm": 700,
+   "start": 13.030563,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 846,
+   "start": 15.484625,
+   "length": 0.797438
+  },
+  {
+   "kind": "on",
+   "rpm": 890,
+   "start": 17.930271,
+   "length": 0.800771
+  },
+  {
+   "kind": "on",
+   "rpm": 1076,
+   "start": 20.383708,
+   "length": 0.801896
+  },
+  {
+   "kind": "on",
+   "rpm": 1177,
+   "start": 22.840604,
+   "length": 0.803104
+  },
+  {
+   "kind": "on",
+   "rpm": 1429,
+   "start": 25.29475,
+   "length": 0.797937
+  },
+  {
+   "kind": "on",
+   "rpm": 1727,
+   "start": 27.739687,
+   "length": 0.799063
+  },
+  {
+   "kind": "on",
+   "rpm": 1780,
+   "start": 30.188583,
+   "length": 0.800771
+  },
+  {
+   "kind": "on",
+   "rpm": 2067,
+   "start": 32.638396,
+   "length": 0.798271
+  },
+  {
+   "kind": "on",
+   "rpm": 2600,
+   "start": 35.086729,
+   "length": 0.801792
+  }
+ ]
+}

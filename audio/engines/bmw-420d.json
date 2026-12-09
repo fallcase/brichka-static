@@ -1,0 +1,74 @@
+{
+ "id": "bmw-420d",
+ "cylinders": 4,
+ "idleRpm": 662,
+ "redlineRpm": 2151,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 662,
+   "start": 0.792542,
+   "length": 0.792542
+  },
+  {
+   "kind": "off",
+   "rpm": 882,
+   "start": 3.226688,
+   "length": 0.799063
+  },
+  {
+   "kind": "off",
+   "rpm": 1185,
+   "start": 5.672125,
+   "length": 0.797312
+  },
+  {
+   "kind": "off",
+   "rpm": 1675,
+   "start": 8.113812,
+   "length": 0.797063
+  },
+  {
+   "kind": "on",
+   "rpm": 842,
+   "start": 10.559854,
+   "length": 0.801917
+  },
+  {
+   "kind": "on",
+   "rpm": 968,
+   "start": 13.019208,
+   "length": 0.805521
+  },
+  {
+   "kind": "on",
+   "rpm": 1089,
+   "start": 15.479042,
+   "length": 0.798792
+  },
+  {
+   "kind": "on",
+   "rpm": 1248,
+   "start": 17.932021,
+   "length": 0.805396
+  },
+  {
+   "kind": "on",
+   "rpm": 1373,
+   "start": 20.390479,
+   "length": 0.797667
+  },
+  {
+   "kind": "on",
+   "rpm": 1927,
+   "start": 22.837375,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 2151,
+   "start": 25.292396,
+   "length": 0.801896
+  }
+ ]
+}

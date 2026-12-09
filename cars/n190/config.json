@@ -1,0 +1,29 @@
+{
+ "name": "Tesla Cybertruck",
+ "plates": {
+  "front": {
+   "position": [
+    0,
+    0.7,
+    2.63
+   ],
+   "normal": [
+    0,
+    -0.14,
+    0.99
+   ]
+  },
+  "rear": {
+   "position": [
+    0,
+    0.86,
+    -2.85
+   ],
+   "normal": [
+    0,
+    -0.18,
+    -0.984
+   ]
+  }
+ }
+}

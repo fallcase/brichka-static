@@ -1,0 +1,92 @@
+{
+ "id": "bmw-e30",
+ "cylinders": 4,
+ "idleRpm": 636,
+ "redlineRpm": 2130,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 636,
+   "start": 0.801271,
+   "length": 0.801271
+  },
+  {
+   "kind": "off",
+   "rpm": 725,
+   "start": 3.26125,
+   "length": 0.807438
+  },
+  {
+   "kind": "off",
+   "rpm": 850,
+   "start": 5.719896,
+   "length": 0.793771
+  },
+  {
+   "kind": "off",
+   "rpm": 959,
+   "start": 8.155563,
+   "length": 0.798125
+  },
+  {
+   "kind": "off",
+   "rpm": 1114,
+   "start": 10.5965,
+   "length": 0.794687
+  },
+  {
+   "kind": "on",
+   "rpm": 826,
+   "start": 13.034479,
+   "length": 0.798604
+  },
+  {
+   "kind": "on",
+   "rpm": 994,
+   "start": 15.481604,
+   "length": 0.799917
+  },
+  {
+   "kind": "on",
+   "rpm": 1062,
+   "start": 17.936583,
+   "length": 0.805146
+  },
+  {
+   "kind": "on",
+   "rpm": 1204,
+   "start": 20.394396,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 1255,
+   "start": 22.840354,
+   "length": 0.800917
+  },
+  {
+   "kind": "on",
+   "rpm": 1365,
+   "start": 25.294667,
+   "length": 0.802479
+  },
+  {
+   "kind": "on",
+   "rpm": 1547,
+   "start": 27.744854,
+   "length": 0.795229
+  },
+  {
+   "kind": "on",
+   "rpm": 1753,
+   "start": 30.1895,
+   "length": 0.804188
+  },
+  {
+   "kind": "on",
+   "rpm": 2130,
+   "start": 32.650771,
+   "length": 0.802896
+  }
+ ]
+}

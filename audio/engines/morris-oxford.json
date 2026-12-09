@@ -1,0 +1,68 @@
+{
+ "id": "morris-oxford",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 1038,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 611,
+   "start": 3.233833,
+   "length": 0.809958
+  },
+  {
+   "kind": "off",
+   "rpm": 739,
+   "start": 5.695042,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 739,
+   "start": 8.118917,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 769,
+   "start": 10.550812,
+   "length": 0.799312
+  },
+  {
+   "kind": "on",
+   "rpm": 793,
+   "start": 12.994083,
+   "length": 0.794646
+  },
+  {
+   "kind": "on",
+   "rpm": 833,
+   "start": 15.425333,
+   "length": 0.791958
+  },
+  {
+   "kind": "on",
+   "rpm": 912,
+   "start": 17.865437,
+   "length": 0.806187
+  },
+  {
+   "kind": "on",
+   "rpm": 939,
+   "start": 20.326167,
+   "length": 0.798354
+  },
+  {
+   "kind": "on",
+   "rpm": 1038,
+   "start": 22.767646,
+   "length": 0.794771
+  }
+ ]
+}

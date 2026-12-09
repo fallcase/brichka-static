@@ -1,0 +1,17 @@
+{
+ "name": "Chevrolet Cobalt LT",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.58934,
+    -2.26402
+   ],
+   "normal": [
+    0.0,
+    0.01499,
+    -0.99989
+   ]
+  }
+ }
+}

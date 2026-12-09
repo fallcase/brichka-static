@@ -1,0 +1,17 @@
+{
+ "name": "Land Rover Range Rover Evoque",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.95295,
+    -2.04649
+   ],
+   "normal": [
+    0,
+    0.05493,
+    -0.99849
+   ]
+  }
+ }
+}

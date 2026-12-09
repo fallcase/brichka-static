@@ -1,0 +1,56 @@
+{
+ "id": "renault-kangoo",
+ "cylinders": 4,
+ "idleRpm": 831,
+ "redlineRpm": 2733,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 831,
+   "start": 0.799021,
+   "length": 0.799021
+  },
+  {
+   "kind": "off",
+   "rpm": 1332,
+   "start": 3.246646,
+   "length": 0.799583
+  },
+  {
+   "kind": "off",
+   "rpm": 1532,
+   "start": 5.698458,
+   "length": 0.802646
+  },
+  {
+   "kind": "on",
+   "rpm": 1163,
+   "start": 8.153375,
+   "length": 0.799625
+  },
+  {
+   "kind": "on",
+   "rpm": 1323,
+   "start": 10.607542,
+   "length": 0.804917
+  },
+  {
+   "kind": "on",
+   "rpm": 1527,
+   "start": 13.062875,
+   "length": 0.7955
+  },
+  {
+   "kind": "on",
+   "rpm": 2284,
+   "start": 15.505125,
+   "length": 0.80125
+  },
+  {
+   "kind": "on",
+   "rpm": 2733,
+   "start": 17.958792,
+   "length": 0.801167
+  }
+ ]
+}

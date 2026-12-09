@@ -1,0 +1,26 @@
+{
+ "id": "subaru-impreza",
+ "cylinders": 4,
+ "idleRpm": 2000,
+ "redlineRpm": 6000,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 2000,
+   "start": 0.80275,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 5000,
+   "start": 3.266958,
+   "length": 0.808708
+  },
+  {
+   "kind": "on",
+   "rpm": 6000,
+   "start": 5.735854,
+   "length": 0.801479
+  }
+ ]
+}

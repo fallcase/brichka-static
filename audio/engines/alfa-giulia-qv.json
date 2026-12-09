@@ -1,0 +1,38 @@
+{
+ "id": "alfa-giulia-qv",
+ "cylinders": 6,
+ "idleRpm": 699,
+ "redlineRpm": 1283,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 699,
+   "start": 0.801188,
+   "length": 0.801188
+  },
+  {
+   "kind": "off",
+   "rpm": 863,
+   "start": 3.252792,
+   "length": 0.799229
+  },
+  {
+   "kind": "off",
+   "rpm": 985,
+   "start": 5.703125,
+   "length": 0.801875
+  },
+  {
+   "kind": "off",
+   "rpm": 1124,
+   "start": 8.157396,
+   "length": 0.800521
+  },
+  {
+   "kind": "off",
+   "rpm": 1283,
+   "start": 10.611271,
+   "length": 0.802833
+  }
+ ]
+}

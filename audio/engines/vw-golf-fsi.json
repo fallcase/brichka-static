@@ -1,0 +1,86 @@
+{
+ "id": "vw-golf-fsi",
+ "cylinders": 4,
+ "idleRpm": 747,
+ "redlineRpm": 2931,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 747,
+   "start": 0.803521,
+   "length": 0.803521
+  },
+  {
+   "kind": "off",
+   "rpm": 926,
+   "start": 3.254313,
+   "length": 0.79375
+  },
+  {
+   "kind": "off",
+   "rpm": 1052,
+   "start": 5.690021,
+   "length": 0.798208
+  },
+  {
+   "kind": "off",
+   "rpm": 1359,
+   "start": 8.131063,
+   "length": 0.794625
+  },
+  {
+   "kind": "off",
+   "rpm": 1995,
+   "start": 10.567354,
+   "length": 0.797042
+  },
+  {
+   "kind": "on",
+   "rpm": 952,
+   "start": 13.015396,
+   "length": 0.803958
+  },
+  {
+   "kind": "on",
+   "rpm": 1186,
+   "start": 15.470396,
+   "length": 0.797083
+  },
+  {
+   "kind": "on",
+   "rpm": 1431,
+   "start": 17.91125,
+   "length": 0.796687
+  },
+  {
+   "kind": "on",
+   "rpm": 1649,
+   "start": 20.354958,
+   "length": 0.800333
+  },
+  {
+   "kind": "on",
+   "rpm": 1730,
+   "start": 22.803146,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 1901,
+   "start": 25.245146,
+   "length": 0.796958
+  },
+  {
+   "kind": "on",
+   "rpm": 2191,
+   "start": 27.690021,
+   "length": 0.800958
+  },
+  {
+   "kind": "on",
+   "rpm": 2931,
+   "start": 30.140208,
+   "length": 0.798271
+  }
+ ]
+}

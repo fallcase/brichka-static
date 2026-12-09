@@ -1,0 +1,17 @@
+{
+ "name": "Mercedes-Benz S-Class",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    1.015,
+    -3.25
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ]
+  }
+ }
+}

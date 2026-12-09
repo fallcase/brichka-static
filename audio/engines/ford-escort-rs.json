@@ -1,0 +1,68 @@
+{
+ "id": "ford-escort-rs",
+ "cylinders": 4,
+ "idleRpm": 865,
+ "redlineRpm": 2575,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1059,
+   "start": 0.793229,
+   "length": 0.793229
+  },
+  {
+   "kind": "off",
+   "rpm": 865,
+   "start": 3.226938,
+   "length": 0.79725
+  },
+  {
+   "kind": "off",
+   "rpm": 1255,
+   "start": 5.672354,
+   "length": 0.800917
+  },
+  {
+   "kind": "off",
+   "rpm": 1444,
+   "start": 8.124313,
+   "length": 0.800125
+  },
+  {
+   "kind": "on",
+   "rpm": 1420,
+   "start": 10.577646,
+   "length": 0.803083
+  },
+  {
+   "kind": "on",
+   "rpm": 1472,
+   "start": 13.038771,
+   "length": 0.804958
+  },
+  {
+   "kind": "on",
+   "rpm": 1630,
+   "start": 15.49925,
+   "length": 0.800562
+  },
+  {
+   "kind": "on",
+   "rpm": 2006,
+   "start": 17.950479,
+   "length": 0.800104
+  },
+  {
+   "kind": "on",
+   "rpm": 2353,
+   "start": 20.403792,
+   "length": 0.803104
+  },
+  {
+   "kind": "on",
+   "rpm": 2575,
+   "start": 22.858187,
+   "length": 0.798188
+  }
+ ]
+}

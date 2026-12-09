@@ -1,0 +1,98 @@
+{
+ "id": "toyota-endurance",
+ "cylinders": 4,
+ "idleRpm": 581,
+ "redlineRpm": 1173,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 676,
+   "start": 0.799083,
+   "length": 0.799083
+  },
+  {
+   "kind": "off",
+   "rpm": 581,
+   "start": 3.247063,
+   "length": 0.799813
+  },
+  {
+   "kind": "off",
+   "rpm": 739,
+   "start": 5.687979,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 775,
+   "start": 8.114396,
+   "length": 0.793833
+  },
+  {
+   "kind": "off",
+   "rpm": 1011,
+   "start": 10.55325,
+   "length": 0.801188
+  },
+  {
+   "kind": "on",
+   "rpm": 867,
+   "start": 13.001188,
+   "length": 0.795562
+  },
+  {
+   "kind": "on",
+   "rpm": 890,
+   "start": 15.434437,
+   "length": 0.792125
+  },
+  {
+   "kind": "on",
+   "rpm": 908,
+   "start": 17.861458,
+   "length": 0.792771
+  },
+  {
+   "kind": "on",
+   "rpm": 939,
+   "start": 20.295354,
+   "length": 0.798354
+  },
+  {
+   "kind": "on",
+   "rpm": 987,
+   "start": 22.747125,
+   "length": 0.805063
+  },
+  {
+   "kind": "on",
+   "rpm": 1022,
+   "start": 25.200021,
+   "length": 0.792771
+  },
+  {
+   "kind": "on",
+   "rpm": 1036,
+   "start": 27.631583,
+   "length": 0.796021
+  },
+  {
+   "kind": "on",
+   "rpm": 1102,
+   "start": 30.076625,
+   "length": 0.803
+  },
+  {
+   "kind": "on",
+   "rpm": 1113,
+   "start": 32.527667,
+   "length": 0.795042
+  },
+  {
+   "kind": "on",
+   "rpm": 1173,
+   "start": 34.973396,
+   "length": 0.805646
+  }
+ ]
+}

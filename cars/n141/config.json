@@ -1,0 +1,17 @@
+{
+ "name": "Aston Martin Vantage",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.49352,
+    -2.1596
+   ],
+   "normal": [
+    0.0,
+    0.07411,
+    -0.99725
+   ]
+  }
+ }
+}

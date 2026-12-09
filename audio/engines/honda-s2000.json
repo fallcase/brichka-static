@@ -1,0 +1,98 @@
+{
+ "id": "honda-s2000",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 3143,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 746,
+   "start": 3.227813,
+   "length": 0.803937
+  },
+  {
+   "kind": "off",
+   "rpm": 987,
+   "start": 5.690833,
+   "length": 0.805146
+  },
+  {
+   "kind": "off",
+   "rpm": 1170,
+   "start": 8.145917,
+   "length": 0.794792
+  },
+  {
+   "kind": "off",
+   "rpm": 1596,
+   "start": 10.584563,
+   "length": 0.799063
+  },
+  {
+   "kind": "on",
+   "rpm": 815,
+   "start": 13.0245,
+   "length": 0.791813
+  },
+  {
+   "kind": "on",
+   "rpm": 944,
+   "start": 15.452521,
+   "length": 0.794396
+  },
+  {
+   "kind": "on",
+   "rpm": 1094,
+   "start": 17.886354,
+   "length": 0.795042
+  },
+  {
+   "kind": "on",
+   "rpm": 1194,
+   "start": 20.330646,
+   "length": 0.804208
+  },
+  {
+   "kind": "on",
+   "rpm": 1532,
+   "start": 22.791896,
+   "length": 0.802833
+  },
+  {
+   "kind": "on",
+   "rpm": 1762,
+   "start": 25.247854,
+   "length": 0.800292
+  },
+  {
+   "kind": "on",
+   "rpm": 1889,
+   "start": 27.700292,
+   "length": 0.801854
+  },
+  {
+   "kind": "on",
+   "rpm": 2088,
+   "start": 30.151521,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 2401,
+   "start": 32.596292,
+   "length": 0.799729
+  },
+  {
+   "kind": "on",
+   "rpm": 3143,
+   "start": 35.047417,
+   "length": 0.801667
+  }
+ ]
+}

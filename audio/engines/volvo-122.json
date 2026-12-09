@@ -1,0 +1,38 @@
+{
+ "id": "volvo-122",
+ "cylinders": 4,
+ "idleRpm": 602,
+ "redlineRpm": 1073,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 717,
+   "start": 0.794438,
+   "length": 0.794438
+  },
+  {
+   "kind": "off",
+   "rpm": 602,
+   "start": 3.23,
+   "length": 0.796687
+  },
+  {
+   "kind": "off",
+   "rpm": 918,
+   "start": 5.674396,
+   "length": 0.801021
+  },
+  {
+   "kind": "off",
+   "rpm": 1073,
+   "start": 8.122958,
+   "length": 0.796521
+  },
+  {
+   "kind": "on",
+   "rpm": 908,
+   "start": 10.559313,
+   "length": 0.793312
+  }
+ ]
+}

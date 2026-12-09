@@ -1,0 +1,80 @@
+{
+ "id": "citroen-c3-r5",
+ "cylinders": 4,
+ "idleRpm": 725,
+ "redlineRpm": 2845,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 725,
+   "start": 0.80725,
+   "length": 0.80725
+  },
+  {
+   "kind": "off",
+   "rpm": 1230,
+   "start": 3.276333,
+   "length": 0.804583
+  },
+  {
+   "kind": "off",
+   "rpm": 2171,
+   "start": 5.736896,
+   "length": 0.801396
+  },
+  {
+   "kind": "on",
+   "rpm": 959,
+   "start": 8.187646,
+   "length": 0.797958
+  },
+  {
+   "kind": "on",
+   "rpm": 1111,
+   "start": 10.630021,
+   "length": 0.796458
+  },
+  {
+   "kind": "on",
+   "rpm": 1276,
+   "start": 13.072021,
+   "length": 0.799083
+  },
+  {
+   "kind": "on",
+   "rpm": 1466,
+   "start": 15.518083,
+   "length": 0.797896
+  },
+  {
+   "kind": "on",
+   "rpm": 1676,
+   "start": 17.960375,
+   "length": 0.7965
+  },
+  {
+   "kind": "on",
+   "rpm": 1935,
+   "start": 20.401812,
+   "length": 0.798438
+  },
+  {
+   "kind": "on",
+   "rpm": 2223,
+   "start": 22.851688,
+   "length": 0.803
+  },
+  {
+   "kind": "on",
+   "rpm": 2377,
+   "start": 25.309125,
+   "length": 0.801438
+  },
+  {
+   "kind": "on",
+   "rpm": 2845,
+   "start": 27.763458,
+   "length": 0.801458
+  }
+ ]
+}

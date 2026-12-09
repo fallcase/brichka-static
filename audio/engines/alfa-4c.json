@@ -1,0 +1,80 @@
+{
+ "id": "alfa-4c",
+ "cylinders": 4,
+ "idleRpm": 656,
+ "redlineRpm": 4877,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 656,
+   "start": 0.8005,
+   "length": 0.8005
+  },
+  {
+   "kind": "off",
+   "rpm": 754,
+   "start": 3.247313,
+   "length": 0.795813
+  },
+  {
+   "kind": "off",
+   "rpm": 885,
+   "start": 5.685708,
+   "length": 0.796771
+  },
+  {
+   "kind": "off",
+   "rpm": 1038,
+   "start": 8.12375,
+   "length": 0.7945
+  },
+  {
+   "kind": "off",
+   "rpm": 1248,
+   "start": 10.568,
+   "length": 0.80525
+  },
+  {
+   "kind": "on",
+   "rpm": 1028,
+   "start": 13.03125,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1400,
+   "start": 15.490063,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 1627,
+   "start": 17.948958,
+   "length": 0.802271
+  },
+  {
+   "kind": "on",
+   "rpm": 1908,
+   "start": 20.40525,
+   "length": 0.80175
+  },
+  {
+   "kind": "on",
+   "rpm": 2261,
+   "start": 22.861396,
+   "length": 0.802646
+  },
+  {
+   "kind": "on",
+   "rpm": 3239,
+   "start": 25.317854,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 4877,
+   "start": 27.769854,
+   "length": 0.799667
+  }
+ ]
+}

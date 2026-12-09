@@ -1,0 +1,14 @@
+{
+ "id": "honda-accord",
+ "cylinders": 6,
+ "idleRpm": 3522,
+ "redlineRpm": 3522,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 3522,
+   "start": 0.800771,
+   "length": 0.800771
+  }
+ ]
+}

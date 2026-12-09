@@ -1,0 +1,98 @@
+{
+ "id": "audi-rs4",
+ "cylinders": 8,
+ "idleRpm": 683,
+ "redlineRpm": 2195,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 683,
+   "start": 0.791146,
+   "length": 0.791146
+  },
+  {
+   "kind": "off",
+   "rpm": 769,
+   "start": 3.223313,
+   "length": 0.799875
+  },
+  {
+   "kind": "off",
+   "rpm": 1059,
+   "start": 5.666104,
+   "length": 0.793042
+  },
+  {
+   "kind": "off",
+   "rpm": 1102,
+   "start": 8.105187,
+   "length": 0.803
+  },
+  {
+   "kind": "off",
+   "rpm": 1319,
+   "start": 10.557042,
+   "length": 0.795854
+  },
+  {
+   "kind": "on",
+   "rpm": 939,
+   "start": 12.997104,
+   "length": 0.798354
+  },
+  {
+   "kind": "on",
+   "rpm": 1113,
+   "start": 15.438854,
+   "length": 0.795042
+  },
+  {
+   "kind": "on",
+   "rpm": 1194,
+   "start": 17.883146,
+   "length": 0.804208
+  },
+  {
+   "kind": "on",
+   "rpm": 1274,
+   "start": 20.342354,
+   "length": 0.800792
+  },
+  {
+   "kind": "on",
+   "rpm": 1373,
+   "start": 22.791604,
+   "length": 0.797667
+  },
+  {
+   "kind": "on",
+   "rpm": 1462,
+   "start": 25.237396,
+   "length": 0.800458
+  },
+  {
+   "kind": "on",
+   "rpm": 1627,
+   "start": 27.690583,
+   "length": 0.802271
+  },
+  {
+   "kind": "on",
+   "rpm": 1797,
+   "start": 30.146292,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 1947,
+   "start": 32.599938,
+   "length": 0.801312
+  },
+  {
+   "kind": "on",
+   "rpm": 2195,
+   "start": 35.052271,
+   "length": 0.799708
+  }
+ ]
+}

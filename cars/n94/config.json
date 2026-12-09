@@ -1,0 +1,29 @@
+{
+ "name": "SEAT Ibiza FR",
+ "plates": {
+  "front": {
+   "position": [
+    0,
+    0.49,
+    2.083
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  },
+  "rear": {
+   "position": [
+    0,
+    0.5,
+    -1.956
+   ],
+   "normal": [
+    0,
+    0.259,
+    -0.966
+   ]
+  }
+ }
+}

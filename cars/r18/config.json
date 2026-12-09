@@ -1,0 +1,17 @@
+{
+ "name": "Lamborghini Huracán",
+ "plates": {
+  "front": {
+   "position": [
+    0,
+    0.36,
+    2.98
+   ],
+   "normal": [
+    0,
+    0.1,
+    0.99
+   ]
+  }
+ }
+}

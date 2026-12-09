@@ -1,0 +1,20 @@
+{
+ "id": "renault-megane-rs",
+ "cylinders": 4,
+ "idleRpm": 939,
+ "redlineRpm": 1091,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 939,
+   "start": 0.798542,
+   "length": 0.798542
+  },
+  {
+   "kind": "on",
+   "rpm": 1091,
+   "start": 3.24275,
+   "length": 0.797125
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pantera",
+ "cylinders": 8,
+ "idleRpm": 703,
+ "redlineRpm": 1813,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 703,
+   "start": 0.810458,
+   "length": 0.810458
+  },
+  {
+   "kind": "off",
+   "rpm": 1058,
+   "start": 3.275167,
+   "length": 0.793792
+  },
+  {
+   "kind": "on",
+   "rpm": 912,
+   "start": 5.718938,
+   "length": 0.806187
+  },
+  {
+   "kind": "on",
+   "rpm": 1007,
+   "start": 8.185354,
+   "length": 0.804042
+  },
+  {
+   "kind": "on",
+   "rpm": 1059,
+   "start": 10.636667,
+   "length": 0.793229
+  },
+  {
+   "kind": "on",
+   "rpm": 1141,
+   "start": 13.074854,
+   "length": 0.801729
+  },
+  {
+   "kind": "on",
+   "rpm": 1323,
+   "start": 15.533437,
+   "length": 0.805125
+  },
+  {
+   "kind": "on",
+   "rpm": 1813,
+   "start": 17.996417,
+   "length": 0.802729
+  }
+ ]
+}

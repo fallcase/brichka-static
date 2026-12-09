@@ -1,0 +1,62 @@
+{
+ "id": "jeep-gc-v8",
+ "cylinders": 8,
+ "idleRpm": 703,
+ "redlineRpm": 2524,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 703,
+   "start": 0.810458,
+   "length": 0.810458
+  },
+  {
+   "kind": "off",
+   "rpm": 1609,
+   "start": 3.282938,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 945,
+   "start": 5.729312,
+   "length": 0.79325
+  },
+  {
+   "kind": "on",
+   "rpm": 1084,
+   "start": 8.168271,
+   "length": 0.802458
+  },
+  {
+   "kind": "on",
+   "rpm": 1230,
+   "start": 10.628063,
+   "length": 0.804875
+  },
+  {
+   "kind": "on",
+   "rpm": 1693,
+   "start": 13.08525,
+   "length": 0.797438
+  },
+  {
+   "kind": "on",
+   "rpm": 1889,
+   "start": 15.531979,
+   "length": 0.801854
+  },
+  {
+   "kind": "on",
+   "rpm": 2217,
+   "start": 17.984229,
+   "length": 0.798542
+  },
+  {
+   "kind": "on",
+   "rpm": 2524,
+   "start": 20.433708,
+   "length": 0.802396
+  }
+ ]
+}

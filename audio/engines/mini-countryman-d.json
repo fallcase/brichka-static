@@ -1,0 +1,20 @@
+{
+ "id": "mini-countryman-d",
+ "cylinders": 4,
+ "idleRpm": 1318,
+ "redlineRpm": 2000,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 1318,
+   "start": 0.796521,
+   "length": 0.796521
+  },
+  {
+   "kind": "on",
+   "rpm": 2000,
+   "start": 3.243604,
+   "length": 0.804042
+  }
+ ]
+}

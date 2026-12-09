@@ -1,0 +1,32 @@
+{
+ "id": "bmw-520i",
+ "cylinders": 4,
+ "idleRpm": 985,
+ "redlineRpm": 1762,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1280,
+   "start": 0.796813,
+   "length": 0.796813
+  },
+  {
+   "kind": "off",
+   "rpm": 985,
+   "start": 3.247792,
+   "length": 0.807354
+  },
+  {
+   "kind": "off",
+   "rpm": 1153,
+   "start": 5.706271,
+   "length": 0.793771
+  },
+  {
+   "kind": "on",
+   "rpm": 1762,
+   "start": 8.144104,
+   "length": 0.800292
+  }
+ ]
+}

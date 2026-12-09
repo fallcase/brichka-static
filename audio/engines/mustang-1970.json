@@ -1,0 +1,68 @@
+{
+ "id": "mustang-1970",
+ "cylinders": 8,
+ "idleRpm": 617,
+ "redlineRpm": 2780,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 683,
+   "start": 0.791146,
+   "length": 0.791146
+  },
+  {
+   "kind": "off",
+   "rpm": 617,
+   "start": 3.225354,
+   "length": 0.801917
+  },
+  {
+   "kind": "off",
+   "rpm": 911,
+   "start": 5.685646,
+   "length": 0.806458
+  },
+  {
+   "kind": "off",
+   "rpm": 1852,
+   "start": 8.150396,
+   "length": 0.801833
+  },
+  {
+   "kind": "on",
+   "rpm": 930,
+   "start": 10.610437,
+   "length": 0.806375
+  },
+  {
+   "kind": "on",
+   "rpm": 1242,
+   "start": 13.070063,
+   "length": 0.796875
+  },
+  {
+   "kind": "on",
+   "rpm": 1443,
+   "start": 15.514042,
+   "length": 0.800229
+  },
+  {
+   "kind": "on",
+   "rpm": 1971,
+   "start": 17.963771,
+   "length": 0.799271
+  },
+  {
+   "kind": "on",
+   "rpm": 2384,
+   "start": 20.411271,
+   "length": 0.798958
+  },
+  {
+   "kind": "on",
+   "rpm": 2780,
+   "start": 22.85775,
+   "length": 0.798562
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nissan-qashqai",
+ "cylinders": 4,
+ "idleRpm": 842,
+ "redlineRpm": 1010,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 842,
+   "start": 0.801917,
+   "length": 0.801917
+  },
+  {
+   "kind": "on",
+   "rpm": 990,
+   "start": 3.246896,
+   "length": 0.791146
+  },
+  {
+   "kind": "on",
+   "rpm": 1000,
+   "start": 5.684229,
+   "length": 0.805042
+  },
+  {
+   "kind": "on",
+   "rpm": 1010,
+   "start": 8.141354,
+   "length": 0.797042
+  }
+ ]
+}

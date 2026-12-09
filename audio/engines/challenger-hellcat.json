@@ -1,0 +1,26 @@
+{
+ "id": "challenger-hellcat",
+ "cylinders": 8,
+ "idleRpm": 1028,
+ "redlineRpm": 8966,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1028,
+   "start": 0.80275,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1727,
+   "start": 3.257312,
+   "length": 0.799063
+  },
+  {
+   "kind": "on",
+   "rpm": 8966,
+   "start": 5.705125,
+   "length": 0.799687
+  }
+ ]
+}

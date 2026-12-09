@@ -1,0 +1,74 @@
+{
+ "id": "vw-golf-tdi",
+ "cylinders": 4,
+ "idleRpm": 745,
+ "redlineRpm": 2353,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 867,
+   "start": 0.795562,
+   "length": 0.795562
+  },
+  {
+   "kind": "off",
+   "rpm": 745,
+   "start": 3.2425,
+   "length": 0.805813
+  },
+  {
+   "kind": "off",
+   "rpm": 980,
+   "start": 5.699646,
+   "length": 0.795521
+  },
+  {
+   "kind": "off",
+   "rpm": 1516,
+   "start": 8.14225,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 1140,
+   "start": 10.59775,
+   "length": 0.802375
+  },
+  {
+   "kind": "on",
+   "rpm": 1240,
+   "start": 13.051083,
+   "length": 0.798583
+  },
+  {
+   "kind": "on",
+   "rpm": 1432,
+   "start": 15.494479,
+   "length": 0.796229
+  },
+  {
+   "kind": "on",
+   "rpm": 1619,
+   "start": 17.933937,
+   "length": 0.797
+  },
+  {
+   "kind": "on",
+   "rpm": 1889,
+   "start": 20.379792,
+   "length": 0.801854
+  },
+  {
+   "kind": "on",
+   "rpm": 2026,
+   "start": 22.833063,
+   "length": 0.799562
+  },
+  {
+   "kind": "on",
+   "rpm": 2353,
+   "start": 25.285292,
+   "length": 0.803104
+  }
+ ]
+}

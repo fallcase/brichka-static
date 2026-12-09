@@ -1,0 +1,32 @@
+{
+ "id": "audi-s6-v10",
+ "cylinders": 10,
+ "idleRpm": 637,
+ "redlineRpm": 1557,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 637,
+   "start": 0.790687,
+   "length": 0.790687
+  },
+  {
+   "kind": "on",
+   "rpm": 856,
+   "start": 3.221437,
+   "length": 0.799375
+  },
+  {
+   "kind": "on",
+   "rpm": 1087,
+   "start": 5.664813,
+   "length": 0.794625
+  },
+  {
+   "kind": "on",
+   "rpm": 1557,
+   "start": 8.105375,
+   "length": 0.801312
+  }
+ ]
+}

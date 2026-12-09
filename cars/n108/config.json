@@ -1,0 +1,17 @@
+{
+ "name": "Chevrolet Express 2500 Cargo",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.80401,
+    -2.80231
+   ],
+   "normal": [
+    0.0,
+    0.02486,
+    -0.99969
+   ]
+  }
+ }
+}

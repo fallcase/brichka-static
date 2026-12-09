@@ -1,0 +1,50 @@
+{
+ "id": "jeep-wrangler-yj",
+ "cylinders": 6,
+ "idleRpm": 723,
+ "redlineRpm": 4772,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 723,
+   "start": 0.801792,
+   "length": 0.801792
+  },
+  {
+   "kind": "off",
+   "rpm": 996,
+   "start": 3.258896,
+   "length": 0.803521
+  },
+  {
+   "kind": "on",
+   "rpm": 986,
+   "start": 5.707229,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 1228,
+   "start": 8.137979,
+   "length": 0.798167
+  },
+  {
+   "kind": "on",
+   "rpm": 1412,
+   "start": 10.577542,
+   "length": 0.793229
+  },
+  {
+   "kind": "on",
+   "rpm": 1924,
+   "start": 13.014417,
+   "length": 0.800417
+  },
+  {
+   "kind": "on",
+   "rpm": 4772,
+   "start": 15.46575,
+   "length": 0.8005
+  }
+ ]
+}

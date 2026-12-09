@@ -1,0 +1,20 @@
+{
+ "id": "porsche-cayenne-v8",
+ "cylinders": 8,
+ "idleRpm": 2000,
+ "redlineRpm": 2020,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 2000,
+   "start": 0.800813,
+   "length": 0.800813
+  },
+  {
+   "kind": "on",
+   "rpm": 2020,
+   "start": 3.251958,
+   "length": 0.799521
+  }
+ ]
+}

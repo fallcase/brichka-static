@@ -1,0 +1,26 @@
+{
+ "id": "chrysler-36",
+ "cylinders": 6,
+ "idleRpm": 554,
+ "redlineRpm": 2926,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 554,
+   "start": 0.799021,
+   "length": 0.799021
+  },
+  {
+   "kind": "on",
+   "rpm": 2022,
+   "start": 3.248063,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 2926,
+   "start": 5.699771,
+   "length": 0.799708
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "bmw-m4",
+ "cylinders": 6,
+ "idleRpm": 692,
+ "redlineRpm": 2941,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 692,
+   "start": 0.794771,
+   "length": 0.794771
+  },
+  {
+   "kind": "off",
+   "rpm": 910,
+   "start": 3.225458,
+   "length": 0.791146
+  },
+  {
+   "kind": "off",
+   "rpm": 1223,
+   "start": 5.659083,
+   "length": 0.801333
+  },
+  {
+   "kind": "off",
+   "rpm": 1781,
+   "start": 8.108917,
+   "length": 0.797167
+  },
+  {
+   "kind": "off",
+   "rpm": 2941,
+   "start": 10.555687,
+   "length": 0.802438
+  },
+  {
+   "kind": "on",
+   "rpm": 881,
+   "start": 13.005375,
+   "length": 0.794813
+  },
+  {
+   "kind": "on",
+   "rpm": 1031,
+   "start": 15.440333,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 1140,
+   "start": 17.879188,
+   "length": 0.798188
+  },
+  {
+   "kind": "on",
+   "rpm": 1207,
+   "start": 20.320937,
+   "length": 0.795375
+  },
+  {
+   "kind": "on",
+   "rpm": 1469,
+   "start": 22.764688,
+   "length": 0.803
+  },
+  {
+   "kind": "on",
+   "rpm": 1484,
+   "start": 25.215729,
+   "length": 0.795042
+  },
+  {
+   "kind": "on",
+   "rpm": 1867,
+   "start": 27.659125,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 2494,
+   "start": 30.117625,
+   "length": 0.801875
+  }
+ ]
+}

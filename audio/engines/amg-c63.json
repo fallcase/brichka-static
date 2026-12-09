@@ -1,0 +1,56 @@
+{
+ "id": "amg-c63",
+ "cylinders": 8,
+ "idleRpm": 588,
+ "redlineRpm": 2109,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 1179,
+   "start": 3.225312,
+   "length": 0.801438
+  },
+  {
+   "kind": "on",
+   "rpm": 1339,
+   "start": 5.673312,
+   "length": 0.795125
+  },
+  {
+   "kind": "on",
+   "rpm": 1472,
+   "start": 8.118521,
+   "length": 0.804958
+  },
+  {
+   "kind": "on",
+   "rpm": 1521,
+   "start": 10.577021,
+   "length": 0.798583
+  },
+  {
+   "kind": "on",
+   "rpm": 1871,
+   "start": 13.026063,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 1908,
+   "start": 15.481563,
+   "length": 0.80175
+  },
+  {
+   "kind": "on",
+   "rpm": 2109,
+   "start": 17.931771,
+   "length": 0.796708
+  }
+ ]
+}

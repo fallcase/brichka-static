@@ -1,0 +1,80 @@
+{
+ "id": "toyota-chr-turbo",
+ "cylinders": 4,
+ "idleRpm": 611,
+ "redlineRpm": 2202,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 804,
+   "start": 0.783312,
+   "length": 0.783312
+  },
+  {
+   "kind": "off",
+   "rpm": 611,
+   "start": 3.209896,
+   "length": 0.809958
+  },
+  {
+   "kind": "off",
+   "rpm": 893,
+   "start": 5.68575,
+   "length": 0.805937
+  },
+  {
+   "kind": "off",
+   "rpm": 1428,
+   "start": 8.14575,
+   "length": 0.798125
+  },
+  {
+   "kind": "off",
+   "rpm": 2159,
+   "start": 10.591042,
+   "length": 0.799042
+  },
+  {
+   "kind": "on",
+   "rpm": 1017,
+   "start": 13.035417,
+   "length": 0.796292
+  },
+  {
+   "kind": "on",
+   "rpm": 1136,
+   "start": 15.483729,
+   "length": 0.805729
+  },
+  {
+   "kind": "on",
+   "rpm": 1211,
+   "start": 17.937917,
+   "length": 0.792729
+  },
+  {
+   "kind": "on",
+   "rpm": 1299,
+   "start": 20.381917,
+   "length": 0.808542
+  },
+  {
+   "kind": "on",
+   "rpm": 1464,
+   "start": 22.848229,
+   "length": 0.799229
+  },
+  {
+   "kind": "on",
+   "rpm": 1524,
+   "start": 25.304021,
+   "length": 0.807333
+  },
+  {
+   "kind": "on",
+   "rpm": 2202,
+   "start": 27.765563,
+   "length": 0.796875
+  }
+ ]
+}

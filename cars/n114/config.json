@@ -1,0 +1,17 @@
+{
+ "name": "Lamborghini Diablo SV",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.56949,
+    -2.1054
+   ],
+   "normal": [
+    0.0,
+    0.00848,
+    -0.99996
+   ]
+  }
+ }
+}

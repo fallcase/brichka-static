@@ -1,0 +1,38 @@
+{
+ "id": "corvette-c7-chupap",
+ "cylinders": 8,
+ "idleRpm": 636,
+ "redlineRpm": 1159,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 636,
+   "start": 0.801271,
+   "length": 0.801271
+  },
+  {
+   "kind": "off",
+   "rpm": 639,
+   "start": 3.251375,
+   "length": 0.797562
+  },
+  {
+   "kind": "off",
+   "rpm": 853,
+   "start": 5.704979,
+   "length": 0.808479
+  },
+  {
+   "kind": "off",
+   "rpm": 937,
+   "start": 8.172583,
+   "length": 0.800646
+  },
+  {
+   "kind": "off",
+   "rpm": 1159,
+   "start": 10.626437,
+   "length": 0.802562
+  }
+ ]
+}

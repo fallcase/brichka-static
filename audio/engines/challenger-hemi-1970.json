@@ -1,0 +1,68 @@
+{
+ "id": "challenger-hemi-1970",
+ "cylinders": 8,
+ "idleRpm": 1136,
+ "redlineRpm": 2761,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1136,
+   "start": 0.805729,
+   "length": 0.805729
+  },
+  {
+   "kind": "off",
+   "rpm": 1438,
+   "start": 3.270458,
+   "length": 0.803271
+  },
+  {
+   "kind": "off",
+   "rpm": 1665,
+   "start": 5.728625,
+   "length": 0.801625
+  },
+  {
+   "kind": "on",
+   "rpm": 2195,
+   "start": 8.181583,
+   "length": 0.799708
+  },
+  {
+   "kind": "on",
+   "rpm": 2239,
+   "start": 10.628312,
+   "length": 0.797312
+  },
+  {
+   "kind": "on",
+   "rpm": 2330,
+   "start": 13.071229,
+   "length": 0.798292
+  },
+  {
+   "kind": "on",
+   "rpm": 2377,
+   "start": 15.51925,
+   "length": 0.801438
+  },
+  {
+   "kind": "on",
+   "rpm": 2449,
+   "start": 17.974417,
+   "length": 0.802292
+  },
+  {
+   "kind": "on",
+   "rpm": 2549,
+   "start": 20.429313,
+   "length": 0.800312
+  },
+  {
+   "kind": "on",
+   "rpm": 2761,
+   "start": 22.878583,
+   "length": 0.798646
+  }
+ ]
+}

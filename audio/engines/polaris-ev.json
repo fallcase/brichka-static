@@ -1,0 +1,38 @@
+{
+ "id": "polaris-ev",
+ "cylinders": 4,
+ "idleRpm": 646,
+ "redlineRpm": 1287,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 700,
+   "start": 0.803312,
+   "length": 0.803312
+  },
+  {
+   "kind": "off",
+   "rpm": 646,
+   "start": 3.261,
+   "length": 0.801063
+  },
+  {
+   "kind": "off",
+   "rpm": 842,
+   "start": 5.714854,
+   "length": 0.801729
+  },
+  {
+   "kind": "on",
+   "rpm": 887,
+   "start": 8.171938,
+   "length": 0.803625
+  },
+  {
+   "kind": "on",
+   "rpm": 1287,
+   "start": 10.627375,
+   "length": 0.798188
+  }
+ ]
+}

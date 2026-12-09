@@ -1,0 +1,74 @@
+{
+ "id": "volvo-xc90-ev",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 7791,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 915,
+   "start": 3.227562,
+   "length": 0.803687
+  },
+  {
+   "kind": "off",
+   "rpm": 4282,
+   "start": 5.683687,
+   "length": 0.79875
+  },
+  {
+   "kind": "off",
+   "rpm": 7791,
+   "start": 8.132104,
+   "length": 0.800917
+  },
+  {
+   "kind": "on",
+   "rpm": 876,
+   "start": 10.588708,
+   "length": 0.804771
+  },
+  {
+   "kind": "on",
+   "rpm": 1332,
+   "start": 13.047646,
+   "length": 0.799396
+  },
+  {
+   "kind": "on",
+   "rpm": 1815,
+   "start": 15.497896,
+   "length": 0.801458
+  },
+  {
+   "kind": "on",
+   "rpm": 2652,
+   "start": 17.948417,
+   "length": 0.797604
+  },
+  {
+   "kind": "on",
+   "rpm": 3800,
+   "start": 20.394958,
+   "length": 0.801333
+  },
+  {
+   "kind": "on",
+   "rpm": 5553,
+   "start": 22.847229,
+   "length": 0.799604
+  },
+  {
+   "kind": "on",
+   "rpm": 7719,
+   "start": 25.297042,
+   "length": 0.800604
+  }
+ ]
+}

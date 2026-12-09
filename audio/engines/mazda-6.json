@@ -1,0 +1,14 @@
+{
+ "id": "mazda-6",
+ "cylinders": 4,
+ "idleRpm": 700,
+ "redlineRpm": 700,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 700,
+   "start": 0.803312,
+   "length": 0.803312
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "ferrari-f12",
+ "cylinders": 12,
+ "idleRpm": 672,
+ "redlineRpm": 3853,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 672,
+   "start": 0.804042,
+   "length": 0.804042
+  },
+  {
+   "kind": "off",
+   "rpm": 787,
+   "start": 3.262271,
+   "length": 0.800146
+  },
+  {
+   "kind": "off",
+   "rpm": 1011,
+   "start": 5.713563,
+   "length": 0.801
+  },
+  {
+   "kind": "off",
+   "rpm": 1510,
+   "start": 8.166979,
+   "length": 0.801417
+  },
+  {
+   "kind": "off",
+   "rpm": 1724,
+   "start": 10.620146,
+   "length": 0.800333
+  },
+  {
+   "kind": "on",
+   "rpm": 890,
+   "start": 13.0685,
+   "length": 0.797687
+  },
+  {
+   "kind": "on",
+   "rpm": 1508,
+   "start": 15.516521,
+   "length": 0.802646
+  },
+  {
+   "kind": "on",
+   "rpm": 1734,
+   "start": 17.973604,
+   "length": 0.801792
+  },
+  {
+   "kind": "on",
+   "rpm": 3853,
+   "start": 20.426646,
+   "length": 0.799458
+  }
+ ]
+}

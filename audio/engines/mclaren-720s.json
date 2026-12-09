@@ -1,0 +1,98 @@
+{
+ "id": "mclaren-720s",
+ "cylinders": 8,
+ "idleRpm": 588,
+ "redlineRpm": 3543,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 789,
+   "start": 3.2225,
+   "length": 0.798625
+  },
+  {
+   "kind": "off",
+   "rpm": 1146,
+   "start": 5.668042,
+   "length": 0.798292
+  },
+  {
+   "kind": "off",
+   "rpm": 1354,
+   "start": 8.112083,
+   "length": 0.797458
+  },
+  {
+   "kind": "off",
+   "rpm": 2282,
+   "start": 10.558813,
+   "length": 0.801813
+  },
+  {
+   "kind": "on",
+   "rpm": 752,
+   "start": 13.010604,
+   "length": 0.798167
+  },
+  {
+   "kind": "on",
+   "rpm": 890,
+   "start": 15.448875,
+   "length": 0.791937
+  },
+  {
+   "kind": "on",
+   "rpm": 1170,
+   "start": 17.877729,
+   "length": 0.794979
+  },
+  {
+   "kind": "on",
+   "rpm": 1341,
+   "start": 20.323021,
+   "length": 0.805333
+  },
+  {
+   "kind": "on",
+   "rpm": 1668,
+   "start": 22.784167,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 1871,
+   "start": 25.237,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 2026,
+   "start": 27.690313,
+   "length": 0.799562
+  },
+  {
+   "kind": "on",
+   "rpm": 2573,
+   "start": 30.138188,
+   "length": 0.79875
+  },
+  {
+   "kind": "on",
+   "rpm": 3223,
+   "start": 32.586208,
+   "length": 0.800521
+  },
+  {
+   "kind": "on",
+   "rpm": 3543,
+   "start": 35.037312,
+   "length": 0.800063
+  }
+ ]
+}

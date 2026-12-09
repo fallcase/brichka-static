@@ -1,0 +1,17 @@
+{
+ "name": "Ferrari SF90 Stradale",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.4455,
+    -2.12437
+   ],
+   "normal": [
+    0.0,
+    -0.02995,
+    -0.99955
+   ]
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "volvo-142-rally",
+ "cylinders": 4,
+ "idleRpm": 747,
+ "redlineRpm": 1751,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 747,
+   "start": 0.803521,
+   "length": 0.803521
+  },
+  {
+   "kind": "off",
+   "rpm": 850,
+   "start": 3.254708,
+   "length": 0.794146
+  },
+  {
+   "kind": "off",
+   "rpm": 978,
+   "start": 5.690604,
+   "length": 0.797604
+  },
+  {
+   "kind": "off",
+   "rpm": 1132,
+   "start": 8.131167,
+   "length": 0.795354
+  },
+  {
+   "kind": "off",
+   "rpm": 1337,
+   "start": 10.568417,
+   "length": 0.796542
+  },
+  {
+   "kind": "on",
+   "rpm": 1159,
+   "start": 13.01425,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1194,
+   "start": 15.473958,
+   "length": 0.804208
+  },
+  {
+   "kind": "on",
+   "rpm": 1267,
+   "start": 17.937167,
+   "length": 0.804792
+  },
+  {
+   "kind": "on",
+   "rpm": 1319,
+   "start": 20.392792,
+   "length": 0.796042
+  },
+  {
+   "kind": "on",
+   "rpm": 1400,
+   "start": 22.838188,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 1429,
+   "start": 25.29275,
+   "length": 0.797937
+  },
+  {
+   "kind": "on",
+   "rpm": 1527,
+   "start": 27.734125,
+   "length": 0.7955
+  },
+  {
+   "kind": "on",
+   "rpm": 1751,
+   "start": 30.171813,
+   "length": 0.796687
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "porsche-997-cup",
+ "cylinders": 6,
+ "idleRpm": 1021,
+ "redlineRpm": 5433,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1095,
+   "start": 0.803438,
+   "length": 0.803438
+  },
+  {
+   "kind": "off",
+   "rpm": 1021,
+   "start": 3.263708,
+   "length": 0.803396
+  },
+  {
+   "kind": "off",
+   "rpm": 1253,
+   "start": 5.718396,
+   "length": 0.797896
+  },
+  {
+   "kind": "off",
+   "rpm": 2478,
+   "start": 8.163333,
+   "length": 0.799146
+  },
+  {
+   "kind": "off",
+   "rpm": 4447,
+   "start": 10.612187,
+   "length": 0.800562
+  },
+  {
+   "kind": "on",
+   "rpm": 1553,
+   "start": 13.061604,
+   "length": 0.798292
+  },
+  {
+   "kind": "on",
+   "rpm": 1769,
+   "start": 15.505437,
+   "length": 0.79725
+  },
+  {
+   "kind": "on",
+   "rpm": 1841,
+   "start": 17.948583,
+   "length": 0.798646
+  },
+  {
+   "kind": "on",
+   "rpm": 2185,
+   "start": 20.392354,
+   "length": 0.796479
+  },
+  {
+   "kind": "on",
+   "rpm": 2498,
+   "start": 22.835812,
+   "length": 0.8005
+  },
+  {
+   "kind": "on",
+   "rpm": 2868,
+   "start": 25.288708,
+   "length": 0.801896
+  },
+  {
+   "kind": "on",
+   "rpm": 5433,
+   "start": 27.741292,
+   "length": 0.798792
+  }
+ ]
+}

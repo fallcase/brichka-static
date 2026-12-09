@@ -1,0 +1,5 @@
+2025 Porsche 911 Targa 4 GTS by Ddiaz Design
+https://sketchfab.com/3d-models/2025-porsche-911-targa-4-gts-b8488f9425d84381a4efe5521db7f111
+Source license recorded in the supplied GLB: CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Local adaptation: scaled wheelbase, engine materials, wheels, replacement registration mounts and optimized geometry. Adapted model under the same license.

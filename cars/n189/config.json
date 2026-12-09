@@ -1,0 +1,29 @@
+{
+ "name": "Nissan Skyline GT-R (R32)",
+ "plates": {
+  "front": {
+   "position": [
+    0,
+    0.48,
+    2.272
+   ],
+   "normal": [
+    0,
+    0.15,
+    0.989
+   ]
+  },
+  "rear": {
+   "position": [
+    0,
+    0.5,
+    -2.276
+   ],
+   "normal": [
+    0,
+    -0.15,
+    -0.989
+   ]
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "aston-db9",
+ "cylinders": 12,
+ "idleRpm": 645,
+ "redlineRpm": 2225,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 645,
+   "start": 0.805813,
+   "length": 0.805813
+  },
+  {
+   "kind": "off",
+   "rpm": 1350,
+   "start": 3.267562,
+   "length": 0.800125
+  },
+  {
+   "kind": "on",
+   "rpm": 826,
+   "start": 5.716625,
+   "length": 0.798813
+  },
+  {
+   "kind": "on",
+   "rpm": 1004,
+   "start": 8.160833,
+   "length": 0.796583
+  },
+  {
+   "kind": "on",
+   "rpm": 1089,
+   "start": 10.602958,
+   "length": 0.798958
+  },
+  {
+   "kind": "on",
+   "rpm": 1183,
+   "start": 13.054125,
+   "length": 0.80325
+  },
+  {
+   "kind": "on",
+   "rpm": 1250,
+   "start": 15.510563,
+   "length": 0.799937
+  },
+  {
+   "kind": "on",
+   "rpm": 1406,
+   "start": 17.957146,
+   "length": 0.796708
+  },
+  {
+   "kind": "on",
+   "rpm": 2225,
+   "start": 20.400562,
+   "length": 0.8
+  }
+ ]
+}

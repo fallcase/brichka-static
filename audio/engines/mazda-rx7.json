@@ -1,0 +1,80 @@
+{
+ "id": "mazda-rx7",
+ "cylinders": 4,
+ "idleRpm": 551,
+ "redlineRpm": 1702,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 551,
+   "start": 0.803,
+   "length": 0.803
+  },
+  {
+   "kind": "off",
+   "rpm": 637,
+   "start": 3.259792,
+   "length": 0.800792
+  },
+  {
+   "kind": "off",
+   "rpm": 892,
+   "start": 5.710292,
+   "length": 0.798917
+  },
+  {
+   "kind": "off",
+   "rpm": 1028,
+   "start": 8.160396,
+   "length": 0.802271
+  },
+  {
+   "kind": "off",
+   "rpm": 1307,
+   "start": 10.612458,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 690,
+   "start": 13.062062,
+   "length": 0.804562
+  },
+  {
+   "kind": "on",
+   "rpm": 830,
+   "start": 15.525667,
+   "length": 0.804479
+  },
+  {
+   "kind": "on",
+   "rpm": 949,
+   "start": 17.982479,
+   "length": 0.797854
+  },
+  {
+   "kind": "on",
+   "rpm": 1080,
+   "start": 20.426938,
+   "length": 0.79875
+  },
+  {
+   "kind": "on",
+   "rpm": 1228,
+   "start": 22.874437,
+   "length": 0.8
+  },
+  {
+   "kind": "on",
+   "rpm": 1380,
+   "start": 25.323083,
+   "length": 0.798646
+  },
+  {
+   "kind": "on",
+   "rpm": 1702,
+   "start": 27.772188,
+   "length": 0.801813
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "toyota-corolla-verso",
+ "cylinders": 4,
+ "idleRpm": 912,
+ "redlineRpm": 1373,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 912,
+   "start": 0.806187,
+   "length": 0.806187
+  },
+  {
+   "kind": "on",
+   "rpm": 1373,
+   "start": 3.266229,
+   "length": 0.797667
+  }
+ ]
+}

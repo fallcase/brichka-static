@@ -1,0 +1,62 @@
+{
+ "id": "dodge-viper-road",
+ "cylinders": 10,
+ "idleRpm": 480,
+ "redlineRpm": 4020,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 480,
+   "start": 0.800687,
+   "length": 0.800687
+  },
+  {
+   "kind": "off",
+   "rpm": 494,
+   "start": 3.253979,
+   "length": 0.801917
+  },
+  {
+   "kind": "off",
+   "rpm": 669,
+   "start": 5.714896,
+   "length": 0.807083
+  },
+  {
+   "kind": "on",
+   "rpm": 648,
+   "start": 8.174854,
+   "length": 0.795792
+  },
+  {
+   "kind": "on",
+   "rpm": 748,
+   "start": 10.618792,
+   "length": 0.802354
+  },
+  {
+   "kind": "on",
+   "rpm": 1004,
+   "start": 13.074417,
+   "length": 0.800917
+  },
+  {
+   "kind": "on",
+   "rpm": 1087,
+   "start": 15.520875,
+   "length": 0.794625
+  },
+  {
+   "kind": "on",
+   "rpm": 1437,
+   "start": 17.961688,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 4020,
+   "start": 20.414771,
+   "length": 0.799958
+  }
+ ]
+}

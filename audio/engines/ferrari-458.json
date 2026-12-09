@@ -1,0 +1,80 @@
+{
+ "id": "ferrari-458",
+ "cylinders": 8,
+ "idleRpm": 1547,
+ "redlineRpm": 4326,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1547,
+   "start": 0.804542,
+   "length": 0.804542
+  },
+  {
+   "kind": "off",
+   "rpm": 1679,
+   "start": 3.2675,
+   "length": 0.803875
+  },
+  {
+   "kind": "off",
+   "rpm": 1917,
+   "start": 5.723292,
+   "length": 0.798042
+  },
+  {
+   "kind": "off",
+   "rpm": 2499,
+   "start": 8.167813,
+   "length": 0.798438
+  },
+  {
+   "kind": "off",
+   "rpm": 3256,
+   "start": 10.616188,
+   "length": 0.8015
+  },
+  {
+   "kind": "on",
+   "rpm": 2053,
+   "start": 13.065729,
+   "length": 0.796542
+  },
+  {
+   "kind": "on",
+   "rpm": 2313,
+   "start": 15.506396,
+   "length": 0.797583
+  },
+  {
+   "kind": "on",
+   "rpm": 2369,
+   "start": 17.949521,
+   "length": 0.797958
+  },
+  {
+   "kind": "on",
+   "rpm": 2743,
+   "start": 20.393771,
+   "length": 0.798333
+  },
+  {
+   "kind": "on",
+   "rpm": 2775,
+   "start": 22.840521,
+   "length": 0.800083
+  },
+  {
+   "kind": "on",
+   "rpm": 3955,
+   "start": 25.291,
+   "length": 0.800312
+  },
+  {
+   "kind": "on",
+   "rpm": 4326,
+   "start": 27.742521,
+   "length": 0.800896
+  }
+ ]
+}

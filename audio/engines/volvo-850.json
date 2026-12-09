@@ -1,0 +1,56 @@
+{
+ "id": "volvo-850",
+ "cylinders": 5,
+ "idleRpm": 918,
+ "redlineRpm": 4395,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1827,
+   "start": 0.80125,
+   "length": 0.80125
+  },
+  {
+   "kind": "off",
+   "rpm": 918,
+   "start": 3.251479,
+   "length": 0.797729
+  },
+  {
+   "kind": "off",
+   "rpm": 1416,
+   "start": 5.693521,
+   "length": 0.796583
+  },
+  {
+   "kind": "off",
+   "rpm": 1931,
+   "start": 8.138354,
+   "length": 0.801667
+  },
+  {
+   "kind": "off",
+   "rpm": 4395,
+   "start": 10.591688,
+   "length": 0.8
+  },
+  {
+   "kind": "on",
+   "rpm": 2322,
+   "start": 13.042813,
+   "length": 0.801125
+  },
+  {
+   "kind": "on",
+   "rpm": 3359,
+   "start": 15.495292,
+   "length": 0.800229
+  },
+  {
+   "kind": "on",
+   "rpm": 3566,
+   "start": 17.946562,
+   "length": 0.800813
+  }
+ ]
+}

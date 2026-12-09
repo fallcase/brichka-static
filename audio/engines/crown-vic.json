@@ -1,0 +1,56 @@
+{
+ "id": "crown-vic",
+ "cylinders": 8,
+ "idleRpm": 634,
+ "redlineRpm": 2390,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 634,
+   "start": 0.804792,
+   "length": 0.804792
+  },
+  {
+   "kind": "on",
+   "rpm": 838,
+   "start": 3.260875,
+   "length": 0.7965
+  },
+  {
+   "kind": "on",
+   "rpm": 1013,
+   "start": 5.703437,
+   "length": 0.799562
+  },
+  {
+   "kind": "on",
+   "rpm": 1097,
+   "start": 8.152271,
+   "length": 0.799708
+  },
+  {
+   "kind": "on",
+   "rpm": 1237,
+   "start": 10.602083,
+   "length": 0.800396
+  },
+  {
+   "kind": "on",
+   "rpm": 1340,
+   "start": 13.053417,
+   "length": 0.800542
+  },
+  {
+   "kind": "on",
+   "rpm": 2037,
+   "start": 15.503292,
+   "length": 0.798792
+  },
+  {
+   "kind": "on",
+   "rpm": 2390,
+   "start": 17.950979,
+   "length": 0.800104
+  }
+ ]
+}

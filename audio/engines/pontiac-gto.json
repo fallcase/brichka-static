@@ -1,0 +1,50 @@
+{
+ "id": "pontiac-gto",
+ "cylinders": 8,
+ "idleRpm": 588,
+ "redlineRpm": 2284,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 987,
+   "start": 3.228937,
+   "length": 0.805063
+  },
+  {
+   "kind": "on",
+   "rpm": 1306,
+   "start": 5.693083,
+   "length": 0.804021
+  },
+  {
+   "kind": "on",
+   "rpm": 1443,
+   "start": 8.151542,
+   "length": 0.800417
+  },
+  {
+   "kind": "on",
+   "rpm": 1579,
+   "start": 10.600521,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 1852,
+   "start": 13.048646,
+   "length": 0.801833
+  },
+  {
+   "kind": "on",
+   "rpm": 2284,
+   "start": 15.503562,
+   "length": 0.80125
+  }
+ ]
+}

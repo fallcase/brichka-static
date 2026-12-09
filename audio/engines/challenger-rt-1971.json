@@ -1,0 +1,38 @@
+{
+ "id": "challenger-rt-1971",
+ "cylinders": 8,
+ "idleRpm": 890,
+ "redlineRpm": 2524,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 890,
+   "start": 0.800771,
+   "length": 0.800771
+  },
+  {
+   "kind": "on",
+   "rpm": 1200,
+   "start": 3.252042,
+   "length": 0.799729
+  },
+  {
+   "kind": "on",
+   "rpm": 1380,
+   "start": 5.700146,
+   "length": 0.798646
+  },
+  {
+   "kind": "on",
+   "rpm": 1408,
+   "start": 8.146271,
+   "length": 0.798833
+  },
+  {
+   "kind": "on",
+   "rpm": 2524,
+   "start": 10.596333,
+   "length": 0.802396
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "land-rover-defender",
+ "cylinders": 4,
+ "idleRpm": 819,
+ "redlineRpm": 2006,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 997,
+   "start": 0.797063,
+   "length": 0.797063
+  },
+  {
+   "kind": "off",
+   "rpm": 819,
+   "start": 3.247396,
+   "length": 0.806208
+  },
+  {
+   "kind": "off",
+   "rpm": 916,
+   "start": 5.711979,
+   "length": 0.802167
+  },
+  {
+   "kind": "off",
+   "rpm": 1048,
+   "start": 8.1675,
+   "length": 0.801188
+  },
+  {
+   "kind": "off",
+   "rpm": 1163,
+   "start": 10.619771,
+   "length": 0.799896
+  },
+  {
+   "kind": "on",
+   "rpm": 2006,
+   "start": 13.069667,
+   "length": 0.800104
+  }
+ ]
+}

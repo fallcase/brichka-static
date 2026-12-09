@@ -1,0 +1,56 @@
+{
+ "id": "lancia-delta",
+ "cylinders": 4,
+ "idleRpm": 981,
+ "redlineRpm": 2499,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 987,
+   "start": 0.805063,
+   "length": 0.805063
+  },
+  {
+   "kind": "off",
+   "rpm": 981,
+   "start": 3.260521,
+   "length": 0.795333
+  },
+  {
+   "kind": "off",
+   "rpm": 1143,
+   "start": 5.701396,
+   "length": 0.800208
+  },
+  {
+   "kind": "on",
+   "rpm": 1301,
+   "start": 8.147187,
+   "length": 0.795375
+  },
+  {
+   "kind": "on",
+   "rpm": 1457,
+   "start": 10.590875,
+   "length": 0.802937
+  },
+  {
+   "kind": "on",
+   "rpm": 1492,
+   "start": 13.050937,
+   "length": 0.804188
+  },
+  {
+   "kind": "on",
+   "rpm": 1966,
+   "start": 15.510292,
+   "length": 0.800979
+  },
+  {
+   "kind": "on",
+   "rpm": 2499,
+   "start": 17.960687,
+   "length": 0.798438
+  }
+ ]
+}

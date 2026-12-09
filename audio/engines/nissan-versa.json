@@ -1,0 +1,14 @@
+{
+ "id": "nissan-versa",
+ "cylinders": 4,
+ "idleRpm": 999,
+ "redlineRpm": 999,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 999,
+   "start": 0.799875,
+   "length": 0.799875
+  }
+ ]
+}

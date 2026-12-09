@@ -1,0 +1,14 @@
+{
+ "id": "saab-99",
+ "cylinders": 4,
+ "idleRpm": 2239,
+ "redlineRpm": 2239,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 2239,
+   "start": 0.797312,
+   "length": 0.797312
+  }
+ ]
+}

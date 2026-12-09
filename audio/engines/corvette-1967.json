@@ -1,0 +1,80 @@
+{
+ "id": "corvette-1967",
+ "cylinders": 8,
+ "idleRpm": 618,
+ "redlineRpm": 1744,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 618,
+   "start": 0.801333,
+   "length": 0.801333
+  },
+  {
+   "kind": "off",
+   "rpm": 662,
+   "start": 3.247104,
+   "length": 0.793104
+  },
+  {
+   "kind": "off",
+   "rpm": 1279,
+   "start": 5.680688,
+   "length": 0.797375
+  },
+  {
+   "kind": "off",
+   "rpm": 1471,
+   "start": 8.120771,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 833,
+   "start": 10.553396,
+   "length": 0.791958
+  },
+  {
+   "kind": "on",
+   "rpm": 859,
+   "start": 12.990854,
+   "length": 0.803542
+  },
+  {
+   "kind": "on",
+   "rpm": 1030,
+   "start": 15.448958,
+   "length": 0.801021
+  },
+  {
+   "kind": "on",
+   "rpm": 1242,
+   "start": 17.897875,
+   "length": 0.796875
+  },
+  {
+   "kind": "on",
+   "rpm": 1336,
+   "start": 20.33875,
+   "length": 0.797125
+  },
+  {
+   "kind": "on",
+   "rpm": 1502,
+   "start": 22.782042,
+   "length": 0.799042
+  },
+  {
+   "kind": "on",
+   "rpm": 1693,
+   "start": 25.227563,
+   "length": 0.797438
+  },
+  {
+   "kind": "on",
+   "rpm": 1744,
+   "start": 27.672146,
+   "length": 0.799708
+  }
+ ]
+}

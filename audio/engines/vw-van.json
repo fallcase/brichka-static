@@ -1,0 +1,74 @@
+{
+ "id": "vw-van",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 2195,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 710,
+   "start": 3.226562,
+   "length": 0.802687
+  },
+  {
+   "kind": "off",
+   "rpm": 1289,
+   "start": 5.684708,
+   "length": 0.802771
+  },
+  {
+   "kind": "off",
+   "rpm": 1767,
+   "start": 8.138271,
+   "length": 0.798021
+  },
+  {
+   "kind": "on",
+   "rpm": 817,
+   "start": 10.592063,
+   "length": 0.80775
+  },
+  {
+   "kind": "on",
+   "rpm": 903,
+   "start": 13.055208,
+   "length": 0.797646
+  },
+  {
+   "kind": "on",
+   "rpm": 1007,
+   "start": 15.504542,
+   "length": 0.804042
+  },
+  {
+   "kind": "on",
+   "rpm": 1070,
+   "start": 17.962,
+   "length": 0.799375
+  },
+  {
+   "kind": "on",
+   "rpm": 1218,
+   "start": 20.411375,
+   "length": 0.800625
+  },
+  {
+   "kind": "on",
+   "rpm": 1332,
+   "start": 22.862021,
+   "length": 0.799396
+  },
+  {
+   "kind": "on",
+   "rpm": 2195,
+   "start": 25.310521,
+   "length": 0.799708
+  }
+ ]
+}

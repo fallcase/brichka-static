@@ -1,0 +1,86 @@
+{
+ "id": "nissan-370z",
+ "cylinders": 6,
+ "idleRpm": 928,
+ "redlineRpm": 3987,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1047,
+   "start": 0.802625,
+   "length": 0.802625
+  },
+  {
+   "kind": "off",
+   "rpm": 928,
+   "start": 3.255292,
+   "length": 0.797417
+  },
+  {
+   "kind": "off",
+   "rpm": 1323,
+   "start": 5.701187,
+   "length": 0.801063
+  },
+  {
+   "kind": "off",
+   "rpm": 1518,
+   "start": 8.15675,
+   "length": 0.803438
+  },
+  {
+   "kind": "off",
+   "rpm": 2233,
+   "start": 10.610687,
+   "length": 0.797063
+  },
+  {
+   "kind": "on",
+   "rpm": 1499,
+   "start": 13.055292,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 1674,
+   "start": 15.506875,
+   "length": 0.800625
+  },
+  {
+   "kind": "on",
+   "rpm": 1707,
+   "start": 17.954937,
+   "length": 0.796813
+  },
+  {
+   "kind": "on",
+   "rpm": 1983,
+   "start": 20.395542,
+   "length": 0.796979
+  },
+  {
+   "kind": "on",
+   "rpm": 2111,
+   "start": 22.835229,
+   "length": 0.795729
+  },
+  {
+   "kind": "on",
+   "rpm": 2494,
+   "start": 25.278562,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 2784,
+   "start": 27.729833,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 3987,
+   "start": 30.172417,
+   "length": 0.797542
+  }
+ ]
+}

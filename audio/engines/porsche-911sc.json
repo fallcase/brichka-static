@@ -1,0 +1,98 @@
+{
+ "id": "porsche-911sc",
+ "cylinders": 6,
+ "idleRpm": 996,
+ "redlineRpm": 2675,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 996,
+   "start": 0.803521,
+   "length": 0.803521
+  },
+  {
+   "kind": "off",
+   "rpm": 1492,
+   "start": 3.265042,
+   "length": 0.804479
+  },
+  {
+   "kind": "off",
+   "rpm": 1632,
+   "start": 5.720646,
+   "length": 0.796646
+  },
+  {
+   "kind": "off",
+   "rpm": 1715,
+   "start": 8.168437,
+   "length": 0.8045
+  },
+  {
+   "kind": "off",
+   "rpm": 1847,
+   "start": 10.628562,
+   "length": 0.801125
+  },
+  {
+   "kind": "on",
+   "rpm": 1265,
+   "start": 13.087063,
+   "length": 0.80625
+  },
+  {
+   "kind": "on",
+   "rpm": 1370,
+   "start": 15.552312,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1509,
+   "start": 18.003167,
+   "length": 0.795354
+  },
+  {
+   "kind": "on",
+   "rpm": 1640,
+   "start": 20.44875,
+   "length": 0.804875
+  },
+  {
+   "kind": "on",
+   "rpm": 1812,
+   "start": 22.903125,
+   "length": 0.794625
+  },
+  {
+   "kind": "on",
+   "rpm": 1867,
+   "start": 25.345688,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 2105,
+   "start": 27.800458,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 2147,
+   "start": 30.24775,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 2349,
+   "start": 32.700042,
+   "length": 0.800292
+  },
+  {
+   "kind": "on",
+   "rpm": 2675,
+   "start": 35.150729,
+   "length": 0.800104
+  }
+ ]
+}

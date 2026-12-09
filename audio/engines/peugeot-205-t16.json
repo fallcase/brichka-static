@@ -1,0 +1,92 @@
+{
+ "id": "peugeot-205-t16",
+ "cylinders": 4,
+ "idleRpm": 762,
+ "redlineRpm": 3337,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 762,
+   "start": 0.807333,
+   "length": 0.807333
+  },
+  {
+   "kind": "off",
+   "rpm": 916,
+   "start": 3.274167,
+   "length": 0.802167
+  },
+  {
+   "kind": "off",
+   "rpm": 1017,
+   "start": 5.725125,
+   "length": 0.796625
+  },
+  {
+   "kind": "off",
+   "rpm": 1130,
+   "start": 8.164875,
+   "length": 0.7965
+  },
+  {
+   "kind": "off",
+   "rpm": 1292,
+   "start": 10.608937,
+   "length": 0.801063
+  },
+  {
+   "kind": "on",
+   "rpm": 1018,
+   "start": 13.057125,
+   "length": 0.796063
+  },
+  {
+   "kind": "on",
+   "rpm": 1136,
+   "start": 15.504979,
+   "length": 0.805729
+  },
+  {
+   "kind": "on",
+   "rpm": 1293,
+   "start": 17.966938,
+   "length": 0.8005
+  },
+  {
+   "kind": "on",
+   "rpm": 1414,
+   "start": 20.413271,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 1727,
+   "start": 22.853,
+   "length": 0.799063
+  },
+  {
+   "kind": "on",
+   "rpm": 2295,
+   "start": 25.298375,
+   "length": 0.79725
+  },
+  {
+   "kind": "on",
+   "rpm": 2377,
+   "start": 27.744312,
+   "length": 0.801438
+  },
+  {
+   "kind": "on",
+   "rpm": 2902,
+   "start": 30.198313,
+   "length": 0.801125
+  },
+  {
+   "kind": "on",
+   "rpm": 3337,
+   "start": 32.650562,
+   "length": 0.8
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "evo-8",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 3081,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 948,
+   "start": 3.230688,
+   "length": 0.806813
+  },
+  {
+   "kind": "on",
+   "rpm": 930,
+   "start": 5.700687,
+   "length": 0.806375
+  },
+  {
+   "kind": "on",
+   "rpm": 1007,
+   "start": 8.167479,
+   "length": 0.804042
+  },
+  {
+   "kind": "on",
+   "rpm": 1147,
+   "start": 10.623292,
+   "length": 0.797729
+  },
+  {
+   "kind": "on",
+   "rpm": 1414,
+   "start": 13.064083,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 1457,
+   "start": 15.5075,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 2195,
+   "start": 17.962708,
+   "length": 0.799708
+  },
+  {
+   "kind": "on",
+   "rpm": 3081,
+   "start": 20.410479,
+   "length": 0.798354
+  }
+ ]
+}

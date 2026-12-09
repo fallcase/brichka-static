@@ -1,0 +1,14 @@
+{
+ "id": "cadillac-deville",
+ "cylinders": 8,
+ "idleRpm": 752,
+ "redlineRpm": 752,
+ "loops": [
+  {
+   "kind": "off",
+   "rpm": 752,
+   "start": 0.798375,
+   "length": 0.798375
+  }
+ ]
+}

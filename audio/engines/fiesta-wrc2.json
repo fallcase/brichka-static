@@ -1,0 +1,98 @@
+{
+ "id": "fiesta-wrc2",
+ "cylinders": 4,
+ "idleRpm": 885,
+ "redlineRpm": 3439,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 885,
+   "start": 0.796771,
+   "length": 0.796771
+  },
+  {
+   "kind": "off",
+   "rpm": 1302,
+   "start": 3.235313,
+   "length": 0.795
+  },
+  {
+   "kind": "off",
+   "rpm": 1726,
+   "start": 5.674938,
+   "length": 0.799625
+  },
+  {
+   "kind": "off",
+   "rpm": 2086,
+   "start": 8.122271,
+   "length": 0.798083
+  },
+  {
+   "kind": "off",
+   "rpm": 2625,
+   "start": 10.568542,
+   "length": 0.800104
+  },
+  {
+   "kind": "on",
+   "rpm": 1136,
+   "start": 13.024479,
+   "length": 0.805729
+  },
+  {
+   "kind": "on",
+   "rpm": 1387,
+   "start": 15.4865,
+   "length": 0.800562
+  },
+  {
+   "kind": "on",
+   "rpm": 1451,
+   "start": 17.933875,
+   "length": 0.79625
+  },
+  {
+   "kind": "on",
+   "rpm": 1736,
+   "start": 20.380104,
+   "length": 0.803729
+  },
+  {
+   "kind": "on",
+   "rpm": 1834,
+   "start": 22.83925,
+   "length": 0.801687
+  },
+  {
+   "kind": "on",
+   "rpm": 1992,
+   "start": 25.290729,
+   "length": 0.798104
+  },
+  {
+   "kind": "on",
+   "rpm": 2300,
+   "start": 27.739208,
+   "length": 0.802271
+  },
+  {
+   "kind": "on",
+   "rpm": 2626,
+   "start": 30.193292,
+   "length": 0.799542
+  },
+  {
+   "kind": "on",
+   "rpm": 2858,
+   "start": 32.64,
+   "length": 0.797625
+  },
+  {
+   "kind": "on",
+   "rpm": 3439,
+   "start": 35.083458,
+   "length": 0.798208
+  }
+ ]
+}

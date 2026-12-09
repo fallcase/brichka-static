@@ -1,0 +1,98 @@
+{
+ "id": "citroen-ds3-wrc",
+ "cylinders": 4,
+ "idleRpm": 617,
+ "redlineRpm": 3272,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 689,
+   "start": 0.805042,
+   "length": 0.805042
+  },
+  {
+   "kind": "off",
+   "rpm": 617,
+   "start": 3.267042,
+   "length": 0.801917
+  },
+  {
+   "kind": "off",
+   "rpm": 1023,
+   "start": 5.726938,
+   "length": 0.806063
+  },
+  {
+   "kind": "off",
+   "rpm": 1578,
+   "start": 8.187771,
+   "length": 0.798708
+  },
+  {
+   "kind": "off",
+   "rpm": 2088,
+   "start": 10.632708,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 889,
+   "start": 13.070562,
+   "length": 0.792813
+  },
+  {
+   "kind": "on",
+   "rpm": 1043,
+   "start": 15.511375,
+   "length": 0.805187
+  },
+  {
+   "kind": "on",
+   "rpm": 1268,
+   "start": 17.975979,
+   "length": 0.804229
+  },
+  {
+   "kind": "on",
+   "rpm": 1415,
+   "start": 20.429646,
+   "length": 0.795208
+  },
+  {
+   "kind": "on",
+   "rpm": 1643,
+   "start": 22.8735,
+   "length": 0.803438
+  },
+  {
+   "kind": "on",
+   "rpm": 1835,
+   "start": 25.331646,
+   "length": 0.801271
+  },
+  {
+   "kind": "on",
+   "rpm": 2089,
+   "start": 27.781146,
+   "length": 0.796958
+  },
+  {
+   "kind": "on",
+   "rpm": 2449,
+   "start": 30.227354,
+   "length": 0.802292
+  },
+  {
+   "kind": "on",
+   "rpm": 2873,
+   "start": 32.680646,
+   "length": 0.798708
+  },
+  {
+   "kind": "on",
+   "rpm": 3272,
+   "start": 35.125854,
+   "length": 0.797792
+  }
+ ]
+}

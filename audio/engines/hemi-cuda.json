@@ -1,0 +1,62 @@
+{
+ "id": "hemi-cuda",
+ "cylinders": 8,
+ "idleRpm": 624,
+ "redlineRpm": 2401,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 624,
+   "start": 0.793375,
+   "length": 0.793375
+  },
+  {
+   "kind": "off",
+   "rpm": 884,
+   "start": 3.227479,
+   "length": 0.797354
+  },
+  {
+   "kind": "off",
+   "rpm": 2086,
+   "start": 5.670271,
+   "length": 0.798083
+  },
+  {
+   "kind": "on",
+   "rpm": 930,
+   "start": 8.122813,
+   "length": 0.806375
+  },
+  {
+   "kind": "on",
+   "rpm": 1124,
+   "start": 10.586042,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 1170,
+   "start": 13.031792,
+   "length": 0.794792
+  },
+  {
+   "kind": "on",
+   "rpm": 1986,
+   "start": 15.471958,
+   "length": 0.800583
+  },
+  {
+   "kind": "on",
+   "rpm": 2353,
+   "start": 17.926229,
+   "length": 0.803104
+  },
+  {
+   "kind": "on",
+   "rpm": 2401,
+   "start": 20.382167,
+   "length": 0.799729
+  }
+ ]
+}

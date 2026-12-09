@@ -1,0 +1,38 @@
+{
+ "id": "volvo-242",
+ "cylinders": 4,
+ "idleRpm": 1213,
+ "redlineRpm": 2195,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1659,
+   "start": 0.804479,
+   "length": 0.804479
+  },
+  {
+   "kind": "off",
+   "rpm": 1213,
+   "start": 3.266917,
+   "length": 0.803479
+  },
+  {
+   "kind": "off",
+   "rpm": 1573,
+   "start": 5.724875,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 2152,
+   "start": 8.178417,
+   "length": 0.801542
+  },
+  {
+   "kind": "on",
+   "rpm": 2195,
+   "start": 10.631208,
+   "length": 0.799708
+  }
+ ]
+}

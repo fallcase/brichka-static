@@ -1,0 +1,74 @@
+{
+ "id": "audi-r8",
+ "cylinders": 10,
+ "idleRpm": 1637,
+ "redlineRpm": 4142,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1637,
+   "start": 0.798958,
+   "length": 0.798958
+  },
+  {
+   "kind": "off",
+   "rpm": 2391,
+   "start": 3.244979,
+   "length": 0.798104
+  },
+  {
+   "kind": "off",
+   "rpm": 2833,
+   "start": 5.691813,
+   "length": 0.800625
+  },
+  {
+   "kind": "off",
+   "rpm": 3493,
+   "start": 8.143417,
+   "length": 0.800354
+  },
+  {
+   "kind": "on",
+   "rpm": 2102,
+   "start": 10.593396,
+   "length": 0.799271
+  },
+  {
+   "kind": "on",
+   "rpm": 2591,
+   "start": 13.043104,
+   "length": 0.801167
+  },
+  {
+   "kind": "on",
+   "rpm": 2863,
+   "start": 15.495938,
+   "length": 0.8005
+  },
+  {
+   "kind": "on",
+   "rpm": 3051,
+   "start": 17.945417,
+   "length": 0.798479
+  },
+  {
+   "kind": "on",
+   "rpm": 3293,
+   "start": 20.394167,
+   "length": 0.801792
+  },
+  {
+   "kind": "on",
+   "rpm": 3824,
+   "start": 22.847854,
+   "length": 0.800104
+  },
+  {
+   "kind": "on",
+   "rpm": 4142,
+   "start": 25.297604,
+   "length": 0.799542
+  }
+ ]
+}

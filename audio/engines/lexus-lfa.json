@@ -1,0 +1,20 @@
+{
+ "id": "lexus-lfa",
+ "cylinders": 10,
+ "idleRpm": 2000,
+ "redlineRpm": 8000,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 2000,
+   "start": 0.800396,
+   "length": 0.800396
+  },
+  {
+   "kind": "on",
+   "rpm": 8000,
+   "start": 3.250812,
+   "length": 0.799625
+  }
+ ]
+}

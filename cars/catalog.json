@@ -1,0 +1,1137 @@
+[
+ {
+  "id": "n01",
+  "name": "Volkswagen Golf GTI (Mk1)",
+  "pack": "glb"
+ },
+ {
+  "id": "n02",
+  "name": "Volkswagen Golf GTI (Mk2)",
+  "pack": "glb"
+ },
+ {
+  "id": "n03",
+  "name": "Volkswagen Golf R32 (Mk4)",
+  "pack": "glb"
+ },
+ {
+  "id": "n04",
+  "name": "Volkswagen Polo GTI",
+  "pack": "glb"
+ },
+ {
+  "id": "n05",
+  "name": "Volkswagen Jetta (2019)",
+  "pack": "glb"
+ },
+ {
+  "id": "n06",
+  "name": "Volkswagen Jetta (2024)",
+  "pack": "glb"
+ },
+ {
+  "id": "n07",
+  "name": "BMW M3 (E36)",
+  "pack": "glb"
+ },
+ {
+  "id": "n08",
+  "name": "BMW M3 (E46)",
+  "pack": "glb"
+ },
+ {
+  "id": "n09",
+  "name": "BMW M3 (E92)",
+  "pack": "glb"
+ },
+ {
+  "id": "n10",
+  "name": "BMW Z4 M Coupé",
+  "pack": "glb"
+ },
+ {
+  "id": "n100",
+  "name": "Toyota Land Cruiser 300 VXR",
+  "pack": "glb"
+ },
+ {
+  "id": "n101",
+  "name": "BMW X3 M Sport (G01)",
+  "pack": "glb"
+ },
+ {
+  "id": "n102",
+  "name": "Ferrari 458 Italia",
+  "pack": "glb"
+ },
+ {
+  "id": "n103",
+  "name": "Hongqi H9",
+  "pack": "glb"
+ },
+ {
+  "id": "n104",
+  "name": "Aston Martin Vanquish",
+  "pack": "glb"
+ },
+ {
+  "id": "n105",
+  "name": "Chevrolet Malibu",
+  "pack": "glb"
+ },
+ {
+  "id": "n106",
+  "name": "Lotus Esprit V8",
+  "pack": "glb"
+ },
+ {
+  "id": "n107",
+  "name": "Ferrari 849 Testarossa",
+  "pack": "glb"
+ },
+ {
+  "id": "n108",
+  "name": "Chevrolet Express 2500 Cargo",
+  "pack": "glb"
+ },
+ {
+  "id": "n109",
+  "name": "Toyota GR86",
+  "pack": "glb"
+ },
+ {
+  "id": "n11",
+  "name": "BMW Z4 sDrive35is",
+  "pack": "glb"
+ },
+ {
+  "id": "n110",
+  "name": "Toyota Camry (XV80)",
+  "pack": "glb"
+ },
+ {
+  "id": "n111",
+  "name": "Renault Mégane RS 250 Cup",
+  "pack": "glb"
+ },
+ {
+  "id": "n112",
+  "name": "Toyota Harrier Hybrid",
+  "pack": "glb"
+ },
+ {
+  "id": "n113",
+  "name": "Porsche 911 Carrera (996)",
+  "pack": "glb"
+ },
+ {
+  "id": "n114",
+  "name": "Lamborghini Diablo SV",
+  "pack": "glb"
+ },
+ {
+  "id": "n115",
+  "name": "Jaguar XJ220",
+  "pack": "glb"
+ },
+ {
+  "id": "n116",
+  "name": "Aston Martin Rapide",
+  "pack": "glb"
+ },
+ {
+  "id": "n117",
+  "name": "Jeep Wrangler Rubicon (JK)",
+  "pack": "glb"
+ },
+ {
+  "id": "n118",
+  "name": "Bentley Bentayga V8",
+  "pack": "glb"
+ },
+ {
+  "id": "n119",
+  "name": "BMW X6 xDrive40i (G06)",
+  "pack": "glb"
+ },
+ {
+  "id": "n12",
+  "name": "BMW M140i",
+  "pack": "glb"
+ },
+ {
+  "id": "n120",
+  "name": "Chevrolet Cobalt LT",
+  "pack": "glb"
+ },
+ {
+  "id": "n121",
+  "name": "Toyota Camry (XV70)",
+  "pack": "glb"
+ },
+ {
+  "id": "n122",
+  "name": "Toyota Land Cruiser 250 First Edition",
+  "pack": "glb"
+ },
+ {
+  "id": "n123",
+  "name": "Xiaomi SU7 Ultra",
+  "pack": "glb"
+ },
+ {
+  "id": "n124",
+  "name": "Lamborghini Reventón",
+  "pack": "glb"
+ },
+ {
+  "id": "n125",
+  "name": "Ford Mustang GT (S650)",
+  "pack": "glb"
+ },
+ {
+  "id": "n126",
+  "name": "Mercedes-Maybach S 580 (Z223)",
+  "pack": "glb"
+ },
+ {
+  "id": "n127",
+  "name": "Lancia Delta HF Integrale Evo II",
+  "pack": "glb"
+ },
+ {
+  "id": "n128",
+  "name": "Toyota RAV4 Prime",
+  "pack": "glb"
+ },
+ {
+  "id": "n129",
+  "name": "Toyota GR Supra (A90)",
+  "pack": "glb"
+ },
+ {
+  "id": "n13",
+  "name": "BMW M235i Gran Coupé",
+  "pack": "glb"
+ },
+ {
+  "id": "n130",
+  "name": "Nissan Z (RZ34)",
+  "pack": "glb"
+ },
+ {
+  "id": "n131",
+  "name": "Porsche 911 GT3 RS (991.2)",
+  "pack": "glb"
+ },
+ {
+  "id": "n132",
+  "name": "BMW X7 xDrive40i",
+  "pack": "glb"
+ },
+ {
+  "id": "n133",
+  "name": "Jeep Cherokee (KL)",
+  "pack": "glb"
+ },
+ {
+  "id": "n134",
+  "name": "Jaguar E-Type Series 1 4.2",
+  "pack": "glb"
+ },
+ {
+  "id": "n135",
+  "name": "Chevrolet Camaro SS (2016)",
+  "pack": "glb"
+ },
+ {
+  "id": "n136",
+  "name": "Nissan Qashqai (J11)",
+  "pack": "glb"
+ },
+ {
+  "id": "n137",
+  "name": "Mazda MX-5 (NC)",
+  "pack": "glb"
+ },
+ {
+  "id": "n138",
+  "name": "Mazda RX-7 Spirit R (FD)",
+  "pack": "glb"
+ },
+ {
+  "id": "n139",
+  "name": "Jaguar XKR 5.0",
+  "pack": "glb"
+ },
+ {
+  "id": "n14",
+  "name": "Honda Integra Type R (DC2)",
+  "pack": "glb"
+ },
+ {
+  "id": "n140",
+  "name": "Lotus Emira V6",
+  "pack": "glb"
+ },
+ {
+  "id": "n141",
+  "name": "Aston Martin Vantage",
+  "pack": "glb"
+ },
+ {
+  "id": "n142",
+  "name": "Jaguar F-Type R Convertible",
+  "pack": "glb"
+ },
+ {
+  "id": "n143",
+  "name": "Lamborghini Murciélago LP640",
+  "pack": "glb"
+ },
+ {
+  "id": "n144",
+  "name": "Shelby Mustang GT500 (1967)",
+  "pack": "glb"
+ },
+ {
+  "id": "n145",
+  "name": "Kia Forte Koup",
+  "pack": "glb"
+ },
+ {
+  "id": "n146",
+  "name": "Mazda RX-7 (FC)",
+  "pack": "glb"
+ },
+ {
+  "id": "n147",
+  "name": "Ferrari Testarossa",
+  "pack": "glb"
+ },
+ {
+  "id": "n148",
+  "name": "Ford Shelby GT500 (2010)",
+  "pack": "glb"
+ },
+ {
+  "id": "n149",
+  "name": "Chevrolet Camaro SS (1967)",
+  "pack": "glb"
+ },
+ {
+  "id": "n15",
+  "name": "Honda Integra Type R (DC2 98 Spec)",
+  "pack": "glb"
+ },
+ {
+  "id": "n150",
+  "name": "DeLorean DMC-12 Time Machine",
+  "pack": "glb"
+ },
+ {
+  "id": "n151",
+  "name": "Porsche 911 GT1 Straßenversion",
+  "pack": "glb"
+ },
+ {
+  "id": "n152",
+  "name": "Ferrari SF90 Stradale",
+  "pack": "glb"
+ },
+ {
+  "id": "n153",
+  "name": "BMW M1",
+  "pack": "glb"
+ },
+ {
+  "id": "n154",
+  "name": "Honda NSX-R (NA1)",
+  "pack": "glb"
+ },
+ {
+  "id": "n155",
+  "name": "Pagani Huayra BC",
+  "pack": "glb"
+ },
+ {
+  "id": "n156",
+  "name": "Ferrari Monza SP2",
+  "pack": "glb"
+ },
+ {
+  "id": "n157",
+  "name": "Lamborghini SC20",
+  "pack": "glb"
+ },
+ {
+  "id": "n158",
+  "name": "DeLorean DMC-12",
+  "pack": "glb"
+ },
+ {
+  "id": "n159",
+  "name": "Peugeot Onyx Concept",
+  "pack": "glb"
+ },
+ {
+  "id": "n16",
+  "name": "Honda Integra Type R (DC5)",
+  "pack": "glb"
+ },
+ {
+  "id": "n160",
+  "name": "Aston Martin V12 Speedster",
+  "pack": "glb"
+ },
+ {
+  "id": "n161",
+  "name": "Jaguar C-X75",
+  "pack": "glb"
+ },
+ {
+  "id": "n162",
+  "name": "KTM X-Bow R",
+  "pack": "glb"
+ },
+ {
+  "id": "n163",
+  "name": "Ferrari F40",
+  "pack": "glb"
+ },
+ {
+  "id": "n164",
+  "name": "Mazda Furai Concept",
+  "pack": "glb"
+ },
+ {
+  "id": "n165",
+  "name": "Honda NSX (NC1)",
+  "pack": "glb"
+ },
+ {
+  "id": "n166",
+  "name": "Aston Martin Valhalla Concept",
+  "pack": "glb"
+ },
+ {
+  "id": "n167",
+  "name": "Citroën Survolt",
+  "pack": "glb"
+ },
+ {
+  "id": "n168",
+  "name": "Lamborghini Countach LP400",
+  "pack": "glb"
+ },
+ {
+  "id": "n169",
+  "name": "Porsche 919 Hybrid",
+  "pack": "glb"
+ },
+ {
+  "id": "n17",
+  "name": "Acura RSX Type-S",
+  "pack": "glb"
+ },
+ {
+  "id": "n170",
+  "name": "Peugeot 9X8 Hybrid Hypercar",
+  "pack": "glb"
+ },
+ {
+  "id": "n171",
+  "name": "Hongqi S9",
+  "pack": "glb"
+ },
+ {
+  "id": "n172",
+  "name": "KTM X-Bow GT-XR",
+  "pack": "glb"
+ },
+ {
+  "id": "n174",
+  "name": "Lamborghini Aventador J",
+  "pack": "glb"
+ },
+ {
+  "id": "n175",
+  "name": "Bentley EXP 10 Speed 6",
+  "pack": "glb"
+ },
+ {
+  "id": "n176",
+  "name": "Lotus E-R9 Concept",
+  "pack": "glb"
+ },
+ {
+  "id": "n177",
+  "name": "Pagani Zonda F",
+  "pack": "glb"
+ },
+ {
+  "id": "n178",
+  "name": "Maybach Exelero",
+  "pack": "glb"
+ },
+ {
+  "id": "n179",
+  "name": "Renault DeZir Concept",
+  "pack": "glb"
+ },
+ {
+  "id": "n18",
+  "name": "Honda Integra (2022)",
+  "pack": "glb"
+ },
+ {
+  "id": "n180",
+  "name": "ВАЗ 2106",
+  "pack": "glb"
+ },
+ {
+  "id": "n181",
+  "name": "ВАЗ 2103",
+  "pack": "glb"
+ },
+ {
+  "id": "n182",
+  "name": "ВАЗ 2104",
+  "pack": "glb"
+ },
+ {
+  "id": "n183",
+  "name": "ВАЗ 2105",
+  "pack": "glb"
+ },
+ {
+  "id": "n184",
+  "name": "ВИС 2345 Фургон",
+  "pack": "glb"
+ },
+ {
+  "id": "n185",
+  "name": "Marussia B2",
+  "pack": "glb"
+ },
+ {
+  "id": "n186",
+  "name": "ZIS 101A Sport",
+  "pack": "glb"
+ },
+ {
+  "id": "n187",
+  "name": "Mercedes-Benz CLS 63 AMG (W219)",
+  "pack": "glb"
+ },
+ {
+  "id": "n188",
+  "name": "Daihatsu Copen GR Sport",
+  "pack": "glb"
+ },
+ {
+  "id": "n189",
+  "name": "Nissan Skyline GT-R (R32)",
+  "pack": "glb"
+ },
+ {
+  "id": "n19",
+  "name": "Honda Civic Type R (EK9)",
+  "pack": "glb"
+ },
+ {
+  "id": "n190",
+  "name": "Tesla Cybertruck",
+  "pack": "glb"
+ },
+ {
+  "id": "n191",
+  "name": "Porsche 911 Targa 4 GTS",
+  "pack": "glb"
+ },
+ {
+  "id": "n20",
+  "name": "Honda Civic Type R (FK2)",
+  "pack": "glb"
+ },
+ {
+  "id": "n21",
+  "name": "Honda Fit (GK3)",
+  "pack": "glb"
+ },
+ {
+  "id": "n22",
+  "name": "Honda Fit e:HEV",
+  "pack": "glb"
+ },
+ {
+  "id": "n23",
+  "name": "Mercedes-Benz E 50 AMG (W210)",
+  "pack": "glb"
+ },
+ {
+  "id": "n24",
+  "name": "Mercedes-Benz E 320 4MATIC (W210)",
+  "pack": "glb"
+ },
+ {
+  "id": "n25",
+  "name": "Mercedes-Benz E 55 AMG (W211)",
+  "pack": "glb"
+ },
+ {
+  "id": "n26",
+  "name": "Mercedes-Benz CLK 55 AMG",
+  "pack": "glb"
+ },
+ {
+  "id": "n27",
+  "name": "Mercedes-Benz C 63 AMG (W204)",
+  "pack": "glb"
+ },
+ {
+  "id": "n28",
+  "name": "Mercedes-AMG CLA 45 Shooting Brake",
+  "pack": "glb"
+ },
+ {
+  "id": "n29",
+  "name": "Land Rover Defender 90",
+  "pack": "glb"
+ },
+ {
+  "id": "n30",
+  "name": "Land Rover Range Rover Supercharged (L322)",
+  "pack": "glb"
+ },
+ {
+  "id": "n31",
+  "name": "Land Rover Range Rover Evoque",
+  "pack": "glb"
+ },
+ {
+  "id": "n32",
+  "name": "Subaru Impreza 22B STI",
+  "pack": "glb"
+ },
+ {
+  "id": "n33",
+  "name": "Subaru BRZ",
+  "pack": "glb"
+ },
+ {
+  "id": "n34",
+  "name": "Subaru WRX STI",
+  "pack": "glb"
+ },
+ {
+  "id": "n35",
+  "name": "Subaru Impreza WRX Wagon (GG)",
+  "pack": "glb"
+ },
+ {
+  "id": "n36",
+  "name": "Mazda Mazdaspeed3 (2007)",
+  "pack": "glb"
+ },
+ {
+  "id": "n37",
+  "name": "Mazda Mazdaspeed3 (2010)",
+  "pack": "glb"
+ },
+ {
+  "id": "n38",
+  "name": "Mazda 3 Hatchback",
+  "pack": "glb"
+ },
+ {
+  "id": "n39",
+  "name": "Infiniti G35 Sport Coupe",
+  "pack": "glb"
+ },
+ {
+  "id": "n40",
+  "name": "Infiniti Q50 3.0t",
+  "pack": "glb"
+ },
+ {
+  "id": "n41",
+  "name": "Infiniti Q70 3.7",
+  "pack": "glb"
+ },
+ {
+  "id": "n42",
+  "name": "Nissan Micra (K12)",
+  "pack": "glb"
+ },
+ {
+  "id": "n43",
+  "name": "Nissan Tiida Hatchback (C11)",
+  "pack": "glb"
+ },
+ {
+  "id": "n44",
+  "name": "Nissan Tiida (C13)",
+  "pack": "glb"
+ },
+ {
+  "id": "n45",
+  "name": "Nissan Leaf e+",
+  "pack": "glb"
+ },
+ {
+  "id": "n46",
+  "name": "Nissan X-Trail e-4ORCE",
+  "pack": "glb"
+ },
+ {
+  "id": "n47",
+  "name": "Nissan Titan XD",
+  "pack": "glb"
+ },
+ {
+  "id": "n48",
+  "name": "Nissan Z Nismo",
+  "pack": "glb"
+ },
+ {
+  "id": "n49",
+  "name": "Nissan 350Z (Z33)",
+  "pack": "glb"
+ },
+ {
+  "id": "n50",
+  "name": "Audi S4 (B7)",
+  "pack": "glb"
+ },
+ {
+  "id": "n51",
+  "name": "Audi A3 2.0 TFSI (8P)",
+  "pack": "glb"
+ },
+ {
+  "id": "n52",
+  "name": "Audi RS 7 Sportback (C8)",
+  "pack": "glb"
+ },
+ {
+  "id": "n53",
+  "name": "Cadillac CTS",
+  "pack": "glb"
+ },
+ {
+  "id": "n54",
+  "name": "Cadillac Escalade ESV",
+  "pack": "glb"
+ },
+ {
+  "id": "n55",
+  "name": "Cadillac CT5",
+  "pack": "glb"
+ },
+ {
+  "id": "n56",
+  "name": "Porsche Cayenne Turbo S (958)",
+  "pack": "glb"
+ },
+ {
+  "id": "n57",
+  "name": "Lexus IS F",
+  "pack": "glb"
+ },
+ {
+  "id": "n58",
+  "name": "Lexus LC 500",
+  "pack": "glb"
+ },
+ {
+  "id": "n59",
+  "name": "Ford Focus ST",
+  "pack": "glb"
+ },
+ {
+  "id": "n60",
+  "name": "Ford Fiesta ST",
+  "pack": "glb"
+ },
+ {
+  "id": "n61",
+  "name": "Ram 1500 TRX",
+  "pack": "glb"
+ },
+ {
+  "id": "n62",
+  "name": "Toyota GR Yaris",
+  "pack": "glb"
+ },
+ {
+  "id": "n63",
+  "name": "Chery Tiggo 8 Pro e+",
+  "pack": "glb"
+ },
+ {
+  "id": "n64",
+  "name": "Chery Arrizo 8",
+  "pack": "glb"
+ },
+ {
+  "id": "n65",
+  "name": "Jaecoo J7",
+  "pack": "glb"
+ },
+ {
+  "id": "n66",
+  "name": "Hyundai Elantra N",
+  "pack": "glb"
+ },
+ {
+  "id": "n67",
+  "name": "Hyundai i20",
+  "pack": "glb"
+ },
+ {
+  "id": "n68",
+  "name": "Hyundai Veloster N",
+  "pack": "glb"
+ },
+ {
+  "id": "n69",
+  "name": "Hyundai Creta",
+  "pack": "glb"
+ },
+ {
+  "id": "n70",
+  "name": "Kia Picanto GT-Line",
+  "pack": "glb"
+ },
+ {
+  "id": "n71",
+  "name": "Suzuki Swift",
+  "pack": "glb"
+ },
+ {
+  "id": "n72",
+  "name": "Renault Symbol",
+  "pack": "glb"
+ },
+ {
+  "id": "n73",
+  "name": "Chevrolet Spark",
+  "pack": "glb"
+ },
+ {
+  "id": "n74",
+  "name": "Škoda Octavia",
+  "pack": "glb"
+ },
+ {
+  "id": "n75",
+  "name": "Škoda Kodiaq 4x4",
+  "pack": "glb"
+ },
+ {
+  "id": "n76",
+  "name": "Škoda Rapid",
+  "pack": "glb"
+ },
+ {
+  "id": "n77",
+  "name": "Škoda Superb",
+  "pack": "glb"
+ },
+ {
+  "id": "n78",
+  "name": "Mazda MX-5 (ND)",
+  "pack": "glb"
+ },
+ {
+  "id": "n79",
+  "name": "BMW X6 M (E71)",
+  "pack": "glb"
+ },
+ {
+  "id": "n80",
+  "name": "BMW M4 Competition (G82)",
+  "pack": "glb"
+ },
+ {
+  "id": "n81",
+  "name": "BMW M3 Touring (G81)",
+  "pack": "glb"
+ },
+ {
+  "id": "n82",
+  "name": "Chevrolet Corvette C3 454 Convertible",
+  "pack": "glb"
+ },
+ {
+  "id": "n83",
+  "name": "Hongqi LS7 Guoyao",
+  "pack": "glb"
+ },
+ {
+  "id": "n84",
+  "name": "BMW X5 xDrive40i (G05)",
+  "pack": "glb"
+ },
+ {
+  "id": "n85",
+  "name": "Xiaomi YU7",
+  "pack": "glb"
+ },
+ {
+  "id": "n86",
+  "name": "Chevrolet Camaro SS (2010)",
+  "pack": "glb"
+ },
+ {
+  "id": "n87",
+  "name": "Porsche 911 Turbo 3.3 (930)",
+  "pack": "glb"
+ },
+ {
+  "id": "n88",
+  "name": "Chevrolet Chevelle SS 454",
+  "pack": "glb"
+ },
+ {
+  "id": "n89",
+  "name": "Jeep Grand Cherokee Trackhawk",
+  "pack": "glb"
+ },
+ {
+  "id": "n90",
+  "name": "Aston Martin DBX",
+  "pack": "glb"
+ },
+ {
+  "id": "n91",
+  "name": "Ferrari Enzo",
+  "pack": "glb"
+ },
+ {
+  "id": "n92",
+  "name": "Toyota Sprinter Trueno (AE86)",
+  "pack": "glb"
+ },
+ {
+  "id": "n93",
+  "name": "Mazda RX-8",
+  "pack": "glb"
+ },
+ {
+  "id": "n94",
+  "name": "SEAT Ibiza FR",
+  "pack": "glb"
+ },
+ {
+  "id": "n95",
+  "name": "Peel Trident",
+  "pack": "glb"
+ },
+ {
+  "id": "n96",
+  "name": "Ford F-150 Lariat SuperCab",
+  "pack": "glb"
+ },
+ {
+  "id": "n97",
+  "name": "Datsun 240Z",
+  "pack": "glb"
+ },
+ {
+  "id": "n98",
+  "name": "Kia Ceed Sportswagon GT-Line",
+  "pack": "glb"
+ },
+ {
+  "id": "n99",
+  "name": "Chevrolet K5 Blazer Cheyenne",
+  "pack": "glb"
+ },
+ {
+  "id": "r01",
+  "name": "Mercedes-Benz 300 SL",
+  "pack": "racing"
+ },
+ {
+  "id": "r02",
+  "name": "Nissan 350Z",
+  "pack": "racing"
+ },
+ {
+  "id": "r03",
+  "name": "McLaren 720S",
+  "pack": "racing"
+ },
+ {
+  "id": "r04",
+  "name": "Porsche 911 (964) RWB",
+  "pack": "racing"
+ },
+ {
+  "id": "r05",
+  "name": "Ford Bronco",
+  "pack": "racing"
+ },
+ {
+  "id": "r06",
+  "name": "Chevrolet Corvette C8",
+  "pack": "racing"
+ },
+ {
+  "id": "r07",
+  "name": "Mercedes-AMG C 63 Coupé",
+  "pack": "racing"
+ },
+ {
+  "id": "r08",
+  "name": "Porsche Cayenne",
+  "pack": "racing"
+ },
+ {
+  "id": "r09",
+  "name": "Bugatti Chiron",
+  "pack": "racing"
+ },
+ {
+  "id": "r10",
+  "name": "Bentley Continental GT",
+  "pack": "racing"
+ },
+ {
+  "id": "r11",
+  "name": "Ferrari F12berlinetta",
+  "pack": "racing"
+ },
+ {
+  "id": "r12",
+  "name": "Mercedes-AMG G 63",
+  "pack": "racing"
+ },
+ {
+  "id": "r13",
+  "name": "Rolls-Royce Ghost",
+  "pack": "racing"
+ },
+ {
+  "id": "r14",
+  "name": "Volkswagen Golf R",
+  "pack": "racing"
+ },
+ {
+  "id": "r15",
+  "name": "Mercedes-AMG GT 63 S 4-Door",
+  "pack": "racing"
+ },
+ {
+  "id": "r16",
+  "name": "Nissan GT-R (R35)",
+  "pack": "racing"
+ },
+ {
+  "id": "r17",
+  "name": "Concept Hypercar",
+  "pack": "racing"
+ },
+ {
+  "id": "r18",
+  "name": "Lamborghini Huracán",
+  "pack": "racing"
+ },
+ {
+  "id": "r19",
+  "name": "BMW i8",
+  "pack": "racing"
+ },
+ {
+  "id": "r20",
+  "name": "BMW M5",
+  "pack": "racing"
+ },
+ {
+  "id": "r21",
+  "name": "BMW M8 Coupé",
+  "pack": "racing"
+ },
+ {
+  "id": "r22",
+  "name": "Tesla Model S",
+  "pack": "racing"
+ },
+ {
+  "id": "r23",
+  "name": "Puma GTE",
+  "pack": "racing"
+ },
+ {
+  "id": "r24",
+  "name": "Audi RS 7 Sportback",
+  "pack": "racing"
+ },
+ {
+  "id": "r25",
+  "name": "Mercedes-Benz S-Class",
+  "pack": "racing"
+ },
+ {
+  "id": "r26",
+  "name": "Honda S2000",
+  "pack": "racing"
+ },
+ {
+  "id": "r27",
+  "name": "Tofaş Şahin",
+  "pack": "racing"
+ },
+ {
+  "id": "r28",
+  "name": "Range Rover Sport SVR",
+  "pack": "racing"
+ },
+ {
+  "id": "r29",
+  "name": "Porsche Taycan",
+  "pack": "racing"
+ },
+ {
+  "id": "r30",
+  "name": "Lamborghini Urus",
+  "pack": "racing"
+ },
+ {
+  "id": "v01",
+  "name": "ВАЗ-2107",
+  "pack": "vaz"
+ },
+ {
+  "id": "z01",
+  "name": "Fiat 500 Abarth",
+  "pack": "zerogrid"
+ },
+ {
+  "id": "z02",
+  "name": "Volkswagen Golf GTI",
+  "pack": "zerogrid"
+ },
+ {
+  "id": "z03",
+  "name": "Holden Monaro HQ",
+  "pack": "zerogrid"
+ },
+ {
+  "id": "z04",
+  "name": "Honda CR-X",
+  "pack": "zerogrid"
+ },
+ {
+  "id": "z05",
+  "name": "Mini Cooper JCW",
+  "pack": "zerogrid"
+ },
+ {
+  "id": "z06",
+  "name": "Toyota Supra (A80)",
+  "pack": "zerogrid"
+ }
+]

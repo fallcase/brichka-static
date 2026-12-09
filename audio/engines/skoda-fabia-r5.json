@@ -1,0 +1,68 @@
+{
+ "id": "skoda-fabia-r5",
+ "cylinders": 4,
+ "idleRpm": 809,
+ "redlineRpm": 3508,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 809,
+   "start": 0.7975,
+   "length": 0.7975
+  },
+  {
+   "kind": "off",
+   "rpm": 1205,
+   "start": 3.239292,
+   "length": 0.796792
+  },
+  {
+   "kind": "off",
+   "rpm": 1405,
+   "start": 5.683333,
+   "length": 0.800458
+  },
+  {
+   "kind": "on",
+   "rpm": 1207,
+   "start": 8.129917,
+   "length": 0.795667
+  },
+  {
+   "kind": "on",
+   "rpm": 1414,
+   "start": 10.566583,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 1648,
+   "start": 13.008208,
+   "length": 0.800958
+  },
+  {
+   "kind": "on",
+   "rpm": 1889,
+   "start": 15.461979,
+   "length": 0.801854
+  },
+  {
+   "kind": "on",
+   "rpm": 2483,
+   "start": 17.913042,
+   "length": 0.797354
+  },
+  {
+   "kind": "on",
+   "rpm": 2961,
+   "start": 20.358229,
+   "length": 0.800479
+  },
+  {
+   "kind": "on",
+   "rpm": 3508,
+   "start": 22.808729,
+   "length": 0.799542
+  }
+ ]
+}

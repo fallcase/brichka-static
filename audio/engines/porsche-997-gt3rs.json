@@ -1,0 +1,50 @@
+{
+ "id": "porsche-997-gt3rs",
+ "cylinders": 6,
+ "idleRpm": 784,
+ "redlineRpm": 1499,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 784,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 815,
+   "start": 3.233833,
+   "length": 0.809958
+  },
+  {
+   "kind": "off",
+   "rpm": 986,
+   "start": 5.695042,
+   "length": 0.791292
+  },
+  {
+   "kind": "on",
+   "rpm": 996,
+   "start": 8.131146,
+   "length": 0.803521
+  },
+  {
+   "kind": "on",
+   "rpm": 1198,
+   "start": 10.589833,
+   "length": 0.801646
+  },
+  {
+   "kind": "on",
+   "rpm": 1426,
+   "start": 13.0425,
+   "length": 0.799375
+  },
+  {
+   "kind": "on",
+   "rpm": 1499,
+   "start": 15.491729,
+   "length": 0.800479
+  }
+ ]
+}

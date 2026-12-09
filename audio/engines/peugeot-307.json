@@ -1,0 +1,98 @@
+{
+ "id": "peugeot-307",
+ "cylinders": 4,
+ "idleRpm": 588,
+ "redlineRpm": 3508,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 799,
+   "start": 3.231083,
+   "length": 0.807208
+  },
+  {
+   "kind": "off",
+   "rpm": 1227,
+   "start": 5.689875,
+   "length": 0.794375
+  },
+  {
+   "kind": "off",
+   "rpm": 1609,
+   "start": 8.130208,
+   "length": 0.801583
+  },
+  {
+   "kind": "off",
+   "rpm": 2110,
+   "start": 10.586646,
+   "length": 0.803271
+  },
+  {
+   "kind": "on",
+   "rpm": 834,
+   "start": 13.034417,
+   "length": 0.791229
+  },
+  {
+   "kind": "on",
+   "rpm": 961,
+   "start": 15.463083,
+   "length": 0.796208
+  },
+  {
+   "kind": "on",
+   "rpm": 1107,
+   "start": 17.905167,
+   "length": 0.799667
+  },
+  {
+   "kind": "on",
+   "rpm": 1275,
+   "start": 20.354646,
+   "length": 0.800146
+  },
+  {
+   "kind": "on",
+   "rpm": 1468,
+   "start": 22.80175,
+   "length": 0.796813
+  },
+  {
+   "kind": "on",
+   "rpm": 1691,
+   "start": 25.243562,
+   "length": 0.798188
+  },
+  {
+   "kind": "on",
+   "rpm": 2082,
+   "start": 27.689812,
+   "length": 0.799875
+  },
+  {
+   "kind": "on",
+   "rpm": 2363,
+   "start": 30.139563,
+   "length": 0.8
+  },
+  {
+   "kind": "on",
+   "rpm": 2664,
+   "start": 32.589042,
+   "length": 0.799479
+  },
+  {
+   "kind": "on",
+   "rpm": 3508,
+   "start": 35.037542,
+   "length": 0.799542
+  }
+ ]
+}

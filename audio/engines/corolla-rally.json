@@ -1,0 +1,98 @@
+{
+ "id": "corolla-rally",
+ "cylinders": 4,
+ "idleRpm": 732,
+ "redlineRpm": 2653,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 732,
+   "start": 0.799229,
+   "length": 0.799229
+  },
+  {
+   "kind": "off",
+   "rpm": 808,
+   "start": 3.24575,
+   "length": 0.798063
+  },
+  {
+   "kind": "off",
+   "rpm": 978,
+   "start": 5.689667,
+   "length": 0.797792
+  },
+  {
+   "kind": "off",
+   "rpm": 1174,
+   "start": 8.139979,
+   "length": 0.804729
+  },
+  {
+   "kind": "off",
+   "rpm": 1349,
+   "start": 10.600333,
+   "length": 0.800896
+  },
+  {
+   "kind": "on",
+   "rpm": 930,
+   "start": 13.0585,
+   "length": 0.806375
+  },
+  {
+   "kind": "on",
+   "rpm": 1051,
+   "start": 15.520729,
+   "length": 0.799479
+  },
+  {
+   "kind": "on",
+   "rpm": 1218,
+   "start": 17.970312,
+   "length": 0.800625
+  },
+  {
+   "kind": "on",
+   "rpm": 1294,
+   "start": 20.421667,
+   "length": 0.800104
+  },
+  {
+   "kind": "on",
+   "rpm": 1444,
+   "start": 22.871875,
+   "length": 0.8
+  },
+  {
+   "kind": "on",
+   "rpm": 1676,
+   "start": 25.318375,
+   "length": 0.7965
+  },
+  {
+   "kind": "on",
+   "rpm": 1806,
+   "start": 27.758542,
+   "length": 0.797167
+  },
+  {
+   "kind": "on",
+   "rpm": 2006,
+   "start": 30.202979,
+   "length": 0.800104
+  },
+  {
+   "kind": "on",
+   "rpm": 2206,
+   "start": 32.655708,
+   "length": 0.802521
+  },
+  {
+   "kind": "on",
+   "rpm": 2653,
+   "start": 35.108,
+   "length": 0.79725
+  }
+ ]
+}

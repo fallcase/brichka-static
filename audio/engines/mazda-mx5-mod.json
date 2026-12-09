@@ -1,0 +1,68 @@
+{
+ "id": "mazda-mx5-mod",
+ "cylinders": 4,
+ "idleRpm": 804,
+ "redlineRpm": 14687,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 804,
+   "start": 0.783312,
+   "length": 0.783312
+  },
+  {
+   "kind": "off",
+   "rpm": 1137,
+   "start": 3.19125,
+   "length": 0.791312
+  },
+  {
+   "kind": "off",
+   "rpm": 1683,
+   "start": 5.626042,
+   "length": 0.802167
+  },
+  {
+   "kind": "off",
+   "rpm": 2316,
+   "start": 8.083312,
+   "length": 0.802937
+  },
+  {
+   "kind": "off",
+   "rpm": 2665,
+   "start": 10.538396,
+   "length": 0.799208
+  },
+  {
+   "kind": "on",
+   "rpm": 1752,
+   "start": 12.991583,
+   "length": 0.804771
+  },
+  {
+   "kind": "on",
+   "rpm": 2634,
+   "start": 15.448417,
+   "length": 0.797292
+  },
+  {
+   "kind": "on",
+   "rpm": 2987,
+   "start": 17.896396,
+   "length": 0.803396
+  },
+  {
+   "kind": "on",
+   "rpm": 7000,
+   "start": 20.350979,
+   "length": 0.797792
+  },
+  {
+   "kind": "on",
+   "rpm": 14687,
+   "start": 22.797292,
+   "length": 0.800729
+  }
+ ]
+}

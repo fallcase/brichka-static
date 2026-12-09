@@ -1,0 +1,98 @@
+{
+ "id": "aston-rapide",
+ "cylinders": 12,
+ "idleRpm": 576,
+ "redlineRpm": 1520,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 576,
+   "start": 0.799063,
+   "length": 0.799063
+  },
+  {
+   "kind": "off",
+   "rpm": 803,
+   "start": 3.243979,
+   "length": 0.796792
+  },
+  {
+   "kind": "off",
+   "rpm": 933,
+   "start": 5.691458,
+   "length": 0.803896
+  },
+  {
+   "kind": "off",
+   "rpm": 972,
+   "start": 8.151438,
+   "length": 0.802188
+  },
+  {
+   "kind": "off",
+   "rpm": 1073,
+   "start": 10.607375,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 820,
+   "start": 13.065375,
+   "length": 0.804875
+  },
+  {
+   "kind": "on",
+   "rpm": 912,
+   "start": 15.525625,
+   "length": 0.8005
+  },
+  {
+   "kind": "on",
+   "rpm": 943,
+   "start": 17.971958,
+   "length": 0.795333
+  },
+  {
+   "kind": "on",
+   "rpm": 1011,
+   "start": 20.413625,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 1056,
+   "start": 22.860937,
+   "length": 0.795312
+  },
+  {
+   "kind": "on",
+   "rpm": 1167,
+   "start": 25.298208,
+   "length": 0.796646
+  },
+  {
+   "kind": "on",
+   "rpm": 1260,
+   "start": 27.743354,
+   "length": 0.801854
+  },
+  {
+   "kind": "on",
+   "rpm": 1332,
+   "start": 30.20025,
+   "length": 0.803188
+  },
+  {
+   "kind": "on",
+   "rpm": 1413,
+   "start": 32.656458,
+   "length": 0.799833
+  },
+  {
+   "kind": "on",
+   "rpm": 1520,
+   "start": 35.108625,
+   "length": 0.8025
+  }
+ ]
+}

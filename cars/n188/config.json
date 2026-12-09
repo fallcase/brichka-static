@@ -1,0 +1,29 @@
+{
+ "name": "Daihatsu Copen GR Sport",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.452,
+    -1.636
+   ],
+   "normal": [
+    0,
+    -0.05,
+    -0.999
+   ]
+  },
+  "front": {
+   "position": [
+    -0.147,
+    0.371,
+    1.716
+   ],
+   "normal": [
+    -0.037,
+    -0.041,
+    0.998
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "corvette-c7",
+ "cylinders": 8,
+ "idleRpm": 636,
+ "redlineRpm": 6136,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 636,
+   "start": 0.801271,
+   "length": 0.801271
+  },
+  {
+   "kind": "off",
+   "rpm": 731,
+   "start": 3.253604,
+   "length": 0.799792
+  },
+  {
+   "kind": "off",
+   "rpm": 939,
+   "start": 5.701729,
+   "length": 0.798542
+  },
+  {
+   "kind": "off",
+   "rpm": 1475,
+   "start": 8.152292,
+   "length": 0.803479
+  },
+  {
+   "kind": "off",
+   "rpm": 1707,
+   "start": 10.609021,
+   "length": 0.799771
+  },
+  {
+   "kind": "on",
+   "rpm": 1007,
+   "start": 13.062604,
+   "length": 0.804042
+  },
+  {
+   "kind": "on",
+   "rpm": 1306,
+   "start": 15.524708,
+   "length": 0.804021
+  },
+  {
+   "kind": "on",
+   "rpm": 1472,
+   "start": 17.987708,
+   "length": 0.804958
+  },
+  {
+   "kind": "on",
+   "rpm": 1871,
+   "start": 20.4495,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 6136,
+   "start": 22.902667,
+   "length": 0.799417
+  }
+ ]
+}

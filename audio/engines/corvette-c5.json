@@ -1,0 +1,74 @@
+{
+ "id": "corvette-c5",
+ "cylinders": 8,
+ "idleRpm": 833,
+ "redlineRpm": 2217,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 833,
+   "start": 0.791958,
+   "length": 0.791958
+  },
+  {
+   "kind": "off",
+   "rpm": 1659,
+   "start": 3.230354,
+   "length": 0.804479
+  },
+  {
+   "kind": "on",
+   "rpm": 1188,
+   "start": 5.684583,
+   "length": 0.795271
+  },
+  {
+   "kind": "on",
+   "rpm": 1293,
+   "start": 8.125625,
+   "length": 0.8005
+  },
+  {
+   "kind": "on",
+   "rpm": 1357,
+   "start": 10.572458,
+   "length": 0.795833
+  },
+  {
+   "kind": "on",
+   "rpm": 1457,
+   "start": 13.016875,
+   "length": 0.80275
+  },
+  {
+   "kind": "on",
+   "rpm": 1550,
+   "start": 15.475687,
+   "length": 0.803312
+  },
+  {
+   "kind": "on",
+   "rpm": 1770,
+   "start": 17.928937,
+   "length": 0.796625
+  },
+  {
+   "kind": "on",
+   "rpm": 1871,
+   "start": 20.374063,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 2067,
+   "start": 22.826083,
+   "length": 0.798271
+  },
+  {
+   "kind": "on",
+   "rpm": 2217,
+   "start": 25.271167,
+   "length": 0.798542
+  }
+ ]
+}

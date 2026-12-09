@@ -1,0 +1,17 @@
+{
+ "name": "Lancia Delta HF Integrale Evo II",
+ "plates": {
+  "rear": {
+   "position": [
+    0.0,
+    0.73239,
+    -1.82482
+   ],
+   "normal": [
+    0.0,
+    -0.12435,
+    -0.99224
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "id": "porsche-macan-v6",
+ "cylinders": 6,
+ "idleRpm": 2000,
+ "redlineRpm": 2020,
+ "loops": [
+  {
+   "kind": "on",
+   "rpm": 2000,
+   "start": 0.798146,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 2020,
+   "start": 3.244063,
+   "length": 0.799625
+  }
+ ]
+}

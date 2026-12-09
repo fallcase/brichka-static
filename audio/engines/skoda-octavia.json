@@ -1,0 +1,80 @@
+{
+ "id": "skoda-octavia",
+ "cylinders": 4,
+ "idleRpm": 821,
+ "redlineRpm": 2990,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 968,
+   "start": 0.805813,
+   "length": 0.805813
+  },
+  {
+   "kind": "off",
+   "rpm": 821,
+   "start": 3.271354,
+   "length": 0.803917
+  },
+  {
+   "kind": "off",
+   "rpm": 1003,
+   "start": 5.722,
+   "length": 0.792813
+  },
+  {
+   "kind": "off",
+   "rpm": 1333,
+   "start": 8.156833,
+   "length": 0.799208
+  },
+  {
+   "kind": "off",
+   "rpm": 1756,
+   "start": 10.608396,
+   "length": 0.803146
+  },
+  {
+   "kind": "on",
+   "rpm": 1387,
+   "start": 13.06525,
+   "length": 0.800562
+  },
+  {
+   "kind": "on",
+   "rpm": 1547,
+   "start": 15.520917,
+   "length": 0.804542
+  },
+  {
+   "kind": "on",
+   "rpm": 1834,
+   "start": 17.981687,
+   "length": 0.801687
+  },
+  {
+   "kind": "on",
+   "rpm": 1966,
+   "start": 20.436042,
+   "length": 0.800979
+  },
+  {
+   "kind": "on",
+   "rpm": 2067,
+   "start": 22.886271,
+   "length": 0.798271
+  },
+  {
+   "kind": "on",
+   "rpm": 2600,
+   "start": 25.334604,
+   "length": 0.801792
+  },
+  {
+   "kind": "on",
+   "rpm": 2990,
+   "start": 27.785729,
+   "length": 0.797542
+  }
+ ]
+}

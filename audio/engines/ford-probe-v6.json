@@ -1,0 +1,86 @@
+{
+ "id": "ford-probe-v6",
+ "cylinders": 6,
+ "idleRpm": 708,
+ "redlineRpm": 1995,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 938,
+   "start": 0.810458,
+   "length": 0.810458
+  },
+  {
+   "kind": "off",
+   "rpm": 708,
+   "start": 3.286271,
+   "length": 0.804896
+  },
+  {
+   "kind": "off",
+   "rpm": 933,
+   "start": 5.739521,
+   "length": 0.793458
+  },
+  {
+   "kind": "off",
+   "rpm": 1398,
+   "start": 8.177437,
+   "length": 0.801
+  },
+  {
+   "kind": "off",
+   "rpm": 1995,
+   "start": 10.631458,
+   "length": 0.802021
+  },
+  {
+   "kind": "on",
+   "rpm": 1223,
+   "start": 13.087042,
+   "length": 0.801542
+  },
+  {
+   "kind": "on",
+   "rpm": 1336,
+   "start": 15.540812,
+   "length": 0.800687
+  },
+  {
+   "kind": "on",
+   "rpm": 1406,
+   "start": 17.995729,
+   "length": 0.803542
+  },
+  {
+   "kind": "on",
+   "rpm": 1435,
+   "start": 20.454417,
+   "length": 0.801604
+  },
+  {
+   "kind": "on",
+   "rpm": 1508,
+   "start": 22.910271,
+   "length": 0.802646
+  },
+  {
+   "kind": "on",
+   "rpm": 1593,
+   "start": 25.363,
+   "length": 0.797438
+  },
+  {
+   "kind": "on",
+   "rpm": 1716,
+   "start": 27.806062,
+   "length": 0.798188
+  },
+  {
+   "kind": "on",
+   "rpm": 1974,
+   "start": 30.252917,
+   "length": 0.800479
+  }
+ ]
+}

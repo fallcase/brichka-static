@@ -1,0 +1,62 @@
+{
+ "id": "porsche-carrera-gt",
+ "cylinders": 10,
+ "idleRpm": 905,
+ "redlineRpm": 3824,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1827,
+   "start": 0.80125,
+   "length": 0.80125
+  },
+  {
+   "kind": "off",
+   "rpm": 905,
+   "start": 3.249021,
+   "length": 0.795271
+  },
+  {
+   "kind": "off",
+   "rpm": 1557,
+   "start": 5.691167,
+   "length": 0.801604
+  },
+  {
+   "kind": "off",
+   "rpm": 1997,
+   "start": 8.143375,
+   "length": 0.799
+  },
+  {
+   "kind": "on",
+   "rpm": 3040,
+   "start": 10.592708,
+   "length": 0.801333
+  },
+  {
+   "kind": "on",
+   "rpm": 3228,
+   "start": 13.044729,
+   "length": 0.799354
+  },
+  {
+   "kind": "on",
+   "rpm": 3461,
+   "start": 15.494333,
+   "length": 0.800896
+  },
+  {
+   "kind": "on",
+   "rpm": 3654,
+   "start": 17.947375,
+   "length": 0.80125
+  },
+  {
+   "kind": "on",
+   "rpm": 3824,
+   "start": 20.399979,
+   "length": 0.800104
+  }
+ ]
+}

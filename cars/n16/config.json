@@ -1,0 +1,29 @@
+{
+ "name": "Honda Integra Type R (DC5)",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.55098,
+    -2.10809
+   ],
+   "normal": [
+    0,
+    0.07754,
+    -0.99699
+   ]
+  },
+  "front": {
+   "position": [
+    0,
+    0.40569,
+    2.17062
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  }
+ }
+}

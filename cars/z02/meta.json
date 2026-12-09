@@ -1,0 +1,123 @@
+{
+ "id": "z02",
+ "pack": "zerogrid",
+ "source": "Car02",
+ "wheels": {
+  "RL": {
+   "center": [
+    0.75481,
+    0.3175,
+    -1.29293
+   ],
+   "radius": 0.3175,
+   "width": 0.225
+  },
+  "RR": {
+   "center": [
+    -0.75481,
+    0.3175,
+    -1.29293
+   ],
+   "radius": 0.3175,
+   "width": 0.225
+  },
+  "FL": {
+   "center": [
+    0.7665,
+    0.3175,
+    1.29293
+   ],
+   "radius": 0.3175,
+   "width": 0.225
+  },
+  "FR": {
+   "center": [
+    -0.7665,
+    0.3175,
+    1.29293
+   ],
+   "radius": 0.3175,
+   "width": 0.225
+  }
+ },
+ "size": [
+  2.03702,
+  1.29943,
+  4.21278
+ ],
+ "bodyMin": [
+  -1.01851,
+  0.13586,
+  -2.04405
+ ],
+ "bodyMax": [
+  1.01851,
+  1.43529,
+  2.16873
+ ],
+ "skins": [
+  {
+   "id": "BW1",
+   "overrides": {
+    "Car02_BodyColor": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car02_Body_Wrap3.webp"
+    }
+   }
+  },
+  {
+   "id": "BW2",
+   "overrides": {
+    "Car02_BodyColor": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car02_Body_Wrap.webp"
+    },
+    "Car02_Rims": {
+     "color": [
+      0.2888058870650832,
+      0.05049922021223793,
+      1.0
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    }
+   }
+  },
+  {
+   "id": "BW3",
+   "overrides": {
+    "Car02_BodyColor": {
+     "color": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metalness": 0.561,
+     "roughness": 0.05800000000000005,
+     "map": "Car02_Body_Wrap2.webp"
+    },
+    "Car02_Rims": {
+     "color": [
+      0.02091724920892905,
+      0.5298999939930525,
+      0.011585816783524376
+     ],
+     "metalness": 0.158,
+     "roughness": 0.265
+    }
+   }
+  }
+ ]
+}

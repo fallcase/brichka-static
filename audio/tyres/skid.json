@@ -1,0 +1,32 @@
+{
+ "id": "skid",
+ "cylinders": 0,
+ "idleRpm": 1,
+ "redlineRpm": 3,
+ "loops": [
+  {
+   "kind": "scrub",
+   "rpm": 1,
+   "start": 2.0,
+   "length": 2.0
+  },
+  {
+   "kind": "skid",
+   "rpm": 1,
+   "start": 8.05,
+   "length": 2.0
+  },
+  {
+   "kind": "skid",
+   "rpm": 2,
+   "start": 14.1,
+   "length": 2.0
+  },
+  {
+   "kind": "skid",
+   "rpm": 3,
+   "start": 20.15,
+   "length": 2.0
+  }
+ ]
+}

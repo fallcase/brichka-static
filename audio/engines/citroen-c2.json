@@ -1,0 +1,98 @@
+{
+ "id": "citroen-c2",
+ "cylinders": 4,
+ "idleRpm": 862,
+ "redlineRpm": 3135,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 862,
+   "start": 0.800021,
+   "length": 0.800021
+  },
+  {
+   "kind": "off",
+   "rpm": 1222,
+   "start": 3.260021,
+   "length": 0.809958
+  },
+  {
+   "kind": "off",
+   "rpm": 1890,
+   "start": 5.723417,
+   "length": 0.793479
+  },
+  {
+   "kind": "off",
+   "rpm": 2190,
+   "start": 8.154854,
+   "length": 0.794479
+  },
+  {
+   "kind": "off",
+   "rpm": 2755,
+   "start": 10.588646,
+   "length": 0.794833
+  },
+  {
+   "kind": "on",
+   "rpm": 1235,
+   "start": 13.029771,
+   "length": 0.801458
+  },
+  {
+   "kind": "on",
+   "rpm": 1407,
+   "start": 15.493042,
+   "length": 0.810354
+  },
+  {
+   "kind": "on",
+   "rpm": 1483,
+   "start": 17.972833,
+   "length": 0.809083
+  },
+  {
+   "kind": "on",
+   "rpm": 1602,
+   "start": 20.446146,
+   "length": 0.805146
+  },
+  {
+   "kind": "on",
+   "rpm": 1764,
+   "start": 22.905687,
+   "length": 0.79925
+  },
+  {
+   "kind": "on",
+   "rpm": 1929,
+   "start": 25.347542,
+   "length": 0.793354
+  },
+  {
+   "kind": "on",
+   "rpm": 2157,
+   "start": 27.790833,
+   "length": 0.806583
+  },
+  {
+   "kind": "on",
+   "rpm": 2372,
+   "start": 30.250729,
+   "length": 0.796729
+  },
+  {
+   "kind": "on",
+   "rpm": 2706,
+   "start": 32.692333,
+   "length": 0.798146
+  },
+  {
+   "kind": "on",
+   "rpm": 3135,
+   "start": 35.142479,
+   "length": 0.803854
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Infiniti G35 Sport Coupe",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.37406,
+    -2.32636
+   ],
+   "normal": [
+    0,
+    0.0277,
+    -0.99962
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Hyundai Elantra N",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.53917,
+    -2.38671
+   ],
+   "normal": [
+    0,
+    0.09149,
+    -0.99581
+   ]
+  }
+ }
+}

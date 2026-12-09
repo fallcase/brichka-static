@@ -1,0 +1,17 @@
+{
+ "name": "Audi RS 7 Sportback (C8)",
+ "plates": {
+  "rear": {
+   "position": [
+    0,
+    0.73519,
+    -2.45659
+   ],
+   "normal": [
+    0,
+    0.08312,
+    -0.99654
+   ]
+  }
+ }
+}

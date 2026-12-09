@@ -1,0 +1,86 @@
+{
+ "id": "nissan-gtr",
+ "cylinders": 6,
+ "idleRpm": 1068,
+ "redlineRpm": 2868,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1068,
+   "start": 0.8055,
+   "length": 0.8055
+  },
+  {
+   "kind": "off",
+   "rpm": 1740,
+   "start": 3.271104,
+   "length": 0.804604
+  },
+  {
+   "kind": "off",
+   "rpm": 2814,
+   "start": 5.733583,
+   "length": 0.803271
+  },
+  {
+   "kind": "on",
+   "rpm": 1492,
+   "start": 8.194604,
+   "length": 0.804479
+  },
+  {
+   "kind": "on",
+   "rpm": 1504,
+   "start": 10.651563,
+   "length": 0.798
+  },
+  {
+   "kind": "on",
+   "rpm": 1681,
+   "start": 13.0945,
+   "length": 0.796937
+  },
+  {
+   "kind": "on",
+   "rpm": 1771,
+   "start": 15.54025,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 1924,
+   "start": 17.994417,
+   "length": 0.800417
+  },
+  {
+   "kind": "on",
+   "rpm": 2018,
+   "start": 20.447958,
+   "length": 0.802708
+  },
+  {
+   "kind": "on",
+   "rpm": 2236,
+   "start": 22.899583,
+   "length": 0.796208
+  },
+  {
+   "kind": "on",
+   "rpm": 2349,
+   "start": 25.342292,
+   "length": 0.800292
+  },
+  {
+   "kind": "on",
+   "rpm": 2494,
+   "start": 27.79475,
+   "length": 0.801875
+  },
+  {
+   "kind": "on",
+   "rpm": 2868,
+   "start": 30.250396,
+   "length": 0.801896
+  }
+ ]
+}

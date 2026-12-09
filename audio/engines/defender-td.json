@@ -1,0 +1,44 @@
+{
+ "id": "defender-td",
+ "cylinders": 5,
+ "idleRpm": 1416,
+ "redlineRpm": 2196,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1416,
+   "start": 0.593354,
+   "length": 0.593354
+  },
+  {
+   "kind": "off",
+   "rpm": 1502,
+   "start": 2.43725,
+   "length": 0.607187
+  },
+  {
+   "kind": "on",
+   "rpm": 1891,
+   "start": 4.298146,
+   "length": 0.596521
+  },
+  {
+   "kind": "on",
+   "rpm": 1929,
+   "start": 6.138354,
+   "length": 0.597167
+  },
+  {
+   "kind": "on",
+   "rpm": 1968,
+   "start": 7.98025,
+   "length": 0.597562
+  },
+  {
+   "kind": "on",
+   "rpm": 2196,
+   "start": 9.826354,
+   "length": 0.600979
+  }
+ ]
+}

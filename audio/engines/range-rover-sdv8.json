@@ -1,0 +1,56 @@
+{
+ "id": "range-rover-sdv8",
+ "cylinders": 8,
+ "idleRpm": 588,
+ "redlineRpm": 2575,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 588,
+   "start": 0.791292,
+   "length": 0.791292
+  },
+  {
+   "kind": "off",
+   "rpm": 867,
+   "start": 3.22,
+   "length": 0.796125
+  },
+  {
+   "kind": "off",
+   "rpm": 925,
+   "start": 5.656833,
+   "length": 0.794583
+  },
+  {
+   "kind": "off",
+   "rpm": 1059,
+   "start": 8.089417,
+   "length": 0.793417
+  },
+  {
+   "kind": "off",
+   "rpm": 1212,
+   "start": 10.530875,
+   "length": 0.804625
+  },
+  {
+   "kind": "on",
+   "rpm": 1517,
+   "start": 12.991125,
+   "length": 0.801
+  },
+  {
+   "kind": "on",
+   "rpm": 1927,
+   "start": 15.444688,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 2575,
+   "start": 17.896,
+   "length": 0.798188
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "ferrari-testarossa",
+ "cylinders": 12,
+ "idleRpm": 433,
+ "redlineRpm": 2054,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 433,
+   "start": 0.808542,
+   "length": 0.808542
+  },
+  {
+   "kind": "off",
+   "rpm": 808,
+   "start": 3.28025,
+   "length": 0.804625
+  },
+  {
+   "kind": "off",
+   "rpm": 1021,
+   "start": 5.742333,
+   "length": 0.802833
+  },
+  {
+   "kind": "off",
+   "rpm": 1193,
+   "start": 8.1945,
+   "length": 0.7965
+  },
+  {
+   "kind": "on",
+   "rpm": 735,
+   "start": 10.6405,
+   "length": 0.803
+  },
+  {
+   "kind": "on",
+   "rpm": 834,
+   "start": 13.099896,
+   "length": 0.803396
+  },
+  {
+   "kind": "on",
+   "rpm": 902,
+   "start": 15.555292,
+   "length": 0.798604
+  },
+  {
+   "kind": "on",
+   "rpm": 1001,
+   "start": 18.001729,
+   "length": 0.799229
+  },
+  {
+   "kind": "on",
+   "rpm": 1163,
+   "start": 20.449708,
+   "length": 0.799521
+  },
+  {
+   "kind": "on",
+   "rpm": 1285,
+   "start": 22.900312,
+   "length": 0.801562
+  },
+  {
+   "kind": "on",
+   "rpm": 1358,
+   "start": 25.356375,
+   "length": 0.802937
+  },
+  {
+   "kind": "on",
+   "rpm": 1493,
+   "start": 27.809562,
+   "length": 0.797312
+  },
+  {
+   "kind": "on",
+   "rpm": 1716,
+   "start": 30.252375,
+   "length": 0.798188
+  },
+  {
+   "kind": "on",
+   "rpm": 2054,
+   "start": 32.697104,
+   "length": 0.798354
+  }
+ ]
+}

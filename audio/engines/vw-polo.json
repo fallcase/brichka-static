@@ -1,0 +1,44 @@
+{
+ "id": "vw-polo",
+ "cylinders": 4,
+ "idleRpm": 623,
+ "redlineRpm": 1400,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 1028,
+   "start": 0.80275,
+   "length": 0.80275
+  },
+  {
+   "kind": "off",
+   "rpm": 623,
+   "start": 3.252187,
+   "length": 0.793937
+  },
+  {
+   "kind": "off",
+   "rpm": 729,
+   "start": 5.692146,
+   "length": 0.802083
+  },
+  {
+   "kind": "off",
+   "rpm": 853,
+   "start": 8.155021,
+   "length": 0.808708
+  },
+  {
+   "kind": "on",
+   "rpm": 1359,
+   "start": 10.617062,
+   "length": 0.794625
+  },
+  {
+   "kind": "on",
+   "rpm": 1400,
+   "start": 13.059625,
+   "length": 0.803312
+  }
+ ]
+}

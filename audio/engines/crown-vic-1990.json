@@ -1,0 +1,26 @@
+{
+ "id": "crown-vic-1990",
+ "cylinders": 8,
+ "idleRpm": 747,
+ "redlineRpm": 1659,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 747,
+   "start": 0.803521,
+   "length": 0.803521
+  },
+  {
+   "kind": "off",
+   "rpm": 992,
+   "start": 3.261625,
+   "length": 0.801063
+  },
+  {
+   "kind": "on",
+   "rpm": 1659,
+   "start": 5.718229,
+   "length": 0.804479
+  }
+ ]
+}

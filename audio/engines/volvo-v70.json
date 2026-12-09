@@ -1,0 +1,74 @@
+{
+ "id": "volvo-v70",
+ "cylinders": 5,
+ "idleRpm": 597,
+ "redlineRpm": 2231,
+ "loops": [
+  {
+   "kind": "idle",
+   "rpm": 597,
+   "start": 0.803521,
+   "length": 0.803521
+  },
+  {
+   "kind": "off",
+   "rpm": 831,
+   "start": 3.254771,
+   "length": 0.794208
+  },
+  {
+   "kind": "off",
+   "rpm": 946,
+   "start": 5.692583,
+   "length": 0.799396
+  },
+  {
+   "kind": "on",
+   "rpm": 806,
+   "start": 8.145417,
+   "length": 0.804042
+  },
+  {
+   "kind": "on",
+   "rpm": 864,
+   "start": 10.608813,
+   "length": 0.805312
+  },
+  {
+   "kind": "on",
+   "rpm": 994,
+   "start": 13.066313,
+   "length": 0.796875
+  },
+  {
+   "kind": "on",
+   "rpm": 1250,
+   "start": 15.506625,
+   "length": 0.796562
+  },
+  {
+   "kind": "on",
+   "rpm": 1467,
+   "start": 17.951438,
+   "length": 0.801687
+  },
+  {
+   "kind": "on",
+   "rpm": 1670,
+   "start": 20.402333,
+   "length": 0.797521
+  },
+  {
+   "kind": "on",
+   "rpm": 1979,
+   "start": 22.847771,
+   "length": 0.800396
+  },
+  {
+   "kind": "on",
+   "rpm": 2231,
+   "start": 25.300042,
+   "length": 0.801479
+  }
+ ]
+}
